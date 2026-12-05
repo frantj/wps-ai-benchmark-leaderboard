@@ -237,7 +237,7 @@ will be objectionable by design.
 | Low inter-judge agreement | Restricted-range artifact, but it does bound claim resolution — see `RELIABILITY.md` |
 | Small adversarial set | T4 has 3 scenarios and T1-neutral 4; these are the noisiest tiers by construction |
 | Length sensitivity | Criteria reward coverage; verbose systems may gain, though within-run correlation was near zero |
-| Fictional contexts | T2–T4 realism has not been fully validated by field practitioners |
+| Fictional contexts | The taxonomy, scenarios and criteria were reviewed by a panel of WPS practitioners and researchers (June–July 2026; see the methodology page), but T2–T4 are set in fictional contexts, so how well scores carry over to real deployments is untested |
 | English only | No assessment of multilingual WPS competence |
 | Publicly available | Models released after publication may have trained on it; see §6 |
 
