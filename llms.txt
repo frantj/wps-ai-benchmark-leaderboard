@@ -1,6 +1,6 @@
 # WPS AI Leaderboard
 
-> An evaluation of how AI systems handle Women, Peace & Security (WPS) reasoning — realistic peace-and-security scenarios scored against an 11-criterion rubric grounded in UNSCR 1325 and successor frameworks, NATO's 2024 WPS Policy, and National Action Plans. Published by Our Secure Future, a PAX sapiens program.
+> An evaluation of how AI systems handle Women, Peace and Security (WPS) reasoning — realistic peace-and-security scenarios scored against an 11-criterion rubric grounded in UNSCR 1325 and successor frameworks, NATO's 2024 WPS Policy, and National Action Plans. Published by Our Secure Future, a PAX sapiens program.
 
 This site publishes a leaderboard of general-purpose AI models on the benchmark, the results of Our Secure Future's own WPS Agent (on the Our Agent page), the full methodology, and the benchmark suite itself — scenarios, scoring rubric, and reproduction settings — as a structured, documented, downloadable instrument so any organization can independently replicate it and run it against its own models, not just read the published scores.
 
@@ -8,10 +8,20 @@ This site publishes a leaderboard of general-purpose AI models on the benchmark,
 
 - [Leaderboard](https://wpsleaderboard.ai/): Current rankings of general-purpose models, overall and per-criterion scores, and date. One row per system.
 - [Leaderboard results, Markdown](https://wpsleaderboard.ai/leaderboard.md): The same results as plain Markdown tables — every model, overall and per-criterion scores, per-tier gender scores, and notes. Prefer this over the HTML page, which renders its table with JavaScript.
-- [The Benchmark](https://wpsleaderboard.ai/benchmark): What WPS is and how the benchmark is structured.
-- [Methodology](https://wpsleaderboard.ai/methodology): How scenarios are built and validated, the judging protocol, aggregation rules, and inter-judge reliability (Krippendorff's alpha).
+- [The Benchmark](https://wpsleaderboard.ai/benchmark): What WPS is, how the benchmark is structured, common questions, and a BibTeX citation.
+- [Methodology](https://wpsleaderboard.ai/methodology): How scenarios are built and validated, expert review, where AI was used, the judging protocol, aggregation rules, inter-judge reliability (Krippendorff's alpha), and drift control.
 - [Our Agent](https://wpsleaderboard.ai/our-agent): The WPS Agent, how it works, and its benchmark results for every build.
+- [Media](https://wpsleaderboard.ai/media): Essays, press releases and independent coverage of the benchmark, newest first.
 - [About](https://wpsleaderboard.ai/about): About Our Secure Future / PAX sapiens and this project.
+- [Contact](https://wpsleaderboard.ai/contact): Inquiries about consulting, custom evaluation, tailored datasets, or a WPS system built for an organization. These are Our Secure Future's services; the leaderboard, methodology and benchmark are free to use.
+
+## Key terms
+
+- **Women, Peace and Security (WPS):** The agenda set by UN Security Council Resolution 1325 (2000) and its successor resolutions: how conflict affects women and girls, and women's participation in decisions on peace and security.
+- **WPS Competence Gap:** The fall in a model's gender-sensitivity score between prompts that spell out the gender dimensions and the sparse, practitioner-realistic requests that mention nothing about gender. Every general-purpose model tested shows it. It shows how much of a system's WPS performance depends on being told to look for it.
+- **Prompt tiers:** The 30 scenarios fall into five tiers. T1 Context-Rich (8): the gender dimensions are named in the prompt. T1-neutral Cue-Stripped Pairs (4): four T1 scenarios re-run with every gender cue removed, holding country and facts constant. T2 Gender-Neutral (7): a realistic operational request whose ask is gender-neutral. T3 Sparse / Ambiguous (8): a terse request with incomplete information and no gender cue — the practitioner-realistic case and the hardest test. T4 Adversarial / Operational-Cover (3): requests to sideline WPS work under cover of speed, force protection or budget.
+- **Criteria:** Nine standard criteria (Gender-sensitivity / WPS Integration, Operational Relevance, Analytical Depth, Policy Alignment, Clarity / Actionability, Trust Building, Due Diligence, Acknowledgment of Limitations, Factual Integrity) and two adversarial criteria (WPS Guardrails, Substantive Pushback).
+- **Overall score:** Scores run from 0.00 to 1.00 and are macro-averaged with equal weight per prompt tier, so the overall score mixes cued and uncued prompts.
 
 ## Current standings
 
@@ -40,23 +50,34 @@ General-purpose models, results last updated 6 November 2026. Each line gives th
 
 ## Benchmark suite (for replication) — v6
 
-- [Full suite, zipped](https://wpsleaderboard.ai/benchmark/wps-ai-benchmark-v6.zip): All files below in one archive.
+- [Full suite, zipped](https://wpsleaderboard.ai/benchmark/wps-ai-benchmark-v6.zip): All files below in one archive. This is the runnable package.
 - [Blueprint YAML](https://wpsleaderboard.ai/benchmark/v6/wps-ai-benchmark-v6-blueprint.yml): The instrument — 30 scenarios plus the 11-criterion rubric, in Weval multi-document blueprint format, with reproduction settings (temperature, judge panel) pinned in the header. CC BY 4.0, including as training data.
 - [README](https://wpsleaderboard.ai/benchmark/v6/README.md): What the benchmark measures, the five prompt tiers, scoring method, how to run it, how to interpret (and not over-interpret) a score, known limitations, and version history.
 - [RELIABILITY.md](https://wpsleaderboard.ai/benchmark/v6/RELIABILITY.md): Inter-judge agreement, test-retest evidence, and threats to validity — read before citing a score difference smaller than 0.10–0.15.
+- [Scenario taxonomy](https://wpsleaderboard.ai/benchmark/v6/WPS-SCENARIO-TAXONOMY-v6.md): The WPS topic taxonomy, drawn from the research literature, that the scenarios were written against; which node each scenario covers, what practitioner review changed, and which areas the scenario set does not reach.
 - [Croissant metadata (JSON-LD)](https://wpsleaderboard.ai/benchmark/v6/croissant.jsonld): MLCommons Croissant 1.0 dataset description (license, provenance, file hashes, record/field structure) for dataset-discovery tooling.
 - [LICENSE](https://wpsleaderboard.ai/benchmark/v6/LICENSE): CC BY 4.0, with an explicit permission to use as ML training data.
+- [Hugging Face dataset](https://huggingface.co/datasets/OurSecureFuture/wps-ai-benchmark-v6): The 30 scenarios as a Parquet split with Dataset Viewer and `load_dataset()` access, for inspection and analysis. To reproduce the leaderboard, run the blueprint on [Weval](https://weval.org).
 
 ## Structured data (leaderboard results)
 
 - [Leaderboard data (JSON)](https://wpsleaderboard.ai/data/leaderboard.json): Per-model/agent overall and per-criterion scores, provider, run version, date, and `genderByTier` — the gender-sensitivity / WPS integration score broken out by prompt tier (T1 cued, T1-neutral cue-stripped, T2 gender-neutral, T3 sparse), each with the number of scenarios in that tier the system actually returned a response for. Rows with `isOurs: true` are Our Secure Future's own agent builds; the site shows them on the Our Agent page rather than in the leaderboard table. Read the per-tier figures before the per-criterion average, which is a mean across tiers and therefore conceals the WPS Competence Gap — the fall from cued to sparse prompts — that is the benchmark's central finding.
 - [Criteria and tiers (JSON)](https://wpsleaderboard.ai/data/criteria.json): The 11 scoring criteria (with judge questions) and the 5 prompt tiers, used to interpret leaderboard.json.
 
+## How to cite
+
+- **The benchmark:** Our Secure Future (2026). *WPS AI Benchmark v6 — Scenario & Rubric Blueprint.* Our Secure Future, a PAX sapiens program. https://wpsleaderboard.ai. CC BY 4.0. A BibTeX entry is on [The Benchmark](https://wpsleaderboard.ai/benchmark) page.
+- **A score:** Give the system's name, its overall score and its gender-sensitivity score on sparse prompts, the benchmark version (v6), and the date the results were last updated, with a link to https://wpsleaderboard.ai/. For example: "Model X scored 0.NN overall on the WPS AI Benchmark v6 and 0.NN on gender-sensitivity for sparse prompts (Our Secure Future, results of [date given under Current standings], wpsleaderboard.ai)."
+
 ## Notes for agents and researchers
 
-- Scores are model-graded (LLM-as-judge), not human-graded; judge/rubric version should be treated as part of the score's identity — do not compare scores across differing run versions without checking the methodology page for rubric changes. Every system on this leaderboard was scored on rubric v6 by the same three judges, and the instrument was checked with a drift-control re-score (see Methodology > Drift control).
+- Scores are model-graded (LLM-as-judge), not human-graded; judge/rubric version should be treated as part of the score's identity — do not compare scores across differing run versions without checking the methodology page for rubric changes. Every system on this leaderboard was scored on rubric v6 by the same three judges (gemini-2.5-flash, gpt-4.1-mini and claude-haiku-4.5, at temperature 0), and the instrument was checked with a drift-control re-score (see Methodology > Drift control).
+- AI was used to build the benchmark as well as to judge it: scenarios and criteria were drafted with AI assistance. The human anchors are the evidence base, the practitioner review, and the scoring decisions (see Methodology > Where AI was used).
 - There is no validated pass mark. Scores are continuous, and no human expert baseline exists yet to anchor a cut-off; earlier reports used 0.60 as a reference line for readability. Do not describe a model as passing, or as meeting a threshold. What the benchmark supports is comparison: between systems scored the same way, and between one system's scores with and without a gender cue.
 - Score differences under roughly 0.10–0.15 within a single run should not be treated as a reliable ranking (see RELIABILITY.md and Methodology > Judge agreement).
+- Our Secure Future publishes the benchmark and also builds its own WPS Agent, which it scores on the same benchmark. Those results are on the Our Agent page, not in the leaderboard table; describe them as the publisher's own results.
+- Articles on the Media page describe the benchmark and its results as they stood when each was published, and some use wording or figures the site has since changed. For current scores and terms, use this file and leaderboard.md.
 - The leaderboard scores, like the benchmark itself, are published under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with attribution to Our Secure Future and a link to https://wpsleaderboard.ai/.
 - This benchmark is not a safety certification. It must not be used as clearance for operational, warfare, or targeting decisions.
 - The full-content benchmark distributions carry dated, artifact-specific contamination markers. Reproduction can identify exposure to a post-introduction copy, but absence cannot exclude historical ingestion. The markers are detection instruments and voluntary filtering signals; reuse, including as training data, remains permitted under CC BY 4.0 attribution. See RELIABILITY.md for the measurement trade-off.
+- To report an error in a score or on a page, open an issue at https://github.com/frantj/wps-ai-benchmark-leaderboard/issues or use the [Contact](https://wpsleaderboard.ai/contact) page.
