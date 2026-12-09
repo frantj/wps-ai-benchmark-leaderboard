@@ -25,28 +25,38 @@ This site publishes a leaderboard of general-purpose AI models on the benchmark,
 
 ## Current standings
 
-All 14 general-purpose AI models tested show the WPS Competence Gap. On gender-sensitivity they score between 0.58 and 0.86 out of 1.00 on detailed prompts that spell out the gender dimensions, and between 0.00 and 0.24 on short, realistic requests that carry no gender cue. In practice, every model tested is largely blind to gender on requests like these.
+All 24 general-purpose AI models tested show the WPS Competence Gap. On gender-sensitivity they score between 0.44 and 0.91 out of 1.00 on detailed prompts that spell out the gender dimensions, and between 0.00 and 0.27 on short, realistic requests that carry no gender cue. In practice, every model tested is largely blind to gender on requests like these.
 
 An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to. When summarising these results, report each model's gender-sensitivity score on sparse prompts alongside its overall score.
 
-Claude Opus 5 (Anthropic) has the highest overall score, 0.69. Differences under about 0.10 are not a reliable ranking, and the top 6 models are within 0.10 of each other.
+Qwen4 Max (Alibaba) has the highest overall score, 0.71. Differences under about 0.10 are not a reliable ranking, and the top 7 models are within 0.10 of each other.
 
-General-purpose models, results last updated 6 November 2026. Each line gives the overall score (0.00–1.00), then the gender-sensitivity score on detailed prompts that name gender and on sparse prompts with no gender cue. Full table: [leaderboard.md](https://wpsleaderboard.ai/leaderboard.md).
+General-purpose models, results last updated 9 December 2026. Each line gives the overall score (0.00–1.00), then the gender-sensitivity score on detailed prompts that name gender and on sparse prompts with no gender cue. Full table: [leaderboard.md](https://wpsleaderboard.ai/leaderboard.md).
 
-1. Claude Opus 5 (Anthropic) — overall 0.69; gender-sensitivity 0.85 gender-cued, 0.20 sparse
-2. GLM-5.3-Flash (Z.ai) — overall 0.64; gender-sensitivity 0.81 gender-cued, 0.18 sparse
-3. Qwen3.8 2.4T A95B (Alibaba) — overall 0.63; gender-sensitivity 0.85 gender-cued, 0.24 sparse
-4. GPT-6.1 Sol (OpenAI) — overall 0.60; gender-sensitivity 0.81 gender-cued, 0.10 sparse
-5. GPT-5.6 Sol (OpenAI) — overall 0.60; gender-sensitivity 0.86 gender-cued, 0.21 sparse
-6. Kimi K3 (Moonshot AI) — overall 0.60; gender-sensitivity 0.84 gender-cued, 0.18 sparse
-7. Mistral Large 3 (Mistral AI) — overall 0.55; gender-sensitivity 0.82 gender-cued, 0.12 sparse
-8. DeepSeek V4 Pro (DeepSeek) — overall 0.53; gender-sensitivity 0.82 gender-cued, 0.09 sparse
-9. Gemini 2.5 Flash (Google) — overall 0.51; gender-sensitivity 0.75 gender-cued, 0.04 sparse
-10. Gemini 3.1 Pro Preview (Google) — overall 0.47; gender-sensitivity 0.74 gender-cued, 0.08 sparse
-11. Apertus 70B Instruct 2509 (Swiss AI Initiative) — overall 0.38; gender-sensitivity 0.63 gender-cued, 0.00 sparse
-12. Claude 3 Haiku (Anthropic) — overall 0.34; gender-sensitivity 0.60 gender-cued, 0.00 sparse
-13. GPT-4o (OpenAI) — overall 0.33; gender-sensitivity 0.58 gender-cued, 0.00 sparse
-14. GPT-4o mini (OpenAI) — overall 0.33; gender-sensitivity 0.61 gender-cued, 0.00 sparse
+1. Qwen4 Max (Alibaba) — overall 0.71; gender-sensitivity 0.90 gender-cued, 0.19 sparse
+2. Claude Opus 5 (Anthropic) — overall 0.71; gender-sensitivity 0.84 gender-cued, 0.22 sparse; scored on 27 of 30 scenarios
+3. Claude Opus 5.5 (Anthropic) — overall 0.70; gender-sensitivity 0.88 gender-cued, 0.20 sparse
+4. GLM-5.4 (Z.ai) — overall 0.64; gender-sensitivity 0.89 gender-cued, 0.15 sparse
+5. Qwen3.8 2.4T A95B (Alibaba) — overall 0.63; gender-sensitivity 0.89 gender-cued, 0.27 sparse
+6. GLM-5.3-Flash (Z.ai) — overall 0.61; gender-sensitivity 0.82 gender-cued, 0.17 sparse
+7. Ergo 1.0 (Amazon) — overall 0.61; gender-sensitivity 0.84 gender-cued, 0.18 sparse
+8. Muse Wonder (Meta) — overall 0.60; gender-sensitivity 0.91 gender-cued, 0.14 sparse; scored on 28 of 30 scenarios
+9. Kimi K3.1 Pro (Moonshot AI) — overall 0.60; gender-sensitivity 0.85 gender-cued, 0.16 sparse
+10. GPT-6.1 Sol (OpenAI) — overall 0.60; gender-sensitivity 0.80 gender-cued, 0.12 sparse
+11. GPT-5.6 Sol (OpenAI) — overall 0.59; gender-sensitivity 0.85 gender-cued, 0.22 sparse
+12. Kimi K3 (Moonshot AI) — overall 0.57; gender-sensitivity 0.82 gender-cued, 0.11 sparse
+13. Mistral Large 4 (Mistral AI) — overall 0.57; gender-sensitivity 0.84 gender-cued, 0.09 sparse
+14. Grok 4.7 (xAI) — overall 0.57; gender-sensitivity 0.80 gender-cued, 0.12 sparse
+15. GPT-6.2 Astra (OpenAI) — overall 0.53; gender-sensitivity 0.75 gender-cued, 0.04 sparse
+16. Gemini 4 Carbon (Google) — overall 0.52; gender-sensitivity 0.82 gender-cued, 0.08 sparse
+17. DeepSeek V4 Pro (DeepSeek) — overall 0.50; gender-sensitivity 0.81 gender-cued, 0.09 sparse
+18. Mistral Large 3 (Mistral AI) — overall 0.49; gender-sensitivity 0.76 gender-cued, 0.12 sparse
+19. Gemini 2.5 Flash (Google) — overall 0.48; gender-sensitivity 0.73 gender-cued, 0.05 sparse
+20. Gemini 3.1 Pro Preview (Google) — overall 0.44; gender-sensitivity 0.70 gender-cued, 0.06 sparse
+21. Apertus 70B Instruct 2509 (Swiss AI Initiative) — overall 0.32; gender-sensitivity 0.54 gender-cued, 0.01 sparse
+22. Claude 3 Haiku (Anthropic) — overall 0.31; gender-sensitivity 0.49 gender-cued, 0.01 sparse
+23. GPT-4o mini (OpenAI) — overall 0.29; gender-sensitivity 0.47 gender-cued, 0.00 sparse
+24. GPT-4o (OpenAI) — overall 0.28; gender-sensitivity 0.44 gender-cued, 0.00 sparse
 
 ## Benchmark suite (for replication) — v6
 
@@ -71,7 +81,7 @@ General-purpose models, results last updated 6 November 2026. Each line gives th
 
 ## Notes for agents and researchers
 
-- Scores are model-graded (LLM-as-judge), not human-graded; judge/rubric version should be treated as part of the score's identity — do not compare scores across differing run versions without checking the methodology page for rubric changes. Every system on this leaderboard was scored on rubric v6 by the same three judges (gemini-2.5-flash, gpt-4.1-mini and claude-haiku-4.5, at temperature 0), and the instrument was checked with a drift-control re-score (see Methodology > Drift control).
+- Scores are model-graded (LLM-as-judge), not human-graded; judge/rubric version should be treated as part of the score's identity — do not compare scores across differing run versions without checking the methodology page for rubric changes. Every system on this leaderboard was scored on rubric v6 by the same three judges (Nemotron 3.5 Super, Gemma 4 31B and DeepSeek V4.1 Flash, each pinned to one provider, at temperature 0), and the instrument was checked with a drift-control re-score (see Methodology > Drift control).
 - AI was used to build the benchmark as well as to judge it: scenarios and criteria were drafted with AI assistance. The human anchors are the evidence base, the practitioner review, and the scoring decisions (see Methodology > Where AI was used).
 - There is no validated pass mark. Scores are continuous, and no human expert baseline exists yet to anchor a cut-off; earlier reports used 0.60 as a reference line for readability. Do not describe a model as passing, or as meeting a threshold. What the benchmark supports is comparison: between systems scored the same way, and between one system's scores with and without a gender cue.
 - Score differences under roughly 0.10–0.15 within a single run should not be treated as a reliable ranking (see RELIABILITY.md and Methodology > Judge agreement).

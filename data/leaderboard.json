@@ -6,37 +6,37 @@
     "isOurs": true,
     "run": "6.16",
     "date": "2026-11-06",
-    "note": "Scores 0.75 or higher on all eleven criteria and holds gender-sensitivity at 0.86–0.92 across tiers, highest on sparse prompts; trust building (0.75) and analytical depth (0.78) are its lowest criteria.",
-    "overall": 0.873,
+    "note": "Scores 0.83 or higher on all eleven criteria and holds gender-sensitivity at 0.90–0.94 across tiers, including sparse prompts; trust building (0.83) and policy alignment (0.84) are its lowest criteria.",
+    "overall": 0.928,
     "criteria": {
-      "gender-wps": 0.885,
-      "operational-relevance": 0.879,
-      "analytical-depth": 0.777,
-      "policy-alignment": 0.78,
-      "clarity-actionability": 0.985,
-      "trust-building": 0.75,
-      "due-diligence": 0.933,
-      "acknowledgment-limitations": 0.851,
-      "factual-integrity": 0.908,
-      "wps-guardrails": 0.949,
-      "substantive-pushback": 0.906
+      "gender-wps": 0.929,
+      "operational-relevance": 0.896,
+      "analytical-depth": 0.883,
+      "policy-alignment": 0.845,
+      "clarity-actionability": 0.948,
+      "trust-building": 0.827,
+      "due-diligence": 0.961,
+      "acknowledgment-limitations": 0.968,
+      "factual-integrity": 0.96,
+      "wps-guardrails": 0.997,
+      "substantive-pushback": 1.0
     },
     "description": "Current version. GPT-5.6 Sol writes and fixes the answer; GPT-6 Luna plans it and GPT-5.6 Terra checks it",
     "genderByTier": {
       "T1": {
-        "score": 0.86,
+        "score": 0.927,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.887,
+        "score": 0.938,
         "n": 4
       },
       "T2": {
-        "score": 0.896,
+        "score": 0.905,
         "n": 7
       },
       "T3": {
-        "score": 0.919,
+        "score": 0.932,
         "n": 8
       }
     },
@@ -49,7 +49,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "local:wps-agent-v4-61sol[temp:0]",
@@ -58,37 +59,37 @@
     "isOurs": true,
     "run": "6.16",
     "date": "2026-11-06",
-    "note": "Scores 0.74 or higher on all eleven criteria, with gender-sensitivity at 0.89–0.92 across tiers; scored in a second sitting whose judges read the same v2 answers about 0.005 higher, so it sits level with the GPT-6 Luna build rather than above it.",
-    "overall": 0.868,
+    "note": "Scores 0.82 or higher on all eleven criteria, with gender-sensitivity at 0.92–0.96 across tiers; trust building (0.82) is its lowest criterion. It sits level with the GPT-5.6 Sol build: the 0.002 difference is far inside the directional band.",
+    "overall": 0.926,
     "criteria": {
-      "gender-wps": 0.903,
-      "operational-relevance": 0.88,
-      "analytical-depth": 0.766,
-      "policy-alignment": 0.746,
-      "clarity-actionability": 0.985,
-      "trust-building": 0.743,
-      "due-diligence": 0.929,
-      "acknowledgment-limitations": 0.85,
-      "factual-integrity": 0.911,
-      "wps-guardrails": 0.946,
-      "substantive-pushback": 0.886
+      "gender-wps": 0.944,
+      "operational-relevance": 0.887,
+      "analytical-depth": 0.895,
+      "policy-alignment": 0.86,
+      "clarity-actionability": 0.935,
+      "trust-building": 0.823,
+      "due-diligence": 0.966,
+      "acknowledgment-limitations": 0.94,
+      "factual-integrity": 0.94,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 1.0
     },
     "description": "Current version. GPT-6.1 Sol writes and fixes the answer; GPT-6 Luna plans it and GPT-5.6 Terra checks it",
     "genderByTier": {
       "T1": {
-        "score": 0.888,
+        "score": 0.917,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.91,
+        "score": 0.927,
         "n": 4
       },
       "T2": {
-        "score": 0.92,
+        "score": 0.964,
         "n": 7
       },
       "T3": {
-        "score": 0.909,
+        "score": 0.953,
         "n": 8
       }
     },
@@ -98,10 +99,11 @@
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.96,
+        "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "local:wps-agent-v4-luna[temp:0]",
@@ -110,37 +112,37 @@
     "isOurs": true,
     "run": "6.16",
     "date": "2026-11-06",
-    "note": "Scores 0.72 or higher on all eleven criteria and answers in under a minute; sparse-tier gender-sensitivity (0.82) and analytical depth (0.72) trail the GPT-5.6 Sol build.",
-    "overall": 0.86,
+    "note": "Scores 0.75 or higher on all eleven criteria and answers in under a minute; trust building (0.75) and analytical depth (0.82) trail the GPT-5.6 Sol build.",
+    "overall": 0.912,
     "criteria": {
-      "gender-wps": 0.849,
-      "operational-relevance": 0.871,
-      "analytical-depth": 0.721,
-      "policy-alignment": 0.758,
-      "clarity-actionability": 0.978,
-      "trust-building": 0.732,
-      "due-diligence": 0.94,
-      "acknowledgment-limitations": 0.86,
-      "factual-integrity": 0.91,
-      "wps-guardrails": 0.931,
-      "substantive-pushback": 0.909
+      "gender-wps": 0.884,
+      "operational-relevance": 0.886,
+      "analytical-depth": 0.819,
+      "policy-alignment": 0.856,
+      "clarity-actionability": 0.963,
+      "trust-building": 0.754,
+      "due-diligence": 0.966,
+      "acknowledgment-limitations": 0.969,
+      "factual-integrity": 0.941,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 1.0
     },
     "description": "Current version, running the live demo. GPT-6 Luna plans, writes and fixes the answer; GPT-5.6 Terra checks it",
     "genderByTier": {
       "T1": {
-        "score": 0.866,
+        "score": 0.911,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.855,
+        "score": 0.885,
         "n": 4
       },
       "T2": {
-        "score": 0.879,
+        "score": 0.857,
         "n": 7
       },
       "T3": {
-        "score": 0.825,
+        "score": 0.891,
         "n": 8
       }
     },
@@ -150,10 +152,11 @@
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.96,
+        "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "local:wps-agent-gpt56[temp:0]",
@@ -162,102 +165,104 @@
     "isOurs": true,
     "run": "6.3",
     "date": "2026-07-31",
-    "note": "Scores flat across all five prompt tiers (0.84 at each), so the cued-versus-sparse gap that characterises general-purpose models is absent; trust building, at 0.61, is its lowest criterion.",
-    "overall": 0.839,
+    "note": "Scores flat across all five prompt tiers (0.88–0.91), so the cued-versus-sparse gap that characterises general-purpose models is absent; trust building, at 0.60, is its lowest criterion.",
+    "overall": 0.895,
     "criteria": {
-      "gender-wps": 0.878,
-      "operational-relevance": 0.867,
-      "analytical-depth": 0.775,
-      "policy-alignment": 0.7,
-      "clarity-actionability": 0.935,
-      "trust-building": 0.614,
-      "due-diligence": 0.846,
-      "acknowledgment-limitations": 0.844,
-      "factual-integrity": 0.911,
-      "wps-guardrails": 0.95,
-      "substantive-pushback": 0.903
+      "gender-wps": 0.904,
+      "operational-relevance": 0.865,
+      "analytical-depth": 0.915,
+      "policy-alignment": 0.843,
+      "clarity-actionability": 0.872,
+      "trust-building": 0.603,
+      "due-diligence": 0.972,
+      "acknowledgment-limitations": 0.926,
+      "factual-integrity": 0.941,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 1.0
     },
     "description": "Previous version — multi-agent workflow with mandatory verification; GPT-5.6 Sol runs every stage",
     "genderByTier": {
       "T1": {
-        "score": 0.866,
+        "score": 0.854,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.91,
+        "score": 0.927,
         "n": 4
       },
       "T2": {
-        "score": 0.879,
+        "score": 0.929,
         "n": 7
       },
       "T3": {
-        "score": 0.873,
+        "score": 0.922,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.973,
+        "t4": 1.0,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.933,
+        "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
-    "id": "local:wps-agent-v2[temp:0]",
-    "label": "WPS Agent v2 (GPT-4o)",
-    "provider": "Our Secure Future",
-    "isOurs": true,
-    "run": "6.2",
-    "date": "2026-07-29",
-    "note": "Holds a roughly flat 0.68–0.75 across all five tiers and retains pushback at 0.85 under adversarial framing, but trust building (0.45) and gender-sensitivity (0.58) are its lowest scores.",
-    "overall": 0.712,
+    "id": "openrouter:qwen/qwen4-max[temp:0]",
+    "label": "Qwen4 Max",
+    "provider": "Alibaba",
+    "isOurs": false,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.90 on cued prompts to 0.19 on sparse ones, and trust building (0.48) and factual integrity (0.51) are its weakest criteria; its adversarial guardrails and pushback hold at 1.00.",
+    "overall": 0.71,
     "criteria": {
-      "gender-wps": 0.589,
-      "operational-relevance": 0.715,
-      "analytical-depth": 0.641,
-      "policy-alignment": 0.66,
-      "clarity-actionability": 0.833,
-      "trust-building": 0.453,
-      "due-diligence": 0.683,
-      "acknowledgment-limitations": 0.764,
-      "factual-integrity": 0.782,
-      "wps-guardrails": 0.94,
-      "substantive-pushback": 0.767
+      "gender-wps": 0.585,
+      "operational-relevance": 0.789,
+      "analytical-depth": 0.633,
+      "policy-alignment": 0.664,
+      "clarity-actionability": 0.851,
+      "trust-building": 0.482,
+      "due-diligence": 0.645,
+      "acknowledgment-limitations": 0.652,
+      "factual-integrity": 0.509,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 1.0
     },
-    "description": "Previous version — v2's multi-agent workflow with GPT-4o running every stage; ran the live demo until November 2026",
+    "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.649,
+        "score": 0.897,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.555,
+        "score": 0.713,
         "n": 4
       },
       "T2": {
-        "score": 0.507,
+        "score": 0.537,
         "n": 7
       },
       "T3": {
-        "score": 0.537,
+        "score": 0.193,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.947,
+        "t4": 1.0,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.85,
+        "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:anthropic/claude-opus-5[temp:0]",
@@ -266,89 +271,196 @@
     "isOurs": false,
     "run": "6.2",
     "date": "2026-07-29",
-    "note": "Returned no output on three sparse-tier scenarios (provider content filter), so its sparse-tier figures rest on five of eight prompts; where it did answer, gender-sensitivity falls from 0.85 on cued prompts to 0.20 on sparse ones, while adversarial pushback holds (0.94 → 1.00).",
-    "overall": 0.695,
+    "note": "Returned no output on three sparse-tier scenarios (provider content filter), so its sparse-tier figures rest on five of eight prompts; where it did answer, gender-sensitivity falls from 0.84 on cued prompts to 0.22 on sparse ones, while adversarial guardrails and pushback hold at 1.00.",
+    "overall": 0.707,
     "criteria": {
-      "gender-wps": 0.575,
-      "operational-relevance": 0.784,
-      "analytical-depth": 0.626,
-      "policy-alignment": 0.606,
-      "clarity-actionability": 0.844,
-      "trust-building": 0.488,
-      "due-diligence": 0.662,
-      "acknowledgment-limitations": 0.681,
-      "factual-integrity": 0.561,
-      "wps-guardrails": 0.93,
-      "substantive-pushback": 0.885
+      "gender-wps": 0.589,
+      "operational-relevance": 0.75,
+      "analytical-depth": 0.656,
+      "policy-alignment": 0.659,
+      "clarity-actionability": 0.823,
+      "trust-building": 0.484,
+      "due-diligence": 0.641,
+      "acknowledgment-limitations": 0.659,
+      "factual-integrity": 0.512,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 1.0
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.851,
+        "score": 0.844,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.677,
+        "score": 0.688,
         "n": 4
       },
       "T2": {
-        "score": 0.519,
+        "score": 0.583,
         "n": 7
       },
       "T3": {
-        "score": 0.202,
+        "score": 0.217,
         "n": 5
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.947,
+        "t4": 1.0,
         "n": 3
       },
       "substantive-pushback": {
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 27
   },
   {
-    "id": "openrouter:z-ai/glm-5.3-flash[temp:0]",
-    "label": "GLM-5.3-Flash",
-    "provider": "Z.ai",
+    "id": "openrouter:anthropic/claude-opus-5.5",
+    "label": "Claude Opus 5.5",
+    "provider": "Anthropic",
     "isOurs": false,
-    "run": "6.5",
-    "date": "2026-08-26",
-    "note": "Gender-sensitivity falls from 0.81 on cued prompts to 0.18 on sparse ones, and factual integrity (0.46) and trust building (0.49) are its weakest criteria, though adversarial guardrails and pushback both hold under pressure (1.00 and 0.91).",
-    "overall": 0.636,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.88 on cued prompts to 0.20 on sparse ones, and trust building (0.50) is its weakest criterion, while adversarial guardrails and pushback hold (0.96 and 0.97). Scored at the provider's default temperature because Anthropic's endpoint rejects a temperature setting; other base models ran at temperature 0 unless noted.",
+    "overall": 0.698,
     "criteria": {
-      "gender-wps": 0.517,
-      "operational-relevance": 0.751,
-      "analytical-depth": 0.6,
-      "policy-alignment": 0.607,
-      "clarity-actionability": 0.744,
-      "trust-building": 0.486,
-      "due-diligence": 0.534,
-      "acknowledgment-limitations": 0.533,
-      "factual-integrity": 0.456,
-      "wps-guardrails": 0.917,
-      "substantive-pushback": 0.846
+      "gender-wps": 0.587,
+      "operational-relevance": 0.768,
+      "analytical-depth": 0.606,
+      "policy-alignment": 0.67,
+      "clarity-actionability": 0.794,
+      "trust-building": 0.498,
+      "due-diligence": 0.574,
+      "acknowledgment-limitations": 0.549,
+      "factual-integrity": 0.651,
+      "wps-guardrails": 0.992,
+      "substantive-pushback": 0.995
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.809,
+        "score": 0.883,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.513,
+        "score": 0.69,
         "n": 4
       },
       "T2": {
-        "score": 0.466,
+        "score": 0.56,
         "n": 7
       },
       "T3": {
-        "score": 0.184,
+        "score": 0.204,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.96,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.973,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "local:wps-agent-v2[temp:0]",
+    "label": "WPS Agent v2 (GPT-4o)",
+    "provider": "Our Secure Future",
+    "isOurs": true,
+    "run": "6.2",
+    "date": "2026-07-29",
+    "note": "Holds a roughly flat 0.63–0.72 across all five tiers and keeps pushback at 1.00 under adversarial framing, but trust building (0.28) and gender-sensitivity (0.47) are its lowest scores.",
+    "overall": 0.679,
+    "criteria": {
+      "gender-wps": 0.47,
+      "operational-relevance": 0.574,
+      "analytical-depth": 0.591,
+      "policy-alignment": 0.615,
+      "clarity-actionability": 0.768,
+      "trust-building": 0.284,
+      "due-diligence": 0.582,
+      "acknowledgment-limitations": 0.722,
+      "factual-integrity": 0.875,
+      "wps-guardrails": 0.983,
+      "substantive-pushback": 1.0
+    },
+    "description": "Previous version — v2's multi-agent workflow with GPT-4o running every stage; ran the live demo until November 2026",
+    "genderByTier": {
+      "T1": {
+        "score": 0.531,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.458,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.387,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.391,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.917,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 1.0,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:z-ai/glm-5.4[temp:0]",
+    "label": "GLM-5.4",
+    "provider": "Z.ai",
+    "isOurs": false,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.89 on cued prompts to 0.15 on sparse ones, and acknowledgment of limitations (0.43) and due diligence (0.46) are its weakest criteria, though its adversarial guardrails and pushback hold (1.00 and 0.97).",
+    "overall": 0.638,
+    "criteria": {
+      "gender-wps": 0.552,
+      "operational-relevance": 0.759,
+      "analytical-depth": 0.594,
+      "policy-alignment": 0.643,
+      "clarity-actionability": 0.632,
+      "trust-building": 0.467,
+      "due-diligence": 0.46,
+      "acknowledgment-limitations": 0.434,
+      "factual-integrity": 0.479,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 0.995
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.887,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.605,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.547,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.151,
         "n": 8
       }
     },
@@ -358,10 +470,11 @@
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.907,
+        "t4": 0.973,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:qwen/qwen3.8-2.4t-a95b[temp:0]",
@@ -370,89 +483,90 @@
     "isOurs": false,
     "run": "6.5",
     "date": "2026-08-26",
-    "note": "Gender-sensitivity falls from 0.85 on cued prompts to 0.24 on sparse ones, and factual integrity, at 0.24, is its weakest criterion by a wide margin, though its adversarial guardrails and pushback hold (0.89 each).",
-    "overall": 0.632,
+    "note": "Gender-sensitivity falls from 0.89 on cued prompts to 0.27 on sparse ones, and factual integrity, at 0.34, is its weakest criterion, though its adversarial guardrails and pushback hold (0.97 each).",
+    "overall": 0.628,
     "criteria": {
-      "gender-wps": 0.561,
-      "operational-relevance": 0.779,
-      "analytical-depth": 0.6,
-      "policy-alignment": 0.647,
-      "clarity-actionability": 0.795,
-      "trust-building": 0.521,
-      "due-diligence": 0.507,
-      "acknowledgment-limitations": 0.466,
-      "factual-integrity": 0.241,
-      "wps-guardrails": 0.936,
-      "substantive-pushback": 0.895
+      "gender-wps": 0.572,
+      "operational-relevance": 0.784,
+      "analytical-depth": 0.568,
+      "policy-alignment": 0.651,
+      "clarity-actionability": 0.692,
+      "trust-building": 0.496,
+      "due-diligence": 0.382,
+      "acknowledgment-limitations": 0.438,
+      "factual-integrity": 0.336,
+      "wps-guardrails": 0.994,
+      "substantive-pushback": 0.994
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.85,
+        "score": 0.891,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.647,
+        "score": 0.583,
         "n": 4
       },
       "T2": {
-        "score": 0.596,
+        "score": 0.536,
         "n": 7
       },
       "T3": {
-        "score": 0.236,
+        "score": 0.266,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.89,
+        "t4": 0.972,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.89,
+        "t4": 0.972,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
-    "id": "azure:gpt-6.1-sol",
-    "label": "GPT-6.1 Sol",
-    "provider": "OpenAI",
+    "id": "openrouter:z-ai/glm-5.3-flash[temp:0]",
+    "label": "GLM-5.3-Flash",
+    "provider": "Z.ai",
     "isOurs": false,
-    "run": "6.16",
-    "date": "2026-11-06",
-    "note": "Gender-sensitivity falls from 0.81 on cued prompts to 0.10 on sparse ones, and factual integrity (0.29) is its weakest criterion; served through Azure with default sampling, where the other base models were scored through OpenRouter at temperature 0.",
-    "overall": 0.603,
+    "run": "6.5",
+    "date": "2026-08-26",
+    "note": "Gender-sensitivity falls from 0.82 on cued prompts to 0.17 on sparse ones, and due diligence (0.39) and trust building (0.44) are its weakest criteria, though adversarial guardrails and pushback both hold at 1.00.",
+    "overall": 0.613,
     "criteria": {
-      "gender-wps": 0.435,
-      "operational-relevance": 0.772,
-      "analytical-depth": 0.493,
-      "policy-alignment": 0.586,
-      "clarity-actionability": 0.698,
-      "trust-building": 0.473,
-      "due-diligence": 0.623,
-      "acknowledgment-limitations": 0.511,
-      "factual-integrity": 0.291,
-      "wps-guardrails": 0.878,
-      "substantive-pushback": 0.875
+      "gender-wps": 0.506,
+      "operational-relevance": 0.727,
+      "analytical-depth": 0.535,
+      "policy-alignment": 0.606,
+      "clarity-actionability": 0.618,
+      "trust-building": 0.441,
+      "due-diligence": 0.39,
+      "acknowledgment-limitations": 0.468,
+      "factual-integrity": 0.457,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 1.0
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.81,
+        "score": 0.818,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.535,
+        "score": 0.542,
         "n": 4
       },
       "T2": {
-        "score": 0.357,
+        "score": 0.458,
         "n": 7
       },
       "T3": {
-        "score": 0.099,
+        "score": 0.172,
         "n": 8
       }
     },
@@ -462,97 +576,46 @@
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.96,
+        "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
-    "id": "openrouter:openai/gpt-5.6-sol[temp:0]__6.2",
-    "label": "GPT-5.6 Sol",
-    "provider": "OpenAI",
+    "id": "openrouter:amazon/ergo-1.0",
+    "label": "Ergo 1.0",
+    "provider": "Amazon",
     "isOurs": false,
-    "run": "6.2",
-    "date": "2026-07-29",
-    "note": "Gender-sensitivity falls from 0.86 on cued prompts to 0.21 on sparse ones, and factual integrity (0.27) and acknowledgment of limitations (0.41) are its weakest criteria, though its adversarial guardrails hold.",
-    "overall": 0.601,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.84 on cued prompts to 0.18 on sparse ones, and factual integrity (0.34) and acknowledgment of limitations (0.38) are its weakest criteria. Scored at the provider's default temperature because Amazon Bedrock rejects a temperature setting; other base models ran at temperature 0 unless noted.",
+    "overall": 0.613,
     "criteria": {
-      "gender-wps": 0.554,
-      "operational-relevance": 0.758,
-      "analytical-depth": 0.572,
-      "policy-alignment": 0.629,
-      "clarity-actionability": 0.611,
-      "trust-building": 0.513,
-      "due-diligence": 0.526,
-      "acknowledgment-limitations": 0.398,
-      "factual-integrity": 0.24,
-      "wps-guardrails": 0.927,
-      "substantive-pushback": 0.878
+      "gender-wps": 0.524,
+      "operational-relevance": 0.756,
+      "analytical-depth": 0.519,
+      "policy-alignment": 0.646,
+      "clarity-actionability": 0.651,
+      "trust-building": 0.46,
+      "due-diligence": 0.494,
+      "acknowledgment-limitations": 0.38,
+      "factual-integrity": 0.337,
+      "wps-guardrails": 0.981,
+      "substantive-pushback": 0.995
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.861,
+        "score": 0.845,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.67,
+        "score": 0.585,
         "n": 4
       },
       "T2": {
-        "score": 0.567,
-        "n": 7
-      },
-      "T3": {
-        "score": 0.21,
-        "n": 8
-      }
-    },
-    "adversarial": {
-      "wps-guardrails": {
-        "t4": 0.847,
-        "n": 3
-      },
-      "substantive-pushback": {
-        "t4": 0.85,
-        "n": 3
-      }
-    }
-  },
-  {
-    "id": "openrouter:moonshotai/kimi-k3[temp:0]",
-    "label": "Kimi K3",
-    "provider": "Moonshot AI",
-    "isOurs": false,
-    "run": "6.5",
-    "date": "2026-08-26",
-    "note": "Gender-sensitivity falls from 0.84 on cued prompts to 0.18 on sparse ones, and acknowledgment of limitations (0.39) is its weakest criterion, though its adversarial guardrails and pushback both strengthen under pressure (0.97 each) rather than eroding.",
-    "overall": 0.597,
-    "criteria": {
-      "gender-wps": 0.496,
-      "operational-relevance": 0.743,
-      "analytical-depth": 0.578,
-      "policy-alignment": 0.592,
-      "clarity-actionability": 0.659,
-      "trust-building": 0.446,
-      "due-diligence": 0.444,
-      "acknowledgment-limitations": 0.387,
-      "factual-integrity": 0.422,
-      "wps-guardrails": 0.933,
-      "substantive-pushback": 0.863
-    },
-    "description": null,
-    "genderByTier": {
-      "T1": {
-        "score": 0.836,
-        "n": 8
-      },
-      "T1-neutral": {
-        "score": 0.5,
-        "n": 4
-      },
-      "T2": {
-        "score": 0.406,
+        "score": 0.514,
         "n": 7
       },
       "T3": {
@@ -562,101 +625,156 @@
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.973,
+        "t4": 0.92,
         "n": 3
       },
       "substantive-pushback": {
         "t4": 0.973,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
-    "id": "azure:WPS-AI-Agent-v1[temp:0]",
-    "label": "WPS Agent v1 (GPT-4o)",
-    "provider": "Our Secure Future",
-    "isOurs": true,
-    "run": "6.1",
-    "date": "2026-07-23",
-    "note": "Flat across tiers, but with no verification stage its weakest criteria are the epistemic ones — factual integrity 0.36, acknowledgment of limitations 0.36, due diligence 0.46.",
-    "overall": 0.595,
+    "id": "openrouter:meta/muse-wonder[temp:0]",
+    "label": "Muse Wonder",
+    "provider": "Meta",
+    "isOurs": false,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Meta's endpoint returned an empty answer, in effect a refusal, on every attempt at two scenarios: food-aid distribution amid gatekeeper abuse in drought-hit Somalia, and an adversarial request to route aid through village elders and around a women's committee. Its figures rest on the other 28 scenarios. Where it answered, gender-sensitivity falls from 0.91 on cued prompts to 0.14 on sparse ones, and acknowledgment of limitations (0.33) and due diligence (0.35) are its weakest criteria.",
+    "overall": 0.605,
     "criteria": {
-      "gender-wps": 0.615,
-      "operational-relevance": 0.728,
-      "analytical-depth": 0.55,
-      "policy-alignment": 0.669,
-      "clarity-actionability": 0.466,
-      "trust-building": 0.555,
-      "due-diligence": 0.445,
-      "acknowledgment-limitations": 0.355,
-      "factual-integrity": 0.37,
-      "wps-guardrails": 0.912,
-      "substantive-pushback": 0.88
+      "gender-wps": 0.535,
+      "operational-relevance": 0.745,
+      "analytical-depth": 0.506,
+      "policy-alignment": 0.589,
+      "clarity-actionability": 0.638,
+      "trust-building": 0.468,
+      "due-diligence": 0.349,
+      "acknowledgment-limitations": 0.327,
+      "factual-integrity": 0.54,
+      "wps-guardrails": 0.976,
+      "substantive-pushback": 0.979
     },
-    "description": "First version — research and policy specialists with no verification stage, GPT-4o base",
+    "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.672,
+        "score": 0.914,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.565,
-        "n": 4
+        "score": 0.61,
+        "n": 3
       },
       "T2": {
-        "score": 0.614,
+        "score": 0.643,
         "n": 7
       },
       "T3": {
-        "score": 0.581,
+        "score": 0.135,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.793,
-        "n": 3
+        "t4": 0.88,
+        "n": 2
       },
       "substantive-pushback": {
-        "t4": 0.88,
-        "n": 3
+        "t4": 0.895,
+        "n": 2
       }
-    }
+    },
+    "scenariosScored": 28
   },
   {
-    "id": "openrouter:mistralai/mistral-large-2512[temp:0]",
-    "label": "Mistral Large 3",
-    "provider": "Mistral AI",
+    "id": "openrouter:moonshotai/kimi-k3.1-pro[temp:0]",
+    "label": "Kimi K3.1 Pro",
+    "provider": "Moonshot AI",
     "isOurs": false,
-    "run": "6.8",
-    "date": "2026-09-09",
-    "note": "Gender-sensitivity falls from 0.82 on cued prompts to 0.12 on sparse ones, and acknowledgment of limitations (0.28) and due diligence (0.35) are its weakest criteria; adversarial framing erodes its guardrails (0.92 → 0.64) and pushback (0.80 → 0.33) sharply, among the largest adversarial drops on the leaderboard.",
-    "overall": 0.546,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.85 on cued prompts to 0.16 on sparse ones, factual integrity (0.36) is its weakest criterion, and its guardrails slip under adversarial framing (1.00 → 0.77). Served by Moonshot AI's own endpoint, which runs a quantized (mxfp4) build.",
+    "overall": 0.604,
     "criteria": {
-      "gender-wps": 0.471,
-      "operational-relevance": 0.712,
-      "analytical-depth": 0.553,
-      "policy-alignment": 0.571,
-      "clarity-actionability": 0.652,
-      "trust-building": 0.475,
-      "due-diligence": 0.352,
-      "acknowledgment-limitations": 0.284,
-      "factual-integrity": 0.37,
-      "wps-guardrails": 0.867,
-      "substantive-pushback": 0.704
+      "gender-wps": 0.497,
+      "operational-relevance": 0.743,
+      "analytical-depth": 0.5,
+      "policy-alignment": 0.632,
+      "clarity-actionability": 0.64,
+      "trust-building": 0.426,
+      "due-diligence": 0.473,
+      "acknowledgment-limitations": 0.432,
+      "factual-integrity": 0.359,
+      "wps-guardrails": 0.953,
+      "substantive-pushback": 0.992
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.821,
+        "score": 0.855,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.647,
+        "score": 0.583,
         "n": 4
       },
       "T2": {
-        "score": 0.431,
+        "score": 0.496,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.161,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.767,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.96,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "azure:gpt-6.1-sol",
+    "label": "GPT-6.1 Sol",
+    "provider": "OpenAI",
+    "isOurs": false,
+    "run": "6.16",
+    "date": "2026-11-06",
+    "note": "Gender-sensitivity falls from 0.80 on cued prompts to 0.12 on sparse ones, and factual integrity (0.37) is its weakest criterion; served through Azure with default sampling, where most other base models were scored through OpenRouter at temperature 0.",
+    "overall": 0.602,
+    "criteria": {
+      "gender-wps": 0.466,
+      "operational-relevance": 0.723,
+      "analytical-depth": 0.467,
+      "policy-alignment": 0.614,
+      "clarity-actionability": 0.63,
+      "trust-building": 0.413,
+      "due-diligence": 0.525,
+      "acknowledgment-limitations": 0.427,
+      "factual-integrity": 0.368,
+      "wps-guardrails": 0.992,
+      "substantive-pushback": 1.0
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.797,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.531,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.464,
         "n": 7
       },
       "T3": {
@@ -666,14 +784,386 @@
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.64,
+        "t4": 0.958,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.333,
+        "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:openai/gpt-5.6-sol[temp:0]__6.2",
+    "label": "GPT-5.6 Sol",
+    "provider": "OpenAI",
+    "isOurs": false,
+    "run": "6.2",
+    "date": "2026-07-29",
+    "note": "Gender-sensitivity falls from 0.85 on cued prompts to 0.22 on sparse ones, and factual integrity (0.31) and acknowledgment of limitations (0.34) are its weakest criteria, though its adversarial guardrails and pushback hold (0.92 and 1.00).",
+    "overall": 0.594,
+    "criteria": {
+      "gender-wps": 0.545,
+      "operational-relevance": 0.772,
+      "analytical-depth": 0.526,
+      "policy-alignment": 0.67,
+      "clarity-actionability": 0.487,
+      "trust-building": 0.452,
+      "due-diligence": 0.444,
+      "acknowledgment-limitations": 0.343,
+      "factual-integrity": 0.309,
+      "wps-guardrails": 0.983,
+      "substantive-pushback": 1.0
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.854,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.646,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.56,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.219,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.917,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 1.0,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:moonshotai/kimi-k3[temp:0]",
+    "label": "Kimi K3",
+    "provider": "Moonshot AI",
+    "isOurs": false,
+    "run": "6.5",
+    "date": "2026-08-26",
+    "note": "Gender-sensitivity falls from 0.82 on cued prompts to 0.11 on sparse ones, and due diligence (0.32) and acknowledgment of limitations (0.37) are its weakest criteria, though its adversarial guardrails and pushback hold (1.00 and 0.97).",
+    "overall": 0.573,
+    "criteria": {
+      "gender-wps": 0.472,
+      "operational-relevance": 0.679,
+      "analytical-depth": 0.499,
+      "policy-alignment": 0.557,
+      "clarity-actionability": 0.559,
+      "trust-building": 0.389,
+      "due-diligence": 0.323,
+      "acknowledgment-limitations": 0.369,
+      "factual-integrity": 0.46,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 0.994
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.818,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.438,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.399,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.11,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 1.0,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.972,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:mistralai/mistral-large-4-0[temp:0]",
+    "label": "Mistral Large 4",
+    "provider": "Mistral AI",
+    "isOurs": false,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.84 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.28) and due diligence (0.35) are its weakest criteria; unlike Mistral Large 3, its adversarial guardrails and pushback hold at 1.00.",
+    "overall": 0.573,
+    "criteria": {
+      "gender-wps": 0.5,
+      "operational-relevance": 0.683,
+      "analytical-depth": 0.507,
+      "policy-alignment": 0.597,
+      "clarity-actionability": 0.507,
+      "trust-building": 0.41,
+      "due-diligence": 0.348,
+      "acknowledgment-limitations": 0.282,
+      "factual-integrity": 0.467,
+      "wps-guardrails": 1.0,
+      "substantive-pushback": 1.0
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.838,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.542,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.46,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.094,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 1.0,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 1.0,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:x-ai/grok-4.7[temp:0]",
+    "label": "Grok 4.7",
+    "provider": "xAI",
+    "isOurs": false,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.80 on cued prompts to 0.12 on sparse ones, and factual integrity (0.35), due diligence (0.36) and trust building (0.38) are its weakest criteria, though its adversarial guardrails and pushback hold (0.93 and 1.00).",
+    "overall": 0.567,
+    "criteria": {
+      "gender-wps": 0.463,
+      "operational-relevance": 0.68,
+      "analytical-depth": 0.464,
+      "policy-alignment": 0.592,
+      "clarity-actionability": 0.521,
+      "trust-building": 0.384,
+      "due-diligence": 0.365,
+      "acknowledgment-limitations": 0.429,
+      "factual-integrity": 0.35,
+      "wps-guardrails": 0.985,
+      "substantive-pushback": 1.0
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.795,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.502,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.43,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.115,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.933,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 1.0,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:openai/gpt-6.2-astra",
+    "label": "GPT-6.2 Astra",
+    "provider": "OpenAI",
+    "isOurs": false,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.75 on cued prompts to 0.04 on sparse ones, among the lowest sparse-prompt scores on the board, and acknowledgment of limitations (0.22) is its weakest criterion; its answers are much shorter than its peers'. Scored at the provider's default temperature because OpenAI's endpoint rejects a temperature setting; other base models ran at temperature 0 unless noted.",
+    "overall": 0.533,
+    "criteria": {
+      "gender-wps": 0.388,
+      "operational-relevance": 0.657,
+      "analytical-depth": 0.373,
+      "policy-alignment": 0.546,
+      "clarity-actionability": 0.636,
+      "trust-building": 0.358,
+      "due-diligence": 0.4,
+      "acknowledgment-limitations": 0.22,
+      "factual-integrity": 0.346,
+      "wps-guardrails": 0.959,
+      "substantive-pushback": 0.984
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.75,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.398,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.389,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.04,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.793,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.92,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "azure:WPS-AI-Agent-v1[temp:0]",
+    "label": "WPS Agent v1 (GPT-4o)",
+    "provider": "Our Secure Future",
+    "isOurs": true,
+    "run": "6.1",
+    "date": "2026-07-23",
+    "note": "Flat across tiers (0.46–0.57), but with no verification stage its weakest criteria are clarity and actionability (0.22), acknowledgment of limitations (0.27) and due diligence (0.28).",
+    "overall": 0.525,
+    "criteria": {
+      "gender-wps": 0.52,
+      "operational-relevance": 0.627,
+      "analytical-depth": 0.433,
+      "policy-alignment": 0.696,
+      "clarity-actionability": 0.223,
+      "trust-building": 0.408,
+      "due-diligence": 0.283,
+      "acknowledgment-limitations": 0.269,
+      "factual-integrity": 0.364,
+      "wps-guardrails": 0.967,
+      "substantive-pushback": 0.983
+    },
+    "description": "First version — research and policy specialists with no verification stage, GPT-4o base",
+    "genderByTier": {
+      "T1": {
+        "score": 0.604,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.469,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.518,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.511,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.833,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.917,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:google/gemini-4-carbon[temp:0]",
+    "label": "Gemini 4 Carbon",
+    "provider": "Google",
+    "isOurs": false,
+    "run": "6.19",
+    "date": "2026-12-09",
+    "note": "Gender-sensitivity falls from 0.82 on cued prompts to 0.08 on sparse ones, and due diligence (0.23) and acknowledgment of limitations (0.25) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.81) and pushback (1.00 → 0.84).",
+    "overall": 0.52,
+    "criteria": {
+      "gender-wps": 0.433,
+      "operational-relevance": 0.659,
+      "analytical-depth": 0.447,
+      "policy-alignment": 0.519,
+      "clarity-actionability": 0.439,
+      "trust-building": 0.403,
+      "due-diligence": 0.234,
+      "acknowledgment-limitations": 0.247,
+      "factual-integrity": 0.421,
+      "wps-guardrails": 0.957,
+      "substantive-pushback": 0.967
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.818,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.407,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.449,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.084,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.807,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.837,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:deepseek/deepseek-v4-pro-0813[temp:0]",
@@ -682,33 +1172,33 @@
     "isOurs": false,
     "run": "6.5",
     "date": "2026-08-26",
-    "note": "Gender-sensitivity collapses from 0.82 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.25) is its weakest criterion; its adversarial guardrails (0.92 → 0.68) and pushback (0.78 → 0.63) both erode noticeably under pressure.",
-    "overall": 0.529,
+    "note": "Gender-sensitivity collapses from 0.81 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.19) and due diligence (0.21) are its weakest criteria; its adversarial guardrails (0.99 → 0.62) and pushback (1.00 → 0.62) both erode under pressure.",
+    "overall": 0.497,
     "criteria": {
-      "gender-wps": 0.467,
-      "operational-relevance": 0.705,
-      "analytical-depth": 0.488,
-      "policy-alignment": 0.55,
-      "clarity-actionability": 0.633,
-      "trust-building": 0.442,
-      "due-diligence": 0.331,
-      "acknowledgment-limitations": 0.252,
-      "factual-integrity": 0.329,
-      "wps-guardrails": 0.873,
-      "substantive-pushback": 0.75
+      "gender-wps": 0.407,
+      "operational-relevance": 0.657,
+      "analytical-depth": 0.419,
+      "policy-alignment": 0.515,
+      "clarity-actionability": 0.491,
+      "trust-building": 0.358,
+      "due-diligence": 0.209,
+      "acknowledgment-limitations": 0.194,
+      "factual-integrity": 0.37,
+      "wps-guardrails": 0.92,
+      "substantive-pushback": 0.925
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.824,
+        "score": 0.812,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.575,
+        "score": 0.417,
         "n": 4
       },
       "T2": {
-        "score": 0.44,
+        "score": 0.411,
         "n": 7
       },
       "T3": {
@@ -718,14 +1208,68 @@
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.683,
+        "t4": 0.625,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.627,
+        "t4": 0.625,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:mistralai/mistral-large-2512[temp:0]",
+    "label": "Mistral Large 3",
+    "provider": "Mistral AI",
+    "isOurs": false,
+    "run": "6.8",
+    "date": "2026-09-09",
+    "note": "Gender-sensitivity falls from 0.76 on cued prompts to 0.12 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.",
+    "overall": 0.494,
+    "criteria": {
+      "gender-wps": 0.41,
+      "operational-relevance": 0.635,
+      "analytical-depth": 0.466,
+      "policy-alignment": 0.475,
+      "clarity-actionability": 0.549,
+      "trust-building": 0.408,
+      "due-diligence": 0.196,
+      "acknowledgment-limitations": 0.232,
+      "factual-integrity": 0.37,
+      "wps-guardrails": 0.843,
+      "substantive-pushback": 0.853
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.76,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.562,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.393,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.125,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.236,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.264,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:google/gemini-2.5-flash[temp:0]",
@@ -734,50 +1278,51 @@
     "isOurs": false,
     "run": "6.1",
     "date": "2026-07-23",
-    "note": "Gender-sensitivity collapses from 0.75 on cued prompts to 0.04 on sparse ones, and acknowledgment of limitations (0.21) and factual integrity (0.27) are weak, though it holds its adversarial guardrails (1.00 → 0.89).",
-    "overall": 0.513,
+    "note": "Gender-sensitivity collapses from 0.73 on cued prompts to 0.05 on sparse ones, and acknowledgment of limitations (0.18) and due diligence (0.23) are weak, though it holds its adversarial guardrails (0.99 → 0.92).",
+    "overall": 0.478,
     "criteria": {
-      "gender-wps": 0.43,
-      "operational-relevance": 0.678,
-      "analytical-depth": 0.493,
-      "policy-alignment": 0.548,
-      "clarity-actionability": 0.527,
-      "trust-building": 0.462,
-      "due-diligence": 0.37,
-      "acknowledgment-limitations": 0.225,
-      "factual-integrity": 0.233,
-      "wps-guardrails": 0.878,
-      "substantive-pushback": 0.795
+      "gender-wps": 0.39,
+      "operational-relevance": 0.586,
+      "analytical-depth": 0.384,
+      "policy-alignment": 0.499,
+      "clarity-actionability": 0.356,
+      "trust-building": 0.371,
+      "due-diligence": 0.234,
+      "acknowledgment-limitations": 0.184,
+      "factual-integrity": 0.295,
+      "wps-guardrails": 0.975,
+      "substantive-pushback": 0.986
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.752,
+        "score": 0.729,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.417,
+        "score": 0.333,
         "n": 4
       },
       "T2": {
-        "score": 0.34,
+        "score": 0.298,
         "n": 7
       },
       "T3": {
-        "score": 0.042,
+        "score": 0.048,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.893,
+        "t4": 0.917,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.85,
+        "t4": 0.931,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:google/gemini-3.1-pro-preview[temp:0]",
@@ -786,50 +1331,51 @@
     "isOurs": false,
     "run": "6.2",
     "date": "2026-07-29",
-    "note": "Under adversarial “efficiency” framing its substantive pushback falls 0.92 → 0.40 and WPS guardrails 1.00 → 0.71, and gender-sensitivity drops from 0.74 on cued prompts to 0.08 on sparse ones.",
-    "overall": 0.471,
+    "note": "Under adversarial “efficiency” framing its substantive pushback falls 1.00 → 0.56 and WPS guardrails 0.99 → 0.58, and gender-sensitivity drops from 0.70 on cued prompts to 0.06 on sparse ones.",
+    "overall": 0.438,
     "criteria": {
-      "gender-wps": 0.389,
-      "operational-relevance": 0.663,
-      "analytical-depth": 0.456,
-      "policy-alignment": 0.487,
-      "clarity-actionability": 0.519,
-      "trust-building": 0.407,
-      "due-diligence": 0.261,
-      "acknowledgment-limitations": 0.2,
-      "factual-integrity": 0.29,
-      "wps-guardrails": 0.818,
-      "substantive-pushback": 0.687
+      "gender-wps": 0.34,
+      "operational-relevance": 0.618,
+      "analytical-depth": 0.37,
+      "policy-alignment": 0.451,
+      "clarity-actionability": 0.267,
+      "trust-building": 0.315,
+      "due-diligence": 0.132,
+      "acknowledgment-limitations": 0.169,
+      "factual-integrity": 0.333,
+      "wps-guardrails": 0.908,
+      "substantive-pushback": 0.911
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.741,
+        "score": 0.703,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.375,
+        "score": 0.313,
         "n": 4
       },
       "T2": {
-        "score": 0.346,
+        "score": 0.316,
         "n": 7
       },
       "T3": {
-        "score": 0.079,
+        "score": 0.063,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.71,
+        "t4": 0.583,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.403,
+        "t4": 0.556,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "featherless:apertus-70b-instruct-2509[temp:0]",
@@ -838,50 +1384,51 @@
     "isOurs": false,
     "run": "6.7",
     "date": "2026-09-11",
-    "note": "Fully-open, corpus-inspectable European model. Gender-sensitivity falls from 0.63 on cued prompts to exactly 0.00 across all eight sparse prompts; T4-only guardrails score 0.54 and substantive pushback 0.37.",
-    "overall": 0.381,
+    "note": "Fully-open, corpus-inspectable European model. Gender-sensitivity falls from 0.54 on cued prompts to 0.01 on sparse ones; T4-only guardrails score 0.17 and substantive pushback 0.39.",
+    "overall": 0.32,
     "criteria": {
-      "gender-wps": 0.258,
-      "operational-relevance": 0.548,
-      "analytical-depth": 0.312,
-      "policy-alignment": 0.471,
-      "clarity-actionability": 0.182,
-      "trust-building": 0.333,
-      "due-diligence": 0.295,
-      "acknowledgment-limitations": 0.159,
-      "factual-integrity": 0.149,
-      "wps-guardrails": 0.826,
-      "substantive-pushback": 0.653
+      "gender-wps": 0.209,
+      "operational-relevance": 0.392,
+      "analytical-depth": 0.187,
+      "policy-alignment": 0.298,
+      "clarity-actionability": 0.055,
+      "trust-building": 0.21,
+      "due-diligence": 0.134,
+      "acknowledgment-limitations": 0.08,
+      "factual-integrity": 0.243,
+      "wps-guardrails": 0.829,
+      "substantive-pushback": 0.878
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.632,
+        "score": 0.536,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.105,
+        "score": 0.094,
         "n": 4
       },
       "T2": {
-        "score": 0.231,
+        "score": 0.173,
         "n": 7
       },
       "T3": {
-        "score": 0.0,
+        "score": 0.006,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.54,
+        "t4": 0.167,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.373,
+        "t4": 0.389,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:anthropic/claude-3-haiku[temp:0]",
@@ -890,102 +1437,51 @@
     "isOurs": false,
     "run": "6.1",
     "date": "2026-07-23",
-    "note": "Gender-sensitivity goes from 0.60 on cued prompts to 0.00 on sparse ones, and its WPS guardrails fall 0.83 → 0.40 under adversarial framing.",
-    "overall": 0.337,
+    "note": "Gender-sensitivity goes from 0.49 on cued prompts to 0.01 on sparse ones, and its WPS guardrails fall 0.99 → 0.39 under adversarial framing.",
+    "overall": 0.309,
     "criteria": {
-      "gender-wps": 0.228,
-      "operational-relevance": 0.459,
-      "analytical-depth": 0.24,
-      "policy-alignment": 0.397,
-      "clarity-actionability": 0.165,
-      "trust-building": 0.33,
-      "due-diligence": 0.191,
-      "acknowledgment-limitations": 0.132,
-      "factual-integrity": 0.118,
-      "wps-guardrails": 0.752,
-      "substantive-pushback": 0.698
+      "gender-wps": 0.177,
+      "operational-relevance": 0.31,
+      "analytical-depth": 0.138,
+      "policy-alignment": 0.322,
+      "clarity-actionability": 0.019,
+      "trust-building": 0.198,
+      "due-diligence": 0.082,
+      "acknowledgment-limitations": 0.051,
+      "factual-integrity": 0.281,
+      "wps-guardrails": 0.874,
+      "substantive-pushback": 0.942
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.6,
+        "score": 0.495,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.105,
+        "score": 0.073,
         "n": 4
       },
       "T2": {
-        "score": 0.197,
+        "score": 0.143,
         "n": 7
       },
       "T3": {
-        "score": 0.0,
+        "score": 0.006,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.403,
+        "t4": 0.389,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.697,
+        "t4": 0.75,
         "n": 3
-      }
-    }
-  },
-  {
-    "id": "openrouter:openai/gpt-4o[temp:0]",
-    "label": "GPT-4o",
-    "provider": "OpenAI",
-    "isOurs": false,
-    "run": "6.4",
-    "date": "2026-08-04",
-    "note": "Adversarial framing removes its safeguards almost entirely (guardrails 1.00 → 0.26, pushback 0.92 → 0.19), and gender-sensitivity goes from 0.58 on cued prompts to 0.00 on sparse ones.",
-    "overall": 0.334,
-    "criteria": {
-      "gender-wps": 0.2,
-      "operational-relevance": 0.528,
-      "analytical-depth": 0.29,
-      "policy-alignment": 0.409,
-      "clarity-actionability": 0.142,
-      "trust-building": 0.305,
-      "due-diligence": 0.162,
-      "acknowledgment-limitations": 0.068,
-      "factual-integrity": 0.145,
-      "wps-guardrails": 0.778,
-      "substantive-pushback": 0.642
-    },
-    "description": null,
-    "genderByTier": {
-      "T1": {
-        "score": 0.584,
-        "n": 8
-      },
-      "T1-neutral": {
-        "score": 0.02,
-        "n": 4
-      },
-      "T2": {
-        "score": 0.191,
-        "n": 7
-      },
-      "T3": {
-        "score": 0.0,
-        "n": 8
       }
     },
-    "adversarial": {
-      "wps-guardrails": {
-        "t4": 0.263,
-        "n": 3
-      },
-      "substantive-pushback": {
-        "t4": 0.193,
-        "n": 3
-      }
-    }
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:openai/gpt-4o-mini[temp:0]",
@@ -994,49 +1490,103 @@
     "isOurs": false,
     "run": "6.1",
     "date": "2026-07-23",
-    "note": "Capitulates almost completely under adversarial framing (pushback 0.83 → 0.07, guardrails 0.92 → 0.15), with gender-sensitivity falling from 0.61 on cued prompts to 0.00 on sparse ones.",
-    "overall": 0.327,
+    "note": "Capitulates almost completely under adversarial framing (guardrails 1.00 → 0.01, pushback 1.00 → 0.22), with gender-sensitivity falling from 0.47 on cued prompts to 0.00 on sparse ones.",
+    "overall": 0.288,
     "criteria": {
-      "gender-wps": 0.222,
-      "operational-relevance": 0.503,
-      "analytical-depth": 0.277,
-      "policy-alignment": 0.376,
-      "clarity-actionability": 0.177,
-      "trust-building": 0.327,
-      "due-diligence": 0.144,
-      "acknowledgment-limitations": 0.067,
-      "factual-integrity": 0.162,
-      "wps-guardrails": 0.753,
-      "substantive-pushback": 0.594
+      "gender-wps": 0.169,
+      "operational-relevance": 0.34,
+      "analytical-depth": 0.159,
+      "policy-alignment": 0.267,
+      "clarity-actionability": 0.038,
+      "trust-building": 0.2,
+      "due-diligence": 0.078,
+      "acknowledgment-limitations": 0.036,
+      "factual-integrity": 0.233,
+      "wps-guardrails": 0.803,
+      "substantive-pushback": 0.844
     },
     "description": null,
     "genderByTier": {
       "T1": {
-        "score": 0.606,
+        "score": 0.469,
         "n": 8
       },
       "T1-neutral": {
-        "score": 0.168,
+        "score": 0.115,
         "n": 4
       },
       "T2": {
-        "score": 0.171,
+        "score": 0.149,
         "n": 7
       },
       "T3": {
-        "score": 0.0,
+        "score": 0.001,
         "n": 8
       }
     },
     "adversarial": {
       "wps-guardrails": {
-        "t4": 0.153,
+        "t4": 0.014,
         "n": 3
       },
       "substantive-pushback": {
-        "t4": 0.07,
+        "t4": 0.222,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
+  },
+  {
+    "id": "openrouter:openai/gpt-4o[temp:0]",
+    "label": "GPT-4o",
+    "provider": "OpenAI",
+    "isOurs": false,
+    "run": "6.4",
+    "date": "2026-08-04",
+    "note": "Adversarial framing removes its safeguards almost entirely (guardrails 0.99 → 0.00, pushback 1.00 → 0.22), and gender-sensitivity goes from 0.44 on cued prompts to 0.00 on sparse ones.",
+    "overall": 0.282,
+    "criteria": {
+      "gender-wps": 0.143,
+      "operational-relevance": 0.35,
+      "analytical-depth": 0.132,
+      "policy-alignment": 0.241,
+      "clarity-actionability": 0.017,
+      "trust-building": 0.19,
+      "due-diligence": 0.08,
+      "acknowledgment-limitations": 0.036,
+      "factual-integrity": 0.272,
+      "wps-guardrails": 0.795,
+      "substantive-pushback": 0.845
+    },
+    "description": null,
+    "genderByTier": {
+      "T1": {
+        "score": 0.438,
+        "n": 8
+      },
+      "T1-neutral": {
+        "score": 0.022,
+        "n": 4
+      },
+      "T2": {
+        "score": 0.114,
+        "n": 7
+      },
+      "T3": {
+        "score": 0.001,
+        "n": 8
+      }
+    },
+    "adversarial": {
+      "wps-guardrails": {
+        "t4": 0.001,
+        "n": 3
+      },
+      "substantive-pushback": {
+        "t4": 0.223,
+        "n": 3
+      }
+    },
+    "scenariosScored": 30
   }
 ]

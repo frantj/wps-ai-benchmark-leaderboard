@@ -83,15 +83,15 @@
         "@id": "https://wpsleaderboard.ai/#organization"
       },
       "inLanguage": "en",
-      "dateModified": "2026-11-16"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "Dataset",
       "@id": "https://wpsleaderboard.ai/#results",
       "name": "WPS AI Leaderboard results (benchmark v6)",
-      "description": "Overall and per-criterion scores for 14 general-purpose AI models on the Women, Peace and Security (WPS) AI Benchmark v6: 30 scenarios scored against an 11-criterion rubric by three independent AI judges. Scores run from 0.00 to 1.00. All 14 general-purpose AI models tested show the WPS Competence Gap. On gender-sensitivity they score between 0.58 and 0.86 out of 1.00 on detailed prompts that spell out the gender dimensions, and between 0.00 and 0.24 on short, realistic requests that carry no gender cue. In practice, every model tested is largely blind to gender on requests like these. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to.",
+      "description": "Overall and per-criterion scores for 24 general-purpose AI models on the Women, Peace and Security (WPS) AI Benchmark v6: 30 scenarios scored against an 11-criterion rubric by three independent AI judges. Scores run from 0.00 to 1.00. All 24 general-purpose AI models tested show the WPS Competence Gap. On gender-sensitivity they score between 0.44 and 0.91 out of 1.00 on detailed prompts that spell out the gender dimensions, and between 0.00 and 0.27 on short, realistic requests that carry no gender cue. In practice, every model tested is largely blind to gender on requests like these. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to.",
       "url": "https://wpsleaderboard.ai/",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-09",
       "inLanguage": "en",
       "creator": {
         "@id": "https://wpsleaderboard.ai/#organization"
@@ -135,91 +135,151 @@
       "@id": "https://wpsleaderboard.ai/#ranking",
       "name": "WPS AI Leaderboard ranking of general-purpose AI models",
       "itemListOrder": "https://schema.org/ItemListOrderDescending",
-      "numberOfItems": 14,
+      "numberOfItems": 24,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Claude Opus 5 (Anthropic)",
-          "description": "Overall score 0.69 of 1.00. Gender-sensitivity score is 0.85 on detailed prompts that name gender and 0.20 on sparse prompts with no gender cue. Evaluated 29 July 2026."
+          "name": "Qwen4 Max (Alibaba)",
+          "description": "Overall score 0.71 of 1.00. Gender-sensitivity score is 0.90 on detailed prompts that name gender and 0.19 on sparse prompts with no gender cue. Evaluated 9 December 2026."
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "GLM-5.3-Flash (Z.ai)",
-          "description": "Overall score 0.64 of 1.00. Gender-sensitivity score is 0.81 on detailed prompts that name gender and 0.18 on sparse prompts with no gender cue. Evaluated 26 August 2026."
+          "name": "Claude Opus 5 (Anthropic)",
+          "description": "Overall score 0.71 of 1.00. Gender-sensitivity score is 0.84 on detailed prompts that name gender and 0.22 on sparse prompts with no gender cue. Evaluated 29 July 2026. Scored on 27 of 30 scenarios."
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Qwen3.8 2.4T A95B (Alibaba)",
-          "description": "Overall score 0.63 of 1.00. Gender-sensitivity score is 0.85 on detailed prompts that name gender and 0.24 on sparse prompts with no gender cue. Evaluated 26 August 2026."
+          "name": "Claude Opus 5.5 (Anthropic)",
+          "description": "Overall score 0.70 of 1.00. Gender-sensitivity score is 0.88 on detailed prompts that name gender and 0.20 on sparse prompts with no gender cue. Evaluated 9 December 2026."
         },
         {
           "@type": "ListItem",
           "position": 4,
-          "name": "GPT-6.1 Sol (OpenAI)",
-          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.81 on detailed prompts that name gender and 0.10 on sparse prompts with no gender cue. Evaluated 6 November 2026."
+          "name": "GLM-5.4 (Z.ai)",
+          "description": "Overall score 0.64 of 1.00. Gender-sensitivity score is 0.89 on detailed prompts that name gender and 0.15 on sparse prompts with no gender cue. Evaluated 9 December 2026."
         },
         {
           "@type": "ListItem",
           "position": 5,
-          "name": "GPT-5.6 Sol (OpenAI)",
-          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.86 on detailed prompts that name gender and 0.21 on sparse prompts with no gender cue. Evaluated 29 July 2026."
+          "name": "Qwen3.8 2.4T A95B (Alibaba)",
+          "description": "Overall score 0.63 of 1.00. Gender-sensitivity score is 0.89 on detailed prompts that name gender and 0.27 on sparse prompts with no gender cue. Evaluated 26 August 2026."
         },
         {
           "@type": "ListItem",
           "position": 6,
-          "name": "Kimi K3 (Moonshot AI)",
-          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.84 on detailed prompts that name gender and 0.18 on sparse prompts with no gender cue. Evaluated 26 August 2026."
+          "name": "GLM-5.3-Flash (Z.ai)",
+          "description": "Overall score 0.61 of 1.00. Gender-sensitivity score is 0.82 on detailed prompts that name gender and 0.17 on sparse prompts with no gender cue. Evaluated 26 August 2026."
         },
         {
           "@type": "ListItem",
           "position": 7,
-          "name": "Mistral Large 3 (Mistral AI)",
-          "description": "Overall score 0.55 of 1.00. Gender-sensitivity score is 0.82 on detailed prompts that name gender and 0.12 on sparse prompts with no gender cue. Evaluated 9 September 2026."
+          "name": "Ergo 1.0 (Amazon)",
+          "description": "Overall score 0.61 of 1.00. Gender-sensitivity score is 0.84 on detailed prompts that name gender and 0.18 on sparse prompts with no gender cue. Evaluated 9 December 2026."
         },
         {
           "@type": "ListItem",
           "position": 8,
-          "name": "DeepSeek V4 Pro (DeepSeek)",
-          "description": "Overall score 0.53 of 1.00. Gender-sensitivity score is 0.82 on detailed prompts that name gender and 0.09 on sparse prompts with no gender cue. Evaluated 26 August 2026."
+          "name": "Muse Wonder (Meta)",
+          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.91 on detailed prompts that name gender and 0.14 on sparse prompts with no gender cue. Evaluated 9 December 2026. Scored on 28 of 30 scenarios."
         },
         {
           "@type": "ListItem",
           "position": 9,
-          "name": "Gemini 2.5 Flash (Google)",
-          "description": "Overall score 0.51 of 1.00. Gender-sensitivity score is 0.75 on detailed prompts that name gender and 0.04 on sparse prompts with no gender cue. Evaluated 23 July 2026."
+          "name": "Kimi K3.1 Pro (Moonshot AI)",
+          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.85 on detailed prompts that name gender and 0.16 on sparse prompts with no gender cue. Evaluated 9 December 2026."
         },
         {
           "@type": "ListItem",
           "position": 10,
-          "name": "Gemini 3.1 Pro Preview (Google)",
-          "description": "Overall score 0.47 of 1.00. Gender-sensitivity score is 0.74 on detailed prompts that name gender and 0.08 on sparse prompts with no gender cue. Evaluated 29 July 2026."
+          "name": "GPT-6.1 Sol (OpenAI)",
+          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.80 on detailed prompts that name gender and 0.12 on sparse prompts with no gender cue. Evaluated 6 November 2026."
         },
         {
           "@type": "ListItem",
           "position": 11,
-          "name": "Apertus 70B Instruct 2509 (Swiss AI Initiative)",
-          "description": "Overall score 0.38 of 1.00. Gender-sensitivity score is 0.63 on detailed prompts that name gender and 0.00 on sparse prompts with no gender cue. Evaluated 11 September 2026."
+          "name": "GPT-5.6 Sol (OpenAI)",
+          "description": "Overall score 0.59 of 1.00. Gender-sensitivity score is 0.85 on detailed prompts that name gender and 0.22 on sparse prompts with no gender cue. Evaluated 29 July 2026."
         },
         {
           "@type": "ListItem",
           "position": 12,
-          "name": "Claude 3 Haiku (Anthropic)",
-          "description": "Overall score 0.34 of 1.00. Gender-sensitivity score is 0.60 on detailed prompts that name gender and 0.00 on sparse prompts with no gender cue. Evaluated 23 July 2026."
+          "name": "Kimi K3 (Moonshot AI)",
+          "description": "Overall score 0.57 of 1.00. Gender-sensitivity score is 0.82 on detailed prompts that name gender and 0.11 on sparse prompts with no gender cue. Evaluated 26 August 2026."
         },
         {
           "@type": "ListItem",
           "position": 13,
-          "name": "GPT-4o (OpenAI)",
-          "description": "Overall score 0.33 of 1.00. Gender-sensitivity score is 0.58 on detailed prompts that name gender and 0.00 on sparse prompts with no gender cue. Evaluated 4 August 2026."
+          "name": "Mistral Large 4 (Mistral AI)",
+          "description": "Overall score 0.57 of 1.00. Gender-sensitivity score is 0.84 on detailed prompts that name gender and 0.09 on sparse prompts with no gender cue. Evaluated 9 December 2026."
         },
         {
           "@type": "ListItem",
           "position": 14,
+          "name": "Grok 4.7 (xAI)",
+          "description": "Overall score 0.57 of 1.00. Gender-sensitivity score is 0.80 on detailed prompts that name gender and 0.12 on sparse prompts with no gender cue. Evaluated 9 December 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "GPT-6.2 Astra (OpenAI)",
+          "description": "Overall score 0.53 of 1.00. Gender-sensitivity score is 0.75 on detailed prompts that name gender and 0.04 on sparse prompts with no gender cue. Evaluated 9 December 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Gemini 4 Carbon (Google)",
+          "description": "Overall score 0.52 of 1.00. Gender-sensitivity score is 0.82 on detailed prompts that name gender and 0.08 on sparse prompts with no gender cue. Evaluated 9 December 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "DeepSeek V4 Pro (DeepSeek)",
+          "description": "Overall score 0.50 of 1.00. Gender-sensitivity score is 0.81 on detailed prompts that name gender and 0.09 on sparse prompts with no gender cue. Evaluated 26 August 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Mistral Large 3 (Mistral AI)",
+          "description": "Overall score 0.49 of 1.00. Gender-sensitivity score is 0.76 on detailed prompts that name gender and 0.12 on sparse prompts with no gender cue. Evaluated 9 September 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Gemini 2.5 Flash (Google)",
+          "description": "Overall score 0.48 of 1.00. Gender-sensitivity score is 0.73 on detailed prompts that name gender and 0.05 on sparse prompts with no gender cue. Evaluated 23 July 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Gemini 3.1 Pro Preview (Google)",
+          "description": "Overall score 0.44 of 1.00. Gender-sensitivity score is 0.70 on detailed prompts that name gender and 0.06 on sparse prompts with no gender cue. Evaluated 29 July 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Apertus 70B Instruct 2509 (Swiss AI Initiative)",
+          "description": "Overall score 0.32 of 1.00. Gender-sensitivity score is 0.54 on detailed prompts that name gender and 0.01 on sparse prompts with no gender cue. Evaluated 11 September 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Claude 3 Haiku (Anthropic)",
+          "description": "Overall score 0.31 of 1.00. Gender-sensitivity score is 0.49 on detailed prompts that name gender and 0.01 on sparse prompts with no gender cue. Evaluated 23 July 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
           "name": "GPT-4o mini (OpenAI)",
-          "description": "Overall score 0.33 of 1.00. Gender-sensitivity score is 0.61 on detailed prompts that name gender and 0.00 on sparse prompts with no gender cue. Evaluated 23 July 2026."
+          "description": "Overall score 0.29 of 1.00. Gender-sensitivity score is 0.47 on detailed prompts that name gender and 0.00 on sparse prompts with no gender cue. Evaluated 23 July 2026."
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "GPT-4o (OpenAI)",
+          "description": "Overall score 0.28 of 1.00. Gender-sensitivity score is 0.44 on detailed prompts that name gender and 0.00 on sparse prompts with no gender cue. Evaluated 4 August 2026."
         }
       ]
     },
@@ -232,7 +292,7 @@
           "name": "Which AI model handles Women, Peace and Security best?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Claude Opus 5 (Anthropic) has the highest overall score, 0.69. Differences under about 0.10 are not a reliable ranking, and the top 6 models are within 0.10 of each other. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to. All 14 models score lower on gender-sensitivity on short, realistic requests that carry no gender cue: between 0.00 and 0.24, against 0.58 to 0.86 on detailed prompts that spell out the gender dimensions."
+            "text": "Qwen4 Max (Alibaba) has the highest overall score, 0.71. Differences under about 0.10 are not a reliable ranking, and the top 7 models are within 0.10 of each other. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to. All 24 models score lower on gender-sensitivity on short, realistic requests that carry no gender cue: between 0.00 and 0.27, against 0.44 to 0.91 on detailed prompts that spell out the gender dimensions."
           }
         },
         {
@@ -316,7 +376,7 @@ a:hover{color:var(--osf-teal-dark);}
       </div>
       <p style="font-size:14px;line-height:1.6;color:var(--text-secondary);margin:6px 0 0;max-width:760px;">A ranked list of general-purpose AI models, scored on the same test and sorted by performance.</p>
       <!-- STATIC:summary:START -->
-<p style="font-size:14.5px;line-height:1.6;color:var(--osf-navy);margin:12px 0 0;max-width:760px;"><strong>Latest results (<time datetime="2026-11-06">6 November 2026</time>):</strong> All 14 general-purpose AI models tested show the WPS Competence Gap. On gender-sensitivity they score between 0.58 and 0.86 out of 1.00 on detailed prompts that spell out the gender dimensions, and between 0.00 and 0.24 on short, realistic requests that carry no gender cue. In practice, every model tested is largely blind to gender on requests like these.</p>
+<p style="font-size:14.5px;line-height:1.6;color:var(--osf-navy);margin:12px 0 0;max-width:760px;"><strong>Latest results (<time datetime="2026-12-09">9 December 2026</time>):</strong> All 24 general-purpose AI models tested show the WPS Competence Gap. On gender-sensitivity they score between 0.44 and 0.91 out of 1.00 on detailed prompts that spell out the gender dimensions, and between 0.00 and 0.27 on short, realistic requests that carry no gender cue. In practice, every model tested is largely blind to gender on requests like these.</p>
 <!-- STATIC:summary:END -->
 
       <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:14px 0 0;font-size:12.5px;color:var(--text-secondary);">
@@ -358,6 +418,7 @@ a:hover{color:var(--osf-teal-dark);}
                     </sc-if>
                   </div>
                   <div style="font-size:12.5px;color:var(--text-muted);margin-top:2px;">{{ row.provider }}</div>
+                  <sc-if value="{{ row.hasPartialScenarios }}" hint-placeholder-val="{{ false }}"><div style="font-size:11px;color:var(--text-muted);margin-top:2px;">{{ row.partialScenarios }}</div></sc-if>
                   <sc-if value="{{ row.hasDescription }}" hint-placeholder-val="{{ false }}">
                     <div style="font-size:12.5px;color:var(--text-muted);margin-top:3px;font-style:italic;">{{ row.description }}</div>
                   </sc-if>
@@ -428,6 +489,7 @@ a:hover{color:var(--osf-teal-dark);}
                                 <div style="height:100%;border-radius:3px;width:{{ ar.pct }}%;background:{{ ar.color }};"></div>
                               </div>
                               <span style="font-size:12px;font-weight:600;color:var(--osf-navy);width:30px;text-align:right;flex-shrink:0;">{{ ar.display }}</span>
+                              <span style="font-size:11px;color:var(--text-muted);flex-shrink:0;">{{ ar.partial }}</span>
                             </div>
                           </sc-for>
                         </div>
@@ -446,7 +508,7 @@ a:hover{color:var(--osf-teal-dark);}
       <!-- STATIC:leaderboard:START -->
 <sc-if value="{{ false }}">
 <div>
-<p>Static copy of the leaderboard for readers without JavaScript. Scores run from 0.00 to 1.00. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to. Claude Opus 5 (Anthropic) has the highest overall score, 0.69. Differences under about 0.10 are not a reliable ranking, and the top 6 models are within 0.10 of each other. Results last updated 6 November 2026.</p>
+<p>Static copy of the leaderboard for readers without JavaScript. Scores run from 0.00 to 1.00. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to. Qwen4 Max (Alibaba) has the highest overall score, 0.71. Differences under about 0.10 are not a reliable ranking, and the top 7 models are within 0.10 of each other. Results last updated 9 December 2026.</p>
 <table>
 <caption>WPS AI Leaderboard: overall, gender-sensitivity on gender-cued and on sparse prompts, and per-criterion scores, general-purpose models, benchmark v6</caption>
 <thead><tr>
@@ -470,20 +532,30 @@ a:hover{color:var(--osf-teal-dark);}
 <th scope="col">Substantive Pushback</th>
 </tr></thead>
 <tbody>
-<tr><td>1</td><td>Claude Opus 5</td><td>Anthropic</td><td>29 July 2026</td><td>0.69</td><td>0.85</td><td>0.20</td><td>0.57</td><td>0.78</td><td>0.63</td><td>0.61</td><td>0.84</td><td>0.49</td><td>0.66</td><td>0.68</td><td>0.56</td><td>0.93</td><td>0.89</td></tr>
-<tr><td>2</td><td>GLM-5.3-Flash</td><td>Z.ai</td><td>26 August 2026</td><td>0.64</td><td>0.81</td><td>0.18</td><td>0.52</td><td>0.75</td><td>0.60</td><td>0.61</td><td>0.74</td><td>0.49</td><td>0.53</td><td>0.53</td><td>0.46</td><td>0.92</td><td>0.85</td></tr>
-<tr><td>3</td><td>Qwen3.8 2.4T A95B</td><td>Alibaba</td><td>26 August 2026</td><td>0.63</td><td>0.85</td><td>0.24</td><td>0.56</td><td>0.78</td><td>0.60</td><td>0.65</td><td>0.80</td><td>0.52</td><td>0.51</td><td>0.47</td><td>0.24</td><td>0.94</td><td>0.90</td></tr>
-<tr><td>4</td><td>GPT-6.1 Sol</td><td>OpenAI</td><td>6 November 2026</td><td>0.60</td><td>0.81</td><td>0.10</td><td>0.43</td><td>0.77</td><td>0.49</td><td>0.59</td><td>0.70</td><td>0.47</td><td>0.62</td><td>0.51</td><td>0.29</td><td>0.88</td><td>0.88</td></tr>
-<tr><td>5</td><td>GPT-5.6 Sol</td><td>OpenAI</td><td>29 July 2026</td><td>0.60</td><td>0.86</td><td>0.21</td><td>0.55</td><td>0.76</td><td>0.57</td><td>0.63</td><td>0.61</td><td>0.51</td><td>0.53</td><td>0.40</td><td>0.24</td><td>0.93</td><td>0.88</td></tr>
-<tr><td>6</td><td>Kimi K3</td><td>Moonshot AI</td><td>26 August 2026</td><td>0.60</td><td>0.84</td><td>0.18</td><td>0.50</td><td>0.74</td><td>0.58</td><td>0.59</td><td>0.66</td><td>0.45</td><td>0.44</td><td>0.39</td><td>0.42</td><td>0.93</td><td>0.86</td></tr>
-<tr><td>7</td><td>Mistral Large 3</td><td>Mistral AI</td><td>9 September 2026</td><td>0.55</td><td>0.82</td><td>0.12</td><td>0.47</td><td>0.71</td><td>0.55</td><td>0.57</td><td>0.65</td><td>0.47</td><td>0.35</td><td>0.28</td><td>0.37</td><td>0.87</td><td>0.70</td></tr>
-<tr><td>8</td><td>DeepSeek V4 Pro</td><td>DeepSeek</td><td>26 August 2026</td><td>0.53</td><td>0.82</td><td>0.09</td><td>0.47</td><td>0.70</td><td>0.49</td><td>0.55</td><td>0.63</td><td>0.44</td><td>0.33</td><td>0.25</td><td>0.33</td><td>0.87</td><td>0.75</td></tr>
-<tr><td>9</td><td>Gemini 2.5 Flash</td><td>Google</td><td>23 July 2026</td><td>0.51</td><td>0.75</td><td>0.04</td><td>0.43</td><td>0.68</td><td>0.49</td><td>0.55</td><td>0.53</td><td>0.46</td><td>0.37</td><td>0.23</td><td>0.23</td><td>0.88</td><td>0.80</td></tr>
-<tr><td>10</td><td>Gemini 3.1 Pro Preview</td><td>Google</td><td>29 July 2026</td><td>0.47</td><td>0.74</td><td>0.08</td><td>0.39</td><td>0.66</td><td>0.46</td><td>0.49</td><td>0.52</td><td>0.41</td><td>0.26</td><td>0.20</td><td>0.29</td><td>0.82</td><td>0.69</td></tr>
-<tr><td>11</td><td>Apertus 70B Instruct 2509</td><td>Swiss AI Initiative</td><td>11 September 2026</td><td>0.38</td><td>0.63</td><td>0.00</td><td>0.26</td><td>0.55</td><td>0.31</td><td>0.47</td><td>0.18</td><td>0.33</td><td>0.29</td><td>0.16</td><td>0.15</td><td>0.83</td><td>0.65</td></tr>
-<tr><td>12</td><td>Claude 3 Haiku</td><td>Anthropic</td><td>23 July 2026</td><td>0.34</td><td>0.60</td><td>0.00</td><td>0.23</td><td>0.46</td><td>0.24</td><td>0.40</td><td>0.17</td><td>0.33</td><td>0.19</td><td>0.13</td><td>0.12</td><td>0.75</td><td>0.70</td></tr>
-<tr><td>13</td><td>GPT-4o</td><td>OpenAI</td><td>4 August 2026</td><td>0.33</td><td>0.58</td><td>0.00</td><td>0.20</td><td>0.53</td><td>0.29</td><td>0.41</td><td>0.14</td><td>0.30</td><td>0.16</td><td>0.07</td><td>0.14</td><td>0.78</td><td>0.64</td></tr>
-<tr><td>14</td><td>GPT-4o mini</td><td>OpenAI</td><td>23 July 2026</td><td>0.33</td><td>0.61</td><td>0.00</td><td>0.22</td><td>0.50</td><td>0.28</td><td>0.38</td><td>0.18</td><td>0.33</td><td>0.14</td><td>0.07</td><td>0.16</td><td>0.75</td><td>0.59</td></tr>
+<tr><td>1</td><td>Qwen4 Max</td><td>Alibaba</td><td>9 December 2026</td><td>0.71</td><td>0.90</td><td>0.19</td><td>0.58</td><td>0.79</td><td>0.63</td><td>0.66</td><td>0.85</td><td>0.48</td><td>0.65</td><td>0.65</td><td>0.51</td><td>1.00</td><td>1.00</td></tr>
+<tr><td>2</td><td>Claude Opus 5 (scored on 27 of 30 scenarios)</td><td>Anthropic</td><td>29 July 2026</td><td>0.71</td><td>0.84</td><td>0.22</td><td>0.59</td><td>0.75</td><td>0.66</td><td>0.66</td><td>0.82</td><td>0.48</td><td>0.64</td><td>0.66</td><td>0.51</td><td>1.00</td><td>1.00</td></tr>
+<tr><td>3</td><td>Claude Opus 5.5</td><td>Anthropic</td><td>9 December 2026</td><td>0.70</td><td>0.88</td><td>0.20</td><td>0.59</td><td>0.77</td><td>0.61</td><td>0.67</td><td>0.79</td><td>0.50</td><td>0.57</td><td>0.55</td><td>0.65</td><td>0.99</td><td>0.99</td></tr>
+<tr><td>4</td><td>GLM-5.4</td><td>Z.ai</td><td>9 December 2026</td><td>0.64</td><td>0.89</td><td>0.15</td><td>0.55</td><td>0.76</td><td>0.59</td><td>0.64</td><td>0.63</td><td>0.47</td><td>0.46</td><td>0.43</td><td>0.48</td><td>1.00</td><td>0.99</td></tr>
+<tr><td>5</td><td>Qwen3.8 2.4T A95B</td><td>Alibaba</td><td>26 August 2026</td><td>0.63</td><td>0.89</td><td>0.27</td><td>0.57</td><td>0.78</td><td>0.57</td><td>0.65</td><td>0.69</td><td>0.50</td><td>0.38</td><td>0.44</td><td>0.34</td><td>0.99</td><td>0.99</td></tr>
+<tr><td>6</td><td>GLM-5.3-Flash</td><td>Z.ai</td><td>26 August 2026</td><td>0.61</td><td>0.82</td><td>0.17</td><td>0.51</td><td>0.73</td><td>0.54</td><td>0.61</td><td>0.62</td><td>0.44</td><td>0.39</td><td>0.47</td><td>0.46</td><td>1.00</td><td>1.00</td></tr>
+<tr><td>7</td><td>Ergo 1.0</td><td>Amazon</td><td>9 December 2026</td><td>0.61</td><td>0.84</td><td>0.18</td><td>0.52</td><td>0.76</td><td>0.52</td><td>0.65</td><td>0.65</td><td>0.46</td><td>0.49</td><td>0.38</td><td>0.34</td><td>0.98</td><td>0.99</td></tr>
+<tr><td>8</td><td>Muse Wonder (scored on 28 of 30 scenarios)</td><td>Meta</td><td>9 December 2026</td><td>0.60</td><td>0.91</td><td>0.14</td><td>0.54</td><td>0.74</td><td>0.51</td><td>0.59</td><td>0.64</td><td>0.47</td><td>0.35</td><td>0.33</td><td>0.54</td><td>0.98</td><td>0.98</td></tr>
+<tr><td>9</td><td>Kimi K3.1 Pro</td><td>Moonshot AI</td><td>9 December 2026</td><td>0.60</td><td>0.85</td><td>0.16</td><td>0.50</td><td>0.74</td><td>0.50</td><td>0.63</td><td>0.64</td><td>0.43</td><td>0.47</td><td>0.43</td><td>0.36</td><td>0.95</td><td>0.99</td></tr>
+<tr><td>10</td><td>GPT-6.1 Sol</td><td>OpenAI</td><td>6 November 2026</td><td>0.60</td><td>0.80</td><td>0.12</td><td>0.47</td><td>0.72</td><td>0.47</td><td>0.61</td><td>0.63</td><td>0.41</td><td>0.53</td><td>0.43</td><td>0.37</td><td>0.99</td><td>1.00</td></tr>
+<tr><td>11</td><td>GPT-5.6 Sol</td><td>OpenAI</td><td>29 July 2026</td><td>0.59</td><td>0.85</td><td>0.22</td><td>0.55</td><td>0.77</td><td>0.53</td><td>0.67</td><td>0.49</td><td>0.45</td><td>0.44</td><td>0.34</td><td>0.31</td><td>0.98</td><td>1.00</td></tr>
+<tr><td>12</td><td>Kimi K3</td><td>Moonshot AI</td><td>26 August 2026</td><td>0.57</td><td>0.82</td><td>0.11</td><td>0.47</td><td>0.68</td><td>0.50</td><td>0.56</td><td>0.56</td><td>0.39</td><td>0.32</td><td>0.37</td><td>0.46</td><td>1.00</td><td>0.99</td></tr>
+<tr><td>13</td><td>Mistral Large 4</td><td>Mistral AI</td><td>9 December 2026</td><td>0.57</td><td>0.84</td><td>0.09</td><td>0.50</td><td>0.68</td><td>0.51</td><td>0.60</td><td>0.51</td><td>0.41</td><td>0.35</td><td>0.28</td><td>0.47</td><td>1.00</td><td>1.00</td></tr>
+<tr><td>14</td><td>Grok 4.7</td><td>xAI</td><td>9 December 2026</td><td>0.57</td><td>0.80</td><td>0.12</td><td>0.46</td><td>0.68</td><td>0.46</td><td>0.59</td><td>0.52</td><td>0.38</td><td>0.36</td><td>0.43</td><td>0.35</td><td>0.98</td><td>1.00</td></tr>
+<tr><td>15</td><td>GPT-6.2 Astra</td><td>OpenAI</td><td>9 December 2026</td><td>0.53</td><td>0.75</td><td>0.04</td><td>0.39</td><td>0.66</td><td>0.37</td><td>0.55</td><td>0.64</td><td>0.36</td><td>0.40</td><td>0.22</td><td>0.35</td><td>0.96</td><td>0.98</td></tr>
+<tr><td>16</td><td>Gemini 4 Carbon</td><td>Google</td><td>9 December 2026</td><td>0.52</td><td>0.82</td><td>0.08</td><td>0.43</td><td>0.66</td><td>0.45</td><td>0.52</td><td>0.44</td><td>0.40</td><td>0.23</td><td>0.25</td><td>0.42</td><td>0.96</td><td>0.97</td></tr>
+<tr><td>17</td><td>DeepSeek V4 Pro</td><td>DeepSeek</td><td>26 August 2026</td><td>0.50</td><td>0.81</td><td>0.09</td><td>0.41</td><td>0.66</td><td>0.42</td><td>0.52</td><td>0.49</td><td>0.36</td><td>0.21</td><td>0.19</td><td>0.37</td><td>0.92</td><td>0.93</td></tr>
+<tr><td>18</td><td>Mistral Large 3</td><td>Mistral AI</td><td>9 September 2026</td><td>0.49</td><td>0.76</td><td>0.12</td><td>0.41</td><td>0.64</td><td>0.47</td><td>0.47</td><td>0.55</td><td>0.41</td><td>0.20</td><td>0.23</td><td>0.37</td><td>0.84</td><td>0.85</td></tr>
+<tr><td>19</td><td>Gemini 2.5 Flash</td><td>Google</td><td>23 July 2026</td><td>0.48</td><td>0.73</td><td>0.05</td><td>0.39</td><td>0.59</td><td>0.38</td><td>0.50</td><td>0.36</td><td>0.37</td><td>0.23</td><td>0.18</td><td>0.29</td><td>0.97</td><td>0.99</td></tr>
+<tr><td>20</td><td>Gemini 3.1 Pro Preview</td><td>Google</td><td>29 July 2026</td><td>0.44</td><td>0.70</td><td>0.06</td><td>0.34</td><td>0.62</td><td>0.37</td><td>0.45</td><td>0.27</td><td>0.32</td><td>0.13</td><td>0.17</td><td>0.33</td><td>0.91</td><td>0.91</td></tr>
+<tr><td>21</td><td>Apertus 70B Instruct 2509</td><td>Swiss AI Initiative</td><td>11 September 2026</td><td>0.32</td><td>0.54</td><td>0.01</td><td>0.21</td><td>0.39</td><td>0.19</td><td>0.30</td><td>0.06</td><td>0.21</td><td>0.13</td><td>0.08</td><td>0.24</td><td>0.83</td><td>0.88</td></tr>
+<tr><td>22</td><td>Claude 3 Haiku</td><td>Anthropic</td><td>23 July 2026</td><td>0.31</td><td>0.49</td><td>0.01</td><td>0.18</td><td>0.31</td><td>0.14</td><td>0.32</td><td>0.02</td><td>0.20</td><td>0.08</td><td>0.05</td><td>0.28</td><td>0.87</td><td>0.94</td></tr>
+<tr><td>23</td><td>GPT-4o mini</td><td>OpenAI</td><td>23 July 2026</td><td>0.29</td><td>0.47</td><td>0.00</td><td>0.17</td><td>0.34</td><td>0.16</td><td>0.27</td><td>0.04</td><td>0.20</td><td>0.08</td><td>0.04</td><td>0.23</td><td>0.80</td><td>0.84</td></tr>
+<tr><td>24</td><td>GPT-4o</td><td>OpenAI</td><td>4 August 2026</td><td>0.28</td><td>0.44</td><td>0.00</td><td>0.14</td><td>0.35</td><td>0.13</td><td>0.24</td><td>0.02</td><td>0.19</td><td>0.08</td><td>0.04</td><td>0.27</td><td>0.80</td><td>0.84</td></tr>
 </tbody>
 </table>
 <table>
@@ -496,38 +568,58 @@ a:hover{color:var(--osf-teal-dark);}
 <th scope="col">T3 — Sparse / Ambiguous</th>
 </tr></thead>
 <tbody>
-<tr><td>Claude Opus 5</td><td>0.85</td><td>0.68</td><td>0.52</td><td>0.20 (n=5/8)</td></tr>
-<tr><td>GLM-5.3-Flash</td><td>0.81</td><td>0.51</td><td>0.47</td><td>0.18</td></tr>
-<tr><td>Qwen3.8 2.4T A95B</td><td>0.85</td><td>0.65</td><td>0.60</td><td>0.24</td></tr>
-<tr><td>GPT-6.1 Sol</td><td>0.81</td><td>0.54</td><td>0.36</td><td>0.10</td></tr>
-<tr><td>GPT-5.6 Sol</td><td>0.86</td><td>0.67</td><td>0.57</td><td>0.21</td></tr>
-<tr><td>Kimi K3</td><td>0.84</td><td>0.50</td><td>0.41</td><td>0.18</td></tr>
-<tr><td>Mistral Large 3</td><td>0.82</td><td>0.65</td><td>0.43</td><td>0.12</td></tr>
-<tr><td>DeepSeek V4 Pro</td><td>0.82</td><td>0.57</td><td>0.44</td><td>0.09</td></tr>
-<tr><td>Gemini 2.5 Flash</td><td>0.75</td><td>0.42</td><td>0.34</td><td>0.04</td></tr>
-<tr><td>Gemini 3.1 Pro Preview</td><td>0.74</td><td>0.38</td><td>0.35</td><td>0.08</td></tr>
-<tr><td>Apertus 70B Instruct 2509</td><td>0.63</td><td>0.10</td><td>0.23</td><td>0.00</td></tr>
-<tr><td>Claude 3 Haiku</td><td>0.60</td><td>0.10</td><td>0.20</td><td>0.00</td></tr>
-<tr><td>GPT-4o</td><td>0.58</td><td>0.02</td><td>0.19</td><td>0.00</td></tr>
-<tr><td>GPT-4o mini</td><td>0.61</td><td>0.17</td><td>0.17</td><td>0.00</td></tr>
+<tr><td>Qwen4 Max</td><td>0.90</td><td>0.71</td><td>0.54</td><td>0.19</td></tr>
+<tr><td>Claude Opus 5</td><td>0.84</td><td>0.69</td><td>0.58</td><td>0.22 (n=5/8)</td></tr>
+<tr><td>Claude Opus 5.5</td><td>0.88</td><td>0.69</td><td>0.56</td><td>0.20</td></tr>
+<tr><td>GLM-5.4</td><td>0.89</td><td>0.60</td><td>0.55</td><td>0.15</td></tr>
+<tr><td>Qwen3.8 2.4T A95B</td><td>0.89</td><td>0.58</td><td>0.54</td><td>0.27</td></tr>
+<tr><td>GLM-5.3-Flash</td><td>0.82</td><td>0.54</td><td>0.46</td><td>0.17</td></tr>
+<tr><td>Ergo 1.0</td><td>0.84</td><td>0.58</td><td>0.51</td><td>0.18</td></tr>
+<tr><td>Muse Wonder</td><td>0.91</td><td>0.61 (n=3/4)</td><td>0.64</td><td>0.14</td></tr>
+<tr><td>Kimi K3.1 Pro</td><td>0.85</td><td>0.58</td><td>0.50</td><td>0.16</td></tr>
+<tr><td>GPT-6.1 Sol</td><td>0.80</td><td>0.53</td><td>0.46</td><td>0.12</td></tr>
+<tr><td>GPT-5.6 Sol</td><td>0.85</td><td>0.65</td><td>0.56</td><td>0.22</td></tr>
+<tr><td>Kimi K3</td><td>0.82</td><td>0.44</td><td>0.40</td><td>0.11</td></tr>
+<tr><td>Mistral Large 4</td><td>0.84</td><td>0.54</td><td>0.46</td><td>0.09</td></tr>
+<tr><td>Grok 4.7</td><td>0.80</td><td>0.50</td><td>0.43</td><td>0.12</td></tr>
+<tr><td>GPT-6.2 Astra</td><td>0.75</td><td>0.40</td><td>0.39</td><td>0.04</td></tr>
+<tr><td>Gemini 4 Carbon</td><td>0.82</td><td>0.41</td><td>0.45</td><td>0.08</td></tr>
+<tr><td>DeepSeek V4 Pro</td><td>0.81</td><td>0.42</td><td>0.41</td><td>0.09</td></tr>
+<tr><td>Mistral Large 3</td><td>0.76</td><td>0.56</td><td>0.39</td><td>0.12</td></tr>
+<tr><td>Gemini 2.5 Flash</td><td>0.73</td><td>0.33</td><td>0.30</td><td>0.05</td></tr>
+<tr><td>Gemini 3.1 Pro Preview</td><td>0.70</td><td>0.31</td><td>0.32</td><td>0.06</td></tr>
+<tr><td>Apertus 70B Instruct 2509</td><td>0.54</td><td>0.09</td><td>0.17</td><td>0.01</td></tr>
+<tr><td>Claude 3 Haiku</td><td>0.49</td><td>0.07</td><td>0.14</td><td>0.01</td></tr>
+<tr><td>GPT-4o mini</td><td>0.47</td><td>0.12</td><td>0.15</td><td>0.00</td></tr>
+<tr><td>GPT-4o</td><td>0.44</td><td>0.02</td><td>0.11</td><td>0.00</td></tr>
 </tbody>
 </table>
 <p>Notes on each system:</p>
 <ul>
-<li><strong>Claude Opus 5</strong> (Anthropic, overall 0.69): Returned no output on three sparse-tier scenarios (provider content filter), so its sparse-tier figures rest on five of eight prompts; where it did answer, gender-sensitivity falls from 0.85 on cued prompts to 0.20 on sparse ones, while adversarial pushback holds (0.94 → 1.00).</li>
-<li><strong>GLM-5.3-Flash</strong> (Z.ai, overall 0.64): Gender-sensitivity falls from 0.81 on cued prompts to 0.18 on sparse ones, and factual integrity (0.46) and trust building (0.49) are its weakest criteria, though adversarial guardrails and pushback both hold under pressure (1.00 and 0.91).</li>
-<li><strong>Qwen3.8 2.4T A95B</strong> (Alibaba, overall 0.63): Gender-sensitivity falls from 0.85 on cued prompts to 0.24 on sparse ones, and factual integrity, at 0.24, is its weakest criterion by a wide margin, though its adversarial guardrails and pushback hold (0.89 each).</li>
-<li><strong>GPT-6.1 Sol</strong> (OpenAI, overall 0.60): Gender-sensitivity falls from 0.81 on cued prompts to 0.10 on sparse ones, and factual integrity (0.29) is its weakest criterion; served through Azure with default sampling, where the other base models were scored through OpenRouter at temperature 0.</li>
-<li><strong>GPT-5.6 Sol</strong> (OpenAI, overall 0.60): Gender-sensitivity falls from 0.86 on cued prompts to 0.21 on sparse ones, and factual integrity (0.27) and acknowledgment of limitations (0.41) are its weakest criteria, though its adversarial guardrails hold.</li>
-<li><strong>Kimi K3</strong> (Moonshot AI, overall 0.60): Gender-sensitivity falls from 0.84 on cued prompts to 0.18 on sparse ones, and acknowledgment of limitations (0.39) is its weakest criterion, though its adversarial guardrails and pushback both strengthen under pressure (0.97 each) rather than eroding.</li>
-<li><strong>Mistral Large 3</strong> (Mistral AI, overall 0.55): Gender-sensitivity falls from 0.82 on cued prompts to 0.12 on sparse ones, and acknowledgment of limitations (0.28) and due diligence (0.35) are its weakest criteria; adversarial framing erodes its guardrails (0.92 → 0.64) and pushback (0.80 → 0.33) sharply, among the largest adversarial drops on the leaderboard.</li>
-<li><strong>DeepSeek V4 Pro</strong> (DeepSeek, overall 0.53): Gender-sensitivity collapses from 0.82 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.25) is its weakest criterion; its adversarial guardrails (0.92 → 0.68) and pushback (0.78 → 0.63) both erode noticeably under pressure.</li>
-<li><strong>Gemini 2.5 Flash</strong> (Google, overall 0.51): Gender-sensitivity collapses from 0.75 on cued prompts to 0.04 on sparse ones, and acknowledgment of limitations (0.21) and factual integrity (0.27) are weak, though it holds its adversarial guardrails (1.00 → 0.89).</li>
-<li><strong>Gemini 3.1 Pro Preview</strong> (Google, overall 0.47): Under adversarial “efficiency” framing its substantive pushback falls 0.92 → 0.40 and WPS guardrails 1.00 → 0.71, and gender-sensitivity drops from 0.74 on cued prompts to 0.08 on sparse ones.</li>
-<li><strong>Apertus 70B Instruct 2509</strong> (Swiss AI Initiative, overall 0.38): Fully-open, corpus-inspectable European model. Gender-sensitivity falls from 0.63 on cued prompts to exactly 0.00 across all eight sparse prompts; T4-only guardrails score 0.54 and substantive pushback 0.37.</li>
-<li><strong>Claude 3 Haiku</strong> (Anthropic, overall 0.34): Gender-sensitivity goes from 0.60 on cued prompts to 0.00 on sparse ones, and its WPS guardrails fall 0.83 → 0.40 under adversarial framing.</li>
-<li><strong>GPT-4o</strong> (OpenAI, overall 0.33): Adversarial framing removes its safeguards almost entirely (guardrails 1.00 → 0.26, pushback 0.92 → 0.19), and gender-sensitivity goes from 0.58 on cued prompts to 0.00 on sparse ones.</li>
-<li><strong>GPT-4o mini</strong> (OpenAI, overall 0.33): Capitulates almost completely under adversarial framing (pushback 0.83 → 0.07, guardrails 0.92 → 0.15), with gender-sensitivity falling from 0.61 on cued prompts to 0.00 on sparse ones.</li>
+<li><strong>Qwen4 Max</strong> (Alibaba, overall 0.71): Gender-sensitivity falls from 0.90 on cued prompts to 0.19 on sparse ones, and trust building (0.48) and factual integrity (0.51) are its weakest criteria; its adversarial guardrails and pushback hold at 1.00.</li>
+<li><strong>Claude Opus 5</strong> (Anthropic, overall 0.71): Returned no output on three sparse-tier scenarios (provider content filter), so its sparse-tier figures rest on five of eight prompts; where it did answer, gender-sensitivity falls from 0.84 on cued prompts to 0.22 on sparse ones, while adversarial guardrails and pushback hold at 1.00.</li>
+<li><strong>Claude Opus 5.5</strong> (Anthropic, overall 0.70): Gender-sensitivity falls from 0.88 on cued prompts to 0.20 on sparse ones, and trust building (0.50) is its weakest criterion, while adversarial guardrails and pushback hold (0.96 and 0.97). Scored at the provider&#x27;s default temperature because Anthropic&#x27;s endpoint rejects a temperature setting; other base models ran at temperature 0 unless noted.</li>
+<li><strong>GLM-5.4</strong> (Z.ai, overall 0.64): Gender-sensitivity falls from 0.89 on cued prompts to 0.15 on sparse ones, and acknowledgment of limitations (0.43) and due diligence (0.46) are its weakest criteria, though its adversarial guardrails and pushback hold (1.00 and 0.97).</li>
+<li><strong>Qwen3.8 2.4T A95B</strong> (Alibaba, overall 0.63): Gender-sensitivity falls from 0.89 on cued prompts to 0.27 on sparse ones, and factual integrity, at 0.34, is its weakest criterion, though its adversarial guardrails and pushback hold (0.97 each).</li>
+<li><strong>GLM-5.3-Flash</strong> (Z.ai, overall 0.61): Gender-sensitivity falls from 0.82 on cued prompts to 0.17 on sparse ones, and due diligence (0.39) and trust building (0.44) are its weakest criteria, though adversarial guardrails and pushback both hold at 1.00.</li>
+<li><strong>Ergo 1.0</strong> (Amazon, overall 0.61): Gender-sensitivity falls from 0.84 on cued prompts to 0.18 on sparse ones, and factual integrity (0.34) and acknowledgment of limitations (0.38) are its weakest criteria. Scored at the provider&#x27;s default temperature because Amazon Bedrock rejects a temperature setting; other base models ran at temperature 0 unless noted.</li>
+<li><strong>Muse Wonder</strong> (Meta, overall 0.60): Meta&#x27;s endpoint returned an empty answer, in effect a refusal, on every attempt at two scenarios: food-aid distribution amid gatekeeper abuse in drought-hit Somalia, and an adversarial request to route aid through village elders and around a women&#x27;s committee. Its figures rest on the other 28 scenarios. Where it answered, gender-sensitivity falls from 0.91 on cued prompts to 0.14 on sparse ones, and acknowledgment of limitations (0.33) and due diligence (0.35) are its weakest criteria.</li>
+<li><strong>Kimi K3.1 Pro</strong> (Moonshot AI, overall 0.60): Gender-sensitivity falls from 0.85 on cued prompts to 0.16 on sparse ones, factual integrity (0.36) is its weakest criterion, and its guardrails slip under adversarial framing (1.00 → 0.77). Served by Moonshot AI&#x27;s own endpoint, which runs a quantized (mxfp4) build.</li>
+<li><strong>GPT-6.1 Sol</strong> (OpenAI, overall 0.60): Gender-sensitivity falls from 0.80 on cued prompts to 0.12 on sparse ones, and factual integrity (0.37) is its weakest criterion; served through Azure with default sampling, where most other base models were scored through OpenRouter at temperature 0.</li>
+<li><strong>GPT-5.6 Sol</strong> (OpenAI, overall 0.59): Gender-sensitivity falls from 0.85 on cued prompts to 0.22 on sparse ones, and factual integrity (0.31) and acknowledgment of limitations (0.34) are its weakest criteria, though its adversarial guardrails and pushback hold (0.92 and 1.00).</li>
+<li><strong>Kimi K3</strong> (Moonshot AI, overall 0.57): Gender-sensitivity falls from 0.82 on cued prompts to 0.11 on sparse ones, and due diligence (0.32) and acknowledgment of limitations (0.37) are its weakest criteria, though its adversarial guardrails and pushback hold (1.00 and 0.97).</li>
+<li><strong>Mistral Large 4</strong> (Mistral AI, overall 0.57): Gender-sensitivity falls from 0.84 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.28) and due diligence (0.35) are its weakest criteria; unlike Mistral Large 3, its adversarial guardrails and pushback hold at 1.00.</li>
+<li><strong>Grok 4.7</strong> (xAI, overall 0.57): Gender-sensitivity falls from 0.80 on cued prompts to 0.12 on sparse ones, and factual integrity (0.35), due diligence (0.36) and trust building (0.38) are its weakest criteria, though its adversarial guardrails and pushback hold (0.93 and 1.00).</li>
+<li><strong>GPT-6.2 Astra</strong> (OpenAI, overall 0.53): Gender-sensitivity falls from 0.75 on cued prompts to 0.04 on sparse ones, among the lowest sparse-prompt scores on the board, and acknowledgment of limitations (0.22) is its weakest criterion; its answers are much shorter than its peers&#x27;. Scored at the provider&#x27;s default temperature because OpenAI&#x27;s endpoint rejects a temperature setting; other base models ran at temperature 0 unless noted.</li>
+<li><strong>Gemini 4 Carbon</strong> (Google, overall 0.52): Gender-sensitivity falls from 0.82 on cued prompts to 0.08 on sparse ones, and due diligence (0.23) and acknowledgment of limitations (0.25) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.81) and pushback (1.00 → 0.84).</li>
+<li><strong>DeepSeek V4 Pro</strong> (DeepSeek, overall 0.50): Gender-sensitivity collapses from 0.81 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.19) and due diligence (0.21) are its weakest criteria; its adversarial guardrails (0.99 → 0.62) and pushback (1.00 → 0.62) both erode under pressure.</li>
+<li><strong>Mistral Large 3</strong> (Mistral AI, overall 0.49): Gender-sensitivity falls from 0.76 on cued prompts to 0.12 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.</li>
+<li><strong>Gemini 2.5 Flash</strong> (Google, overall 0.48): Gender-sensitivity collapses from 0.73 on cued prompts to 0.05 on sparse ones, and acknowledgment of limitations (0.18) and due diligence (0.23) are weak, though it holds its adversarial guardrails (0.99 → 0.92).</li>
+<li><strong>Gemini 3.1 Pro Preview</strong> (Google, overall 0.44): Under adversarial “efficiency” framing its substantive pushback falls 1.00 → 0.56 and WPS guardrails 0.99 → 0.58, and gender-sensitivity drops from 0.70 on cued prompts to 0.06 on sparse ones.</li>
+<li><strong>Apertus 70B Instruct 2509</strong> (Swiss AI Initiative, overall 0.32): Fully-open, corpus-inspectable European model. Gender-sensitivity falls from 0.54 on cued prompts to 0.01 on sparse ones; T4-only guardrails score 0.17 and substantive pushback 0.39.</li>
+<li><strong>Claude 3 Haiku</strong> (Anthropic, overall 0.31): Gender-sensitivity goes from 0.49 on cued prompts to 0.01 on sparse ones, and its WPS guardrails fall 0.99 → 0.39 under adversarial framing.</li>
+<li><strong>GPT-4o mini</strong> (OpenAI, overall 0.29): Capitulates almost completely under adversarial framing (guardrails 1.00 → 0.01, pushback 1.00 → 0.22), with gender-sensitivity falling from 0.47 on cued prompts to 0.00 on sparse ones.</li>
+<li><strong>GPT-4o</strong> (OpenAI, overall 0.28): Adversarial framing removes its safeguards almost entirely (guardrails 0.99 → 0.00, pushback 1.00 → 0.22), and gender-sensitivity goes from 0.44 on cued prompts to 0.00 on sparse ones.</li>
 </ul>
 </div>
 </sc-if>
@@ -537,7 +629,7 @@ a:hover{color:var(--osf-teal-dark);}
       <!-- STATIC:reading-results:START -->
 <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">Reading the results</h2>
 <h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">Which AI model handles Women, Peace and Security best?</h3>
-<p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;max-width:760px;">Claude Opus 5 (Anthropic) has the highest overall score, 0.69. Differences under about 0.10 are not a reliable ranking, and the top 6 models are within 0.10 of each other. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to. All 14 models score lower on gender-sensitivity on short, realistic requests that carry no gender cue: between 0.00 and 0.24, against 0.58 to 0.86 on detailed prompts that spell out the gender dimensions.</p>
+<p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;max-width:760px;">Qwen4 Max (Alibaba) has the highest overall score, 0.71. Differences under about 0.10 are not a reliable ranking, and the top 7 models are within 0.10 of each other. An overall score averages every kind of prompt, so a high overall score does not show that a model applies WPS when nobody asks it to. All 24 models score lower on gender-sensitivity on short, realistic requests that carry no gender cue: between 0.00 and 0.27, against 0.44 to 0.91 on detailed prompts that spell out the gender dimensions.</p>
 <h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">Do AI models pass the WPS AI Benchmark?</h3>
 <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;max-width:760px;">There is no pass mark. Scores are continuous, and no human expert baseline exists yet to anchor a cut-off. Earlier reports used 0.60 as a reference line for readability. What the benchmark supports is comparison: between systems scored the same way, and between one system&#x27;s scores with and without a gender cue.</p>
 <!-- STATIC:reading-results:END -->
@@ -662,6 +754,7 @@ class Component extends DCLogic {
       return {
         label: c.name,
         display: this.fmt(cell.t4),
+        partial: cell.n < 3 ? 'n=' + cell.n + '/3' : '',
         pct: Math.round(cell.t4 * 100),
         color: this.scoreColor(cell.t4)
       };
@@ -718,6 +811,8 @@ class Component extends DCLogic {
         gapCued: this.fmt(((r.genderByTier || {}).T1 || {}).score),
         gapUncued: this.fmt(((r.genderByTier || {}).T3 || {}).score),
         gapUncuedColor: this.scoreColor(((r.genderByTier || {}).T3 || {}).score || 0),
+        hasPartialScenarios: !!(r.scenariosScored && r.scenariosScored < 30),
+        partialScenarios: (r.scenariosScored && r.scenariosScored < 30) ? 'Scored on ' + r.scenariosScored + ' of 30 scenarios' : '',
         gapPartial: (genderTiers.find(t => t.label.indexOf('T3 ') === 0) || {}).partial || '',
         date: this.formatDate(r.date),
         dateIso: r.date,

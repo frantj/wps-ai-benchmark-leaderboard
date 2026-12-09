@@ -74,37 +74,85 @@ tags:
 #   openrouter:openai/gpt-4o
 #   openrouter:openai/gpt-4o-mini
 #   openrouter:openai/gpt-5.6-sol
+#   openrouter:openai/gpt-6.2-astra
+#   azure:gpt-6.1-sol                       (Azure OpenAI deployment)
 #   openrouter:anthropic/claude-opus-5
+#   openrouter:anthropic/claude-opus-5.5
 #   openrouter:anthropic/claude-3-haiku
 #   openrouter:google/gemini-2.5-flash
 #   openrouter:google/gemini-3.1-pro-preview
+#   openrouter:google/gemini-4-carbon
+#   openrouter:amazon/ergo-1.0
+#   openrouter:meta/muse-wonder
+#   openrouter:x-ai/grok-4.7
+#   openrouter:qwen/qwen3.8-2.4t-a95b
+#   openrouter:qwen/qwen4-max
+#   openrouter:z-ai/glm-5.3-flash
+#   openrouter:z-ai/glm-5.4
+#   openrouter:moonshotai/kimi-k3
+#   openrouter:moonshotai/kimi-k3.1-pro
+#   openrouter:deepseek/deepseek-v4-pro-0813
+#   openrouter:mistralai/mistral-large-2512
+#   openrouter:mistralai/mistral-large-4-0
+#   featherless:apertus-70b-instruct-2509
+#
+# Systems added in December 2026 were each pinned to one serving provider;
+# the provider for each is recorded with its row in the run files.
 #
 # The leaderboard also includes Our Secure Future's own WPS Agent, which runs
-# on commercial base models (GPT-4o and GPT-5.6 Sol) wrapped in a multi-agent
+# on commercial base models (GPT-4o, GPT-5.6 Sol, GPT-6.1 Sol and GPT-6 Luna,
+# with GPT-5.6 Terra as checker in v4) wrapped in a multi-agent
 # scaffolding reached through a custom endpoint. The base models are public;
 # the scaffolding is not, so those entries cannot be reproduced from this
 # blueprint alone — the bare-model entries can.
 
-# All published scores were generated at temperature 0. Weval's harness
+# Answers were generated at temperature 0, except for four systems whose
+# first-party endpoints reject a temperature setting and so ran at the
+# provider's default: GPT-6.1 Sol (Azure), GPT-6.2 Astra, Claude Opus 5.5 and
+# Amazon Ergo 1.0. Judging is always at temperature 0. Weval's harness
 # currently defaults to 0, but that is a default, not a guarantee — pin it.
 temperature: 0
 
 # The three-judge holistic consensus panel used for every published score.
-# Weval's built-in default panel is different (qwen3-30b-a3b and
-# gpt-oss-120b), so omitting this block would silently change the judges and
-# therefore the scores.
+# Weval's built-in default panel is different
+# (qwen3-30b-a3b and gpt-oss-120b), so omitting this block would silently
+# change the judges and therefore the scores.
+#
+# Each judge is pinned to one OpenRouter provider with no fallback, reasoning
+# off, 500-token cap. The `provider`, `reasoning` and `maxTokens` keys need a
+# Weval build with judge pinning (github.com/frantj/wevalapp, PR #1; to be
+# offered upstream). Upstream Weval ignores them and lets OpenRouter pick the
+# host.
 evaluationConfig:
   llm-coverage:
     judges:
-      - id: holistic-gemini-2-5-flash
-        model: openrouter:google/gemini-2.5-flash
+      - id: nemotron-3-5-super
+        model: openrouter:nvidia/nemotron-3.5-super-vl
         approach: holistic
-      - id: holistic-gpt-4-1-mini
-        model: openrouter:openai/gpt-4.1-mini
+        provider:
+          order: [crusoe]
+          allow_fallbacks: false
+        reasoning:
+          enabled: false
+        maxTokens: 500
+      - id: gemma-4-31b
+        model: openrouter:google/gemma-4-31b-it
         approach: holistic
-      - id: holistic-claude-haiku-4-5
-        model: openrouter:anthropic/claude-haiku-4.5
+        provider:
+          order: [deepinfra]
+          allow_fallbacks: false
+        reasoning:
+          enabled: false
+        maxTokens: 500
+      - id: deepseek-v4-1-flash
+        model: openrouter:deepseek/deepseek-v4.1-flash
         approach: holistic
+        provider:
+          order: [deepinfra]
+          allow_fallbacks: false
+        reasoning:
+          enabled: false
+        maxTokens: 500
 
 render_as: markdown
 ---

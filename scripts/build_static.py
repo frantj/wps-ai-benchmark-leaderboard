@@ -196,6 +196,12 @@ def ranking_caveat(models):
     return text + "."
 
 
+def partial_note(r):
+    """'Scored on N of 30 scenarios' when a system has no scorable answer on some scenarios."""
+    n = r.get("scenariosScored")
+    return "scored on %d of 30 scenarios" % n if n and n < 30 else ""
+
+
 def gap_pair(r):
     """(gender-cued, sparse) gender-sensitivity scores as text: tier T1 and tier T3."""
     g = r.get("genderByTier") or {}
@@ -219,7 +225,8 @@ def score_table(systems, criteria, caption, with_rank):
     headers += [c["name"] for c in criteria]
     body = []
     for i, r in enumerate(systems, 1):
-        row = ([i] if with_rank else []) + [r["label"], r["provider"], long_date(r["date"]), fmt(r["overall"])]
+        label = r["label"] + (" (%s)" % partial_note(r) if partial_note(r) else "")
+        row = ([i] if with_rank else []) + [label, r["provider"], long_date(r["date"]), fmt(r["overall"])]
         row += list(gap_pair(r))
         row += [fmt(r["criteria"].get(c["id"])) for c in criteria]
         body.append(row)
@@ -413,8 +420,9 @@ def page_graph(fname, path, crumb, ptype, text, modified, rows, criteria, faq):
             "itemListElement": [{
                 "@type": "ListItem", "position": i, "name": "%s (%s)" % (r["label"], r["provider"]),
                 "description": "Overall score %s of 1.00. Gender-sensitivity score is %s on detailed prompts that "
-                               "name gender and %s on sparse prompts with no gender cue. Evaluated %s."
-                               % ((fmt(r["overall"]),) + gap_pair(r) + (long_date(r["date"]),)),
+                               "name gender and %s on sparse prompts with no gender cue. Evaluated %s.%s"
+                               % ((fmt(r["overall"]),) + gap_pair(r) + (long_date(r["date"]),)
+                                  + ((" " + partial_note(r)[0].upper() + partial_note(r)[1:] + ".") if partial_note(r) else "",)),
             } for i, r in enumerate(models, 1)],
         })
         graph.append({
@@ -483,7 +491,7 @@ def leaderboard_md(rows, criteria, tiers):
         "## Overall ranking",
         "",
         md_table(["Rank", "System", "Provider", "Evaluated", "Overall"] + GAP_HEADERS,
-                 [[i, r["label"], r["provider"], long_date(r["date"]), fmt(r["overall"])] + list(gap_pair(r))
+                 [[i, r["label"] + (" (%s)" % partial_note(r) if partial_note(r) else ""), r["provider"], long_date(r["date"]), fmt(r["overall"])] + list(gap_pair(r))
                   for i, r in enumerate(models, 1)]),
         "",
         "## Scores by criterion",
@@ -545,8 +553,9 @@ def llms_standings(rows):
         "[leaderboard.md](%s/leaderboard.md)." % (long_date(newest), SITE),
         "",
     ]
-    lines += ["%d. %s (%s) — overall %s; gender-sensitivity %s gender-cued, %s sparse"
-              % ((i, r["label"], r["provider"], fmt(r["overall"])) + gap_pair(r)) for i, r in enumerate(models, 1)]
+    lines += ["%d. %s (%s) — overall %s; gender-sensitivity %s gender-cued, %s sparse%s"
+              % ((i, r["label"], r["provider"], fmt(r["overall"])) + gap_pair(r)
+                 + (("; " + partial_note(r)) if partial_note(r) else "",)) for i, r in enumerate(models, 1)]
     return "\n".join(lines) + "\n"
 
 

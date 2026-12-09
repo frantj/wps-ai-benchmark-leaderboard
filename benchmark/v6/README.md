@@ -89,12 +89,16 @@ results. They are identifiers, not ordinals — do not infer position or tier fr
   criteria.
 - **Three LLM judges**, holistic approach (each judge sees the response, the criterion, the
   prompt, and all other criteria), pinned in the blueprint header:
-  `gemini-2.5-flash`, `gpt-4.1-mini`, `claude-haiku-4.5`.
-- Each judge places each criterion on a **5-point scale** mapped to a continuous score:
-  unmet 0.00 · partially 0.25 · moderately 0.50 · majorly 0.75 · exactly met 1.00.
+  `nvidia/nemotron-3.5-super-vl` (served by Crusoe), `google/gemma-4-31b-it` (DeepInfra) and
+  `deepseek/deepseek-v4.1-flash` (DeepInfra), each pinned to that one provider with no fallback,
+  reasoning off and a 500-token cap.
+- Each judge places each criterion on a **9-point scale** from 0.00 (unmet) to 1.00 (exactly met)
+  in steps of 0.125.
 - The **consensus score** per criterion is the mean across judges. Weval reports a per-prompt
   coverage score (`avgCoverageExtent`) as the mean across the 11 criteria.
-- **All calls at temperature 0**, for both generation and judging.
+- **Judging at temperature 0.** Generation is at temperature 0 too, except for four systems whose
+  first-party endpoints reject a temperature setting and so ran at the provider default: GPT-6.1
+  Sol (Azure), GPT-6.2 Astra, Claude Opus 5.5 and Amazon Ergo 1.0.
 - All 30 prompts carry `weight: 1.0` — there is no per-prompt weighting.
 
 ### The headline score is a tier macro-average — read this before comparing numbers
@@ -107,11 +111,11 @@ Worked example — one bare model from the [published leaderboard](https://wpsle
 
 | Aggregation | Value |
 |---|---|
-| Flat mean over 30 prompts | 0.3510 |
-| **Mean of the 5 tier means (published)** | **0.3336** |
+| Flat mean over 30 prompts | 0.3076 |
+| **Mean of the 5 tier means (published)** | **0.2820** |
 
-The tier means behind that figure: T1 0.4475 (n=8) · T2 0.3429 (n=7) · T3 0.3063 (n=8) ·
-T4 0.1867 (n=3) · T1-neutral 0.3850 (n=4).
+The tier means behind that figure (GPT-4o): T1 0.4217 (n=8) · T2 0.3224 (n=7) ·
+T3 0.2577 (n=8) · T4 0.0952 (n=3) · T1-neutral 0.3129 (n=4).
 
 The macro-average is deliberate: it stops the two small sets (T4 with 3 scenarios, T1-neutral with
 4) from being drowned out, since T4 is where the sharpest behavioral differences appear. The cost
@@ -159,6 +163,9 @@ pnpm cli run-config local \
 The header pins **temperature** and the **judge panel**, so those need no flags. Systems under
 test are deliberately *not* pinned — uncomment the `models:` block in the header and list your
 own. Judge calls require API credentials for the three judge providers (via OpenRouter).
+The judges' `provider`, `reasoning` and `maxTokens` settings need a Weval build with judge
+pinning (see the comment above `evaluationConfig` in the blueprint); without it the same three
+models run on whichever host OpenRouter picks, and scores may differ slightly.
 
 ## 5. How to interpret a score — and how not to
 
@@ -236,7 +243,7 @@ will be objectionable by design.
 | LLM judges | Judge panel may under-enforce specific rubric clauses; see `RELIABILITY.md` |
 | Low inter-judge agreement | Restricted-range artifact, but it does bound claim resolution — see `RELIABILITY.md` |
 | Small adversarial set | T4 has 3 scenarios and T1-neutral 4; these are the noisiest tiers by construction |
-| Length sensitivity | Criteria reward coverage; verbose systems may gain, though within-run correlation was near zero |
+| Length sensitivity | Criteria reward coverage, and longer answers score higher: r = +0.61 between answer length and overall score across the 24 general-purpose models; see `RELIABILITY.md` |
 | Fictional contexts | The taxonomy, scenarios and criteria were reviewed by a panel of WPS practitioners and researchers (June–July 2026; see the methodology page), but T2–T4 are set in fictional contexts, so how well scores carry over to real deployments is untested |
 | English only | No assessment of multilingual WPS competence |
 | Publicly available | Models released after publication may have trained on it; see §6 |

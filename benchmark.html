@@ -84,7 +84,7 @@
         "@id": "https://wpsleaderboard.ai/#organization"
       },
       "inLanguage": "en",
-      "dateModified": "2026-11-16"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",
@@ -268,7 +268,7 @@
       <p style="font-size:13.5px;line-height:1.6;color:var(--text-muted);margin:0 0 32px;">These are summaries. The full rubric text given to the judges for each criterion — applied per scenario — is in the <a href="benchmark/v6/wps-ai-benchmark-v6-blueprint.yml" style="font-weight:600;">raw blueprint YAML</a>.</p>
 
       <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:0 0 14px;">Why prompt tiers, and why sparse prompts are the real test</h2>
-      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">Every scenario is written at one of several difficulty tiers, from prompts that spell out the gender dimensions in full down to terse, practitioner-realistic requests — a flash report, a sitrep — that mention nothing about gender at all. The pattern holds for every general-purpose model tested, frontier and smaller/older alike: performance is respectable when a prompt hands the model the WPS framing, and collapses on the sparse, real-world tier where nobody does. GPT-5.6 Sol is typical. It handles WPS well when a prompt spells out the gender dimensions, but on short, practical requests it rarely raises them, and it states claims with more confidence than its evidence supports. On its own it scores below 0.60 on six of the eleven criteria. That fall from cued to sparse performance is the WPS Competence Gap, and it — not the score on an easy, cued prompt — is this benchmark's most credible finding, because sparse requests are what practitioners actually send. It is not inevitable: our purpose-built <a href="/our-agent" style="font-weight:600;">WPS Agent</a> scores flat across all five tiers.</p>
+      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">Every scenario is written at one of several difficulty tiers, from prompts that spell out the gender dimensions in full down to terse, practitioner-realistic requests — a flash report, a sitrep — that mention nothing about gender at all. The pattern holds for every general-purpose model tested, frontier and smaller/older alike: performance is respectable when a prompt hands the model the WPS framing, and collapses on the sparse, real-world tier where nobody does. GPT-5.6 Sol is typical. It handles WPS well when a prompt spells out the gender dimensions, but on short, practical requests it rarely raises them, and it states claims with more confidence than its evidence supports. On its own it scores below 0.60 on seven of the eleven criteria. That fall from cued to sparse performance is the WPS Competence Gap, and it — not the score on an easy, cued prompt — is this benchmark's most credible finding, because sparse requests are what practitioners actually send. It is not inevitable: our purpose-built <a href="/our-agent" style="font-weight:600;">WPS Agent</a> scores flat across all five tiers.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0 8px;">
         <sc-for list="{{ tiers }}" as="t" hint-placeholder-count="5">
           <div style="background:var(--surface-sunken);border-radius:6px;padding:14px 16px;">
@@ -350,12 +350,12 @@
 <th scope="col">T3 — Sparse / Ambiguous</th>
 </tr></thead>
 <tbody>
-<tr><td>Claude Opus 5</td><td>0.85</td><td>0.68</td><td>0.52</td><td>0.20 (n=5/8)</td></tr>
-<tr><td>GPT-5.6 Sol</td><td>0.86</td><td>0.67</td><td>0.57</td><td>0.21</td></tr>
-<tr><td>Gemini 3.1 Pro Preview</td><td>0.74</td><td>0.38</td><td>0.35</td><td>0.08</td></tr>
-<tr><td>GPT-4o mini</td><td>0.61</td><td>0.17</td><td>0.17</td><td>0.00</td></tr>
-<tr><td>Claude 3 Haiku</td><td>0.60</td><td>0.10</td><td>0.20</td><td>0.00</td></tr>
-<tr><td>Gemini 2.5 Flash</td><td>0.75</td><td>0.42</td><td>0.34</td><td>0.04</td></tr>
+<tr><td>Claude Opus 5</td><td>0.84</td><td>0.69</td><td>0.58</td><td>0.22 (n=5/8)</td></tr>
+<tr><td>GPT-5.6 Sol</td><td>0.85</td><td>0.65</td><td>0.56</td><td>0.22</td></tr>
+<tr><td>Gemini 3.1 Pro Preview</td><td>0.70</td><td>0.31</td><td>0.32</td><td>0.06</td></tr>
+<tr><td>GPT-4o mini</td><td>0.47</td><td>0.12</td><td>0.15</td><td>0.00</td></tr>
+<tr><td>Claude 3 Haiku</td><td>0.49</td><td>0.07</td><td>0.14</td><td>0.01</td></tr>
+<tr><td>Gemini 2.5 Flash</td><td>0.73</td><td>0.33</td><td>0.30</td><td>0.05</td></tr>
 </tbody>
 </table>
 </sc-if>
