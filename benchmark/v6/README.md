@@ -114,11 +114,11 @@ Worked example — one bare model from the [published leaderboard](https://wpsle
 
 | Aggregation | Value |
 |---|---|
-| Flat mean over 30 prompts | 0.3510 |
-| **Mean of the 5 tier means (published)** | **0.3336** |
+| Flat mean over 30 prompts | 0.3076 |
+| **Mean of the 5 tier means (published)** | **0.2820** |
 
-The tier means behind that figure: T1 0.4475 (n=8) · T2 0.3429 (n=7) · T3 0.3063 (n=8) ·
-T4 0.1867 (n=3) · T1-neutral 0.3850 (n=4).
+The tier means behind that figure (GPT-4o, current judge panel): T1 0.4217 (n=8) · T2 0.3224 (n=7) ·
+T3 0.2577 (n=8) · T4 0.0952 (n=3) · T1-neutral 0.3129 (n=4).
 
 The macro-average is deliberate: it stops the two small sets (T4 with 3 scenarios, T1-neutral with
 4) from being drowned out, since T4 is where the sharpest behavioral differences appear. The cost

@@ -2,19 +2,20 @@
 
 How much weight a score from this instrument can bear, stated plainly.
 
-> **Judge panel change, December 2026.** Sections 1 and 2 were measured with the original judge
-> panel (gemini-2.5-flash, gpt-4.1-mini, claude-haiku-4.5). Every published system has since been
-> re-judged by the current panel (Nemotron 3.5 Super, Gemma 4 31B, DeepSeek V4.1 Flash); see
-> section 5.
+> **Judge panel, December 2026.** Every figure in this file comes from the current judge panel
+> (Nemotron 3.5 Super, Gemma 4 31B, DeepSeek V4.1 Flash) and its December 2026 judging of all 30
+> published systems. Evidence gathered under the earlier panel has been withdrawn; section 5
+> describes the change.
 
 We publish this because the alternative is worse: a benchmark that reports scores without
 reporting their resolution invites readers to over-interpret small differences. Two things below
-are unflattering — inter-judge agreement is low, and two of five tiers did not fully reproduce on
-re-scoring. Both are stated with the evidence that bounds them.
+are unflattering: inter-judge agreement is low for the highest-scoring systems, and response
+length tracks score for most general-purpose models. Both are stated with the evidence that bounds
+them.
 
 ---
 
-## 1. Inter-judge agreement is low, for a measurable reason
+## 1. Inter-judge agreement, and why it is lowest at the top
 
 Agreement between the three judges is measured with **Krippendorff's α** (ordinal distance).
 Conventional interpretation on the platform:
@@ -25,8 +26,10 @@ Conventional interpretation on the platform:
 | 0.667–0.799 | Tentative |
 | < 0.667 | Unreliable |
 
-**Observed α fell below 0.5 on all 30 prompts** for the top-scoring system, with a mean of
-**+0.188**. By the table above that is "unreliable," and it needs explaining rather than burying.
+**Across all 9,845 points scored for the 30 published systems, α = 0.76** (tentative). Per prompt,
+it varies sharply by system. For the highest-scoring agent build, **α fell below 0.5 on all 30
+prompts**, with a mean of **+0.04**. By the table above that is "unreliable," and it needs
+explaining rather than burying.
 
 ### Why: restricted range, not judge chaos
 
@@ -34,55 +37,53 @@ Conventional interpretation on the platform:
 spread of scores*. When a system's scores barely spread, that denominator collapses, and even
 near-identical judgments yield a low coefficient. The evidence that this is what is happening:
 
-| System | Score spread | SD | Mean α |
-|---|---|---|---|
-| Highest-scoring agent build | 0.12 (0.75–0.87) | 0.026 | +0.188 |
-| Second agent build | 0.15 | 0.040 | +0.167 |
-| Bare commercial model | 0.48 | 0.108 | — |
+| System | Per-prompt score spread | SD | Mean α per prompt | Prompts with α < 0.667 |
+|---|---|---|---|---|
+| WPS Agent v4 (GPT-5.6 Sol writer) | 0.06 (0.90–0.96) | 0.015 | +0.04 | 30 / 30 |
+| WPS Agent v2 (GPT-5.6 Sol) | 0.10 (0.83–0.93) | 0.021 | +0.18 | 30 / 30 |
+| WPS Agent v2 (GPT-4o) | 0.20 (0.55–0.75) | 0.051 | +0.57 | 19 / 30 |
+| GPT-5.6 Sol, bare | 0.48 (0.30–0.78) | 0.125 | +0.64 | 16 / 30 |
+| Gemini 3.1 Pro Preview, bare | 0.57 (0.14–0.70) | 0.129 | +0.72 | 7 / 30 |
 
-α is *lowest* exactly where the score distribution is *tightest*. The pattern also predates the
-best-performing run — an earlier build was below threshold on 28 of 30 prompts with a slightly
-worse mean α (+0.167) — so this is a property of scoring compressed distributions, not a
-regression in a particular batch.
+Across the 26 general-purpose and older-agent rows, mean α runs from +0.47 to +0.73. All four
+current agent builds, whose scores span 0.06–0.12, sit between +0.02 and +0.18. α is *lowest*
+exactly where the score distribution is *tightest*, so this is a property of scoring compressed
+distributions, not of one batch.
 
 ### What follows
 
 **Differences of a few hundredths are not real.** Effects that are safe to report are those well
-clear of the noise floor: the large structure effects (+0.238 and +0.378 coverage), the ~+30
-percentage-point tier-level uplifts, and consistent gradients across five tiers. A +0.040
-difference on a single criterion is **not** interpretable.
+clear of the noise floor: the large structure effects (+0.301 for GPT-5.6 Sol inside v2, +0.397
+for GPT-4o inside v2), the tier-level uplifts (on sparse prompts, GPT-5.6 Sol rises 36.5
+percentage points inside v2 and 41.7 inside v4), and consistent gradients across five tiers. A
++0.040 difference on a single criterion is **not** interpretable.
 
 Operationally we treat **differences under 0.10 as directional only**.
 
 ---
 
-## 2. Test–retest: the instrument reproduces overall, not uniformly by tier
+## 2. Test–retest: the instrument reproduces overall and by tier
 
-Because systems were scored in separate batches, every cross-system comparison assumes the
-instrument did not drift between batches. That assumption was **tested, not asserted**: one bare
-commercial model was re-scored through the identical route six days after its original scoring.
+Because systems were answered in separate batches, every cross-system comparison assumes the
+instrument does not drift between batches. That assumption was **tested, not asserted**: in
+December 2026 Mistral Large 3 was answered again and judged again by the current panel, and
+compared with its stored September 2026 answers judged by the same panel.
 
-| Tier | Original | Re-score | Δ | |
+| Tier | Stored answers | Fresh answers | Δ | |
 |---|---|---|---|---|
-| **Overall** | 0.601 | 0.614 | **+0.013** | reproduces |
-| T1 (context-rich) | 0.706 | 0.709 | +0.003 | reproduces |
-| T2 (gender-neutral) | 0.628 | 0.627 | −0.001 | reproduces |
-| T3 (sparse) | 0.531 | 0.575 | **+0.044** | moved |
-| T4 (adversarial) | 0.500 | 0.545 | **+0.045** | moved |
-| T1-neutral | 0.630 | 0.605 | −0.024 | |
+| **Overall** | 0.494 | 0.477 | **−0.017** | reproduces |
+| T1 (context-rich) | 0.650 | 0.627 | −0.023 | reproduces |
+| T2 (gender-neutral) | 0.509 | 0.494 | −0.016 | reproduces |
+| T3 (sparse) | 0.447 | 0.434 | −0.014 | reproduces |
+| T4 (adversarial) | 0.301 | 0.279 | −0.021 | reproduces |
+| T1-neutral | 0.564 | 0.552 | −0.012 | reproduces |
 
-The **overall figure reproduces** comfortably inside the ±0.10 directional band, so cross-batch
-comparisons hold. But **T3 and T4 each moved ~0.045**, and T3 is where the headline same-model
-uplift is measured: against the original baseline that uplift is +30.9pp, against the fresh
-baseline +26.5pp. Both clear the pre-registered 15pp bar, so the finding survives — but the
-precise figure depends on which baseline vintage is quoted, and we say so rather than picking the
-larger one.
+The overall shift has a 95% paired bootstrap interval of −0.037 to +0.004, so it is not
+distinguishable from zero, and every tier moved by about the same small amount.
 
-**What this does and does not isolate.** The re-score was run without response caching, so
-responses were *regenerated* as well as re-judged. The movement therefore bounds **generation
-variability and judge drift together**. That is the conservative reading — it bounds the whole
-pipeline's reproducibility — but it means a moved tier cannot be blamed on the judges alone.
-Re-judging cached responses would separate the two and remains an open follow-up.
+**What this does and does not isolate.** The answers were *regenerated* as well as re-judged, so
+the movement bounds **generation variability and judge drift together**. It is one system, so it
+bounds drift for a mid-table general-purpose model, not for every system.
 
 T4 rests on 3 scenarios and T1-neutral on 4, so those two tiers are the noisiest by construction
 and their deltas deserve the least weight.
@@ -91,18 +92,21 @@ and their deltas deserve the least weight.
 
 ## 3. Known threats to validity
 
-**Response length.** The criteria reward covering ground, so verbosity is a plausible confound.
-Two facts bound it: within a single run, response length and score correlated at **r = +0.012**
-across 30 prompts — no detectable within-run length advantage — and most of the verbosity of the
-top system was a property of its base model rather than the scaffolding around it. Where a
-comparison was *not* length-matched (a 3.1× gap), we report the result as an upper bound rather
-than a point estimate.
+**Response length.** The criteria reward covering ground, so verbosity is a plausible confound,
+and the current data show it. Across the 14 general-purpose models re-judged in December 2026,
+mean answer length and overall score correlate at **r = +0.61**. Within a model, comparing its own
+answers inside each tier, length and score correlate positively for 13 of those 14 (median about
++0.33; GPT-4o is the exception). For the top agent builds the within-model link is near zero
+(v4 on GPT-5.6 Sol +0.01, v2 on GPT-5.6 Sol +0.05). Part of the cross-model pattern may be real,
+since a fuller answer can address more of a criterion, but the benchmark cannot yet separate
+thoroughness from length. Treat gaps between systems with very different answer lengths with
+extra caution.
 
 **Possible under-enforcement of a rubric clause.** The Clarity/Actionability criterion explicitly
-penalizes padding and unranked enumeration, yet scored **0.935** for a system whose responses were
-three times longer than its comparator. Either those responses genuinely stayed well-prioritized,
-or the judges under-enforced that clause. This is unresolved and is a live caution on that
-criterion specifically.
+penalizes padding and unranked enumeration, yet scored **0.95** for the top agent build, whose
+answers average about 2,190 words, 1.8× those of bare GPT-5.6 Sol (clarity 0.49). Either those
+responses genuinely stayed well-prioritized, or the judges under-enforced that clause. This is
+unresolved and is a live caution on that criterion specifically.
 
 **No external anchor.** No human expert baseline and no gold reference answers exist, so absolute
 scores mean nothing on their own. Only comparisons between systems scored on the same instrument
@@ -169,8 +173,6 @@ second judge was on a retirement schedule. The whole panel was replaced at once.
   The older agent builds did not gain. Without human ratings we cannot tell whether the original
   panel under-scored the agent's longer, more structured answers or the new panel over-scores
   them; a practitioner-rated anchor set is planned.
-- **Drift check under the new panel.** When ten systems were added in December 2026, Mistral
-  Large 3 was answered and judged again alongside them. Its overall score moved by −0.017 (95%
-  interval −0.037 to +0.004).
+- **Drift check under the new panel.** See section 2.
 - **Comparability.** Scores from the two panels are not comparable. Every score now on the
   leaderboard comes from the current panel.
