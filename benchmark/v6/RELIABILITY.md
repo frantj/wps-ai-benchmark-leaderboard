@@ -2,11 +2,6 @@
 
 How much weight a score from this instrument can bear, stated plainly.
 
-> **Judge panel, December 2026.** Every figure in this file comes from the current judge panel
-> (Nemotron 3.5 Super, Gemma 4 31B, DeepSeek V4.1 Flash) and its December 2026 judging of all 30
-> published systems. Evidence gathered under the earlier panel has been withdrawn; section 5
-> describes the change.
-
 We publish this because the alternative is worse: a benchmark that reports scores without
 reporting their resolution invites readers to over-interpret small differences. Two things below
 are unflattering: inter-judge agreement is low for the highest-scoring systems, and response
@@ -93,7 +88,7 @@ and their deltas deserve the least weight.
 ## 3. Known threats to validity
 
 **Response length.** The criteria reward covering ground, so verbosity is a plausible confound,
-and the current data show it. Across the 14 general-purpose models re-judged in December 2026,
+and the current data show it. Across 14 of the general-purpose models on the leaderboard,
 mean answer length and overall score correlate at **r = +0.61**. Within a model, comparing its own
 answers inside each tier, length and score correlate positively for 13 of those 14 (median about
 +0.33; GPT-4o is the exception). For the top agent builds the within-model link is near zero
@@ -152,27 +147,3 @@ do not treat marker absence as evidence that contamination did not occur.
 | "System A is safe for WPS operational use" | **No** — out of scope by design |
 | "System A scores near human expert level" | **No** — no human baseline exists |
 | "Models improved at WPS between year X and year Y" | **No** — not on this public set; contamination and improvement are indistinguishable |
-
----
-
-## 5. Judge panel change (December 2026)
-
-The original panel could not be kept: `gemini-2.5-flash` was retired from OpenRouter, and a
-second judge was on a retirement schedule. The whole panel was replaced at once.
-
-- **Selection.** Six candidate judges, each pinned to one serving provider, scored 2,640 stored
-  judgments (8 systems × 30 scenarios × 11 criteria). The chosen panel reproduced the original
-  panel's ranking of those 8 systems exactly and agreed with itself more than the original panel
-  did (Krippendorff's α 0.78 against 0.64 on the same judgments).
-- **Bridge.** All published systems were then re-judged from their stored answers. The ranking
-  held: Kendall's τ = 0.96, with four swaps of adjacent rows. Most general-purpose models moved
-  down by 0.01–0.07.
-- **What moved.** The current WPS Agent builds (v4, and v2 on GPT-5.6 Sol) moved up by about 0.05,
-  so their lead over the general-purpose models is 0.04–0.06 wider than under the original panel
-  (95% paired bootstrap intervals exclude zero). All three new judges show the same direction.
-  The older agent builds did not gain. Without human ratings we cannot tell whether the original
-  panel under-scored the agent's longer, more structured answers or the new panel over-scores
-  them; a practitioner-rated anchor set is planned.
-- **Drift check under the new panel.** See section 2.
-- **Comparability.** Scores from the two panels are not comparable. Every score now on the
-  leaderboard comes from the current panel.

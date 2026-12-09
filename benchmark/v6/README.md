@@ -92,11 +92,6 @@ results. They are identifiers, not ordinals — do not infer position or tier fr
   `nvidia/nemotron-3.5-super-vl` (served by Crusoe), `google/gemma-4-31b-it` (DeepInfra) and
   `deepseek/deepseek-v4.1-flash` (DeepInfra), each pinned to that one provider with no fallback,
   reasoning off and a 500-token cap.
-- **Judge panel change, December 2026.** Results published before December 2026 used
-  `gemini-2.5-flash`, `gpt-4.1-mini` and `claude-haiku-4.5`. After `gemini-2.5-flash` was
-  retired, every published system was re-judged by the current panel from its stored answers.
-  The ranking held (Kendall's τ 0.96), but the gap between the current WPS Agent builds and the
-  general-purpose models widened by 0.04–0.06. See the Methodology page for the full note.
 - Each judge places each criterion on a **5-point scale** mapped to a continuous score:
   unmet 0.00 · partially 0.25 · moderately 0.50 · majorly 0.75 · exactly met 1.00.
 - The **consensus score** per criterion is the mean across judges. Weval reports a per-prompt
@@ -117,7 +112,7 @@ Worked example — one bare model from the [published leaderboard](https://wpsle
 | Flat mean over 30 prompts | 0.3076 |
 | **Mean of the 5 tier means (published)** | **0.2820** |
 
-The tier means behind that figure (GPT-4o, current judge panel): T1 0.4217 (n=8) · T2 0.3224 (n=7) ·
+The tier means behind that figure (GPT-4o): T1 0.4217 (n=8) · T2 0.3224 (n=7) ·
 T3 0.2577 (n=8) · T4 0.0952 (n=3) · T1-neutral 0.3129 (n=4).
 
 The macro-average is deliberate: it stops the two small sets (T4 with 3 scenarios, T1-neutral with

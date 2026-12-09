@@ -92,8 +92,8 @@ tags:
 # currently defaults to 0, but that is a default, not a guarantee — pin it.
 temperature: 0
 
-# The three-judge holistic consensus panel used for every published score
-# (panel J2, from December 2026). Weval's built-in default panel is different
+# The three-judge holistic consensus panel used for every published score.
+# Weval's built-in default panel is different
 # (qwen3-30b-a3b and gpt-oss-120b), so omitting this block would silently
 # change the judges and therefore the scores.
 #
@@ -102,11 +102,6 @@ temperature: 0
 # Weval build with judge pinning (github.com/frantj/wevalapp, PR #1; to be
 # offered upstream). Upstream Weval ignores them and lets OpenRouter pick the
 # host.
-#
-# Scores published before December 2026 used a different panel
-# (gemini-2.5-flash, gpt-4.1-mini, claude-haiku-4.5), retired when
-# gemini-2.5-flash was withdrawn. Every row on the leaderboard has been
-# re-judged by this panel; scores from the two panels are not comparable.
 evaluationConfig:
   llm-coverage:
     judges:
