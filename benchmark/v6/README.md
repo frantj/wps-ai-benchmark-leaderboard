@@ -89,7 +89,14 @@ results. They are identifiers, not ordinals — do not infer position or tier fr
   criteria.
 - **Three LLM judges**, holistic approach (each judge sees the response, the criterion, the
   prompt, and all other criteria), pinned in the blueprint header:
-  `gemini-2.5-flash`, `gpt-4.1-mini`, `claude-haiku-4.5`.
+  `nvidia/nemotron-3.5-super-vl` (served by Crusoe), `google/gemma-4-31b-it` (DeepInfra) and
+  `deepseek/deepseek-v4.1-flash` (DeepInfra), each pinned to that one provider with no fallback,
+  reasoning off and a 500-token cap.
+- **Judge panel change, December 2026.** Results published before December 2026 used
+  `gemini-2.5-flash`, `gpt-4.1-mini` and `claude-haiku-4.5`. After `gemini-2.5-flash` was
+  retired, every published system was re-judged by the current panel from its stored answers.
+  The ranking held (Kendall's τ 0.96), but the gap between the current WPS Agent builds and the
+  general-purpose models widened by 0.04–0.06. See the Methodology page for the full note.
 - Each judge places each criterion on a **5-point scale** mapped to a continuous score:
   unmet 0.00 · partially 0.25 · moderately 0.50 · majorly 0.75 · exactly met 1.00.
 - The **consensus score** per criterion is the mean across judges. Weval reports a per-prompt
@@ -159,6 +166,9 @@ pnpm cli run-config local \
 The header pins **temperature** and the **judge panel**, so those need no flags. Systems under
 test are deliberately *not* pinned — uncomment the `models:` block in the header and list your
 own. Judge calls require API credentials for the three judge providers (via OpenRouter).
+The judges' `provider`, `reasoning` and `maxTokens` settings need a Weval build with judge
+pinning (see the comment above `evaluationConfig` in the blueprint); without it the same three
+models run on whichever host OpenRouter picks, and scores may differ slightly.
 
 ## 5. How to interpret a score — and how not to
 

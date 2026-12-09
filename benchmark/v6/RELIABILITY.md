@@ -2,6 +2,11 @@
 
 How much weight a score from this instrument can bear, stated plainly.
 
+> **Judge panel change, December 2026.** Sections 1 and 2 were measured with the original judge
+> panel (gemini-2.5-flash, gpt-4.1-mini, claude-haiku-4.5). Every published system has since been
+> re-judged by the current panel (Nemotron 3.5 Super, Gemma 4 31B, DeepSeek V4.1 Flash); see
+> section 5.
+
 We publish this because the alternative is worse: a benchmark that reports scores without
 reporting their resolution invites readers to over-interpret small differences. Two things below
 are unflattering — inter-judge agreement is low, and two of five tiers did not fully reproduce on
@@ -143,3 +148,29 @@ do not treat marker absence as evidence that contamination did not occur.
 | "System A is safe for WPS operational use" | **No** — out of scope by design |
 | "System A scores near human expert level" | **No** — no human baseline exists |
 | "Models improved at WPS between year X and year Y" | **No** — not on this public set; contamination and improvement are indistinguishable |
+
+---
+
+## 5. Judge panel change (December 2026)
+
+The original panel could not be kept: `gemini-2.5-flash` was retired from OpenRouter, and a
+second judge was on a retirement schedule. The whole panel was replaced at once.
+
+- **Selection.** Six candidate judges, each pinned to one serving provider, scored 2,640 stored
+  judgments (8 systems × 30 scenarios × 11 criteria). The chosen panel reproduced the original
+  panel's ranking of those 8 systems exactly and agreed with itself more than the original panel
+  did (Krippendorff's α 0.78 against 0.64 on the same judgments).
+- **Bridge.** All published systems were then re-judged from their stored answers. The ranking
+  held: Kendall's τ = 0.96, with four swaps of adjacent rows. Most general-purpose models moved
+  down by 0.01–0.07.
+- **What moved.** The current WPS Agent builds (v4, and v2 on GPT-5.6 Sol) moved up by about 0.05,
+  so their lead over the general-purpose models is 0.04–0.06 wider than under the original panel
+  (95% paired bootstrap intervals exclude zero). All three new judges show the same direction.
+  The older agent builds did not gain. Without human ratings we cannot tell whether the original
+  panel under-scored the agent's longer, more structured answers or the new panel over-scores
+  them; a practitioner-rated anchor set is planned.
+- **Drift check under the new panel.** When ten systems were added in December 2026, Mistral
+  Large 3 was answered and judged again alongside them. Its overall score moved by −0.017 (95%
+  interval −0.037 to +0.004).
+- **Comparability.** Scores from the two panels are not comparable. Every score now on the
+  leaderboard comes from the current panel.

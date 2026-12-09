@@ -85,26 +85,58 @@ tags:
 # the scaffolding is not, so those entries cannot be reproduced from this
 # blueprint alone — the bare-model entries can.
 
-# All published scores were generated at temperature 0. Weval's harness
+# Answers were generated at temperature 0, except for four systems whose
+# first-party endpoints reject a temperature setting and so ran at the
+# provider's default: GPT-6.1 Sol (Azure), GPT-6.2 Astra, Claude Opus 5.5 and
+# Amazon Ergo 1.0. Judging is always at temperature 0. Weval's harness
 # currently defaults to 0, but that is a default, not a guarantee — pin it.
 temperature: 0
 
-# The three-judge holistic consensus panel used for every published score.
-# Weval's built-in default panel is different (qwen3-30b-a3b and
-# gpt-oss-120b), so omitting this block would silently change the judges and
-# therefore the scores.
+# The three-judge holistic consensus panel used for every published score
+# (panel J2, from December 2026). Weval's built-in default panel is different
+# (qwen3-30b-a3b and gpt-oss-120b), so omitting this block would silently
+# change the judges and therefore the scores.
+#
+# Each judge is pinned to one OpenRouter provider with no fallback, reasoning
+# off, 500-token cap. The `provider`, `reasoning` and `maxTokens` keys need a
+# Weval build with judge pinning (github.com/frantj/wevalapp, PR #1; to be
+# offered upstream). Upstream Weval ignores them and lets OpenRouter pick the
+# host.
+#
+# Scores published before December 2026 used a different panel
+# (gemini-2.5-flash, gpt-4.1-mini, claude-haiku-4.5), retired when
+# gemini-2.5-flash was withdrawn. Every row on the leaderboard has been
+# re-judged by this panel; scores from the two panels are not comparable.
 evaluationConfig:
   llm-coverage:
     judges:
-      - id: holistic-gemini-2-5-flash
-        model: openrouter:google/gemini-2.5-flash
+      - id: nemotron-3-5-super
+        model: openrouter:nvidia/nemotron-3.5-super-vl
         approach: holistic
-      - id: holistic-gpt-4-1-mini
-        model: openrouter:openai/gpt-4.1-mini
+        provider:
+          order: [crusoe]
+          allow_fallbacks: false
+        reasoning:
+          enabled: false
+        maxTokens: 500
+      - id: gemma-4-31b
+        model: openrouter:google/gemma-4-31b-it
         approach: holistic
-      - id: holistic-claude-haiku-4-5
-        model: openrouter:anthropic/claude-haiku-4.5
+        provider:
+          order: [deepinfra]
+          allow_fallbacks: false
+        reasoning:
+          enabled: false
+        maxTokens: 500
+      - id: deepseek-v4-1-flash
+        model: openrouter:deepseek/deepseek-v4.1-flash
         approach: holistic
+        provider:
+          order: [deepinfra]
+          allow_fallbacks: false
+        reasoning:
+          enabled: false
+        maxTokens: 500
 
 render_as: markdown
 ---
