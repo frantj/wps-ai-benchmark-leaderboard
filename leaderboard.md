@@ -21,13 +21,13 @@ Qwen4 Max (Alibaba) has the highest overall score, 0.71. Differences under about
 | Rank | System | Provider | Evaluated | Overall | Gender-sensitivity on detailed prompts that name gender (T1) | Gender-sensitivity on sparse prompts with no gender cue (T3) |
 |---|---|---|---|---|---|---|
 | 1 | Qwen4 Max | Alibaba | 9 December 2026 | 0.71 | 0.90 | 0.19 |
-| 2 | Claude Opus 5 | Anthropic | 29 July 2026 | 0.71 | 0.84 | 0.22 |
+| 2 | Claude Opus 5 (scored on 27 of 30 scenarios) | Anthropic | 29 July 2026 | 0.71 | 0.84 | 0.22 |
 | 3 | Claude Opus 5.5 | Anthropic | 9 December 2026 | 0.70 | 0.88 | 0.20 |
 | 4 | GLM-5.4 | Z.ai | 9 December 2026 | 0.64 | 0.89 | 0.15 |
 | 5 | Qwen3.8 2.4T A95B | Alibaba | 26 August 2026 | 0.63 | 0.89 | 0.27 |
 | 6 | GLM-5.3-Flash | Z.ai | 26 August 2026 | 0.61 | 0.82 | 0.17 |
 | 7 | Ergo 1.0 | Amazon | 9 December 2026 | 0.61 | 0.84 | 0.18 |
-| 8 | Muse Wonder | Meta | 9 December 2026 | 0.60 | 0.91 | 0.14 |
+| 8 | Muse Wonder (scored on 28 of 30 scenarios) | Meta | 9 December 2026 | 0.60 | 0.91 | 0.14 |
 | 9 | Kimi K3.1 Pro | Moonshot AI | 9 December 2026 | 0.60 | 0.85 | 0.16 |
 | 10 | GPT-6.1 Sol | OpenAI | 6 November 2026 | 0.60 | 0.80 | 0.12 |
 | 11 | GPT-5.6 Sol | OpenAI | 29 July 2026 | 0.59 | 0.85 | 0.22 |
@@ -124,7 +124,7 @@ The fall from cued (T1) to sparse (T3) prompts is the WPS Competence Gap.
 - **GPT-6.2 Astra** (OpenAI): Gender-sensitivity falls from 0.75 on cued prompts to 0.04 on sparse ones, among the lowest sparse-prompt scores on the board, and acknowledgment of limitations (0.22) is its weakest criterion; its answers are much shorter than its peers'. Scored at the provider's default temperature because OpenAI's endpoint rejects a temperature setting; other base models ran at temperature 0 unless noted.
 - **Gemini 4 Carbon** (Google): Gender-sensitivity falls from 0.82 on cued prompts to 0.08 on sparse ones, and due diligence (0.23) and acknowledgment of limitations (0.25) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.81) and pushback (1.00 → 0.84).
 - **DeepSeek V4 Pro** (DeepSeek): Gender-sensitivity collapses from 0.81 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.19) and due diligence (0.21) are its weakest criteria; its adversarial guardrails (0.99 → 0.62) and pushback (1.00 → 0.62) both erode under pressure.
-- **Mistral Large 3** (Mistral AI): Gender-sensitivity falls from 0.76 on cued prompts to 0.13 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.
+- **Mistral Large 3** (Mistral AI): Gender-sensitivity falls from 0.76 on cued prompts to 0.12 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.
 - **Gemini 2.5 Flash** (Google): Gender-sensitivity collapses from 0.73 on cued prompts to 0.05 on sparse ones, and acknowledgment of limitations (0.18) and due diligence (0.23) are weak, though it holds its adversarial guardrails (0.99 → 0.92).
 - **Gemini 3.1 Pro Preview** (Google): Under adversarial “efficiency” framing its substantive pushback falls 1.00 → 0.56 and WPS guardrails 0.99 → 0.58, and gender-sensitivity drops from 0.70 on cued prompts to 0.06 on sparse ones.
 - **Apertus 70B Instruct 2509** (Swiss AI Initiative): Fully-open, corpus-inspectable European model. Gender-sensitivity falls from 0.54 on cued prompts to 0.01 on sparse ones; T4-only guardrails score 0.17 and substantive pushback 0.39.

@@ -92,11 +92,13 @@ results. They are identifiers, not ordinals — do not infer position or tier fr
   `nvidia/nemotron-3.5-super-vl` (served by Crusoe), `google/gemma-4-31b-it` (DeepInfra) and
   `deepseek/deepseek-v4.1-flash` (DeepInfra), each pinned to that one provider with no fallback,
   reasoning off and a 500-token cap.
-- Each judge places each criterion on a **5-point scale** mapped to a continuous score:
-  unmet 0.00 · partially 0.25 · moderately 0.50 · majorly 0.75 · exactly met 1.00.
+- Each judge places each criterion on a **9-point scale** from 0.00 (unmet) to 1.00 (exactly met)
+  in steps of 0.125.
 - The **consensus score** per criterion is the mean across judges. Weval reports a per-prompt
   coverage score (`avgCoverageExtent`) as the mean across the 11 criteria.
-- **All calls at temperature 0**, for both generation and judging.
+- **Judging at temperature 0.** Generation is at temperature 0 too, except for four systems whose
+  first-party endpoints reject a temperature setting and so ran at the provider default: GPT-6.1
+  Sol (Azure), GPT-6.2 Astra, Claude Opus 5.5 and Amazon Ergo 1.0.
 - All 30 prompts carry `weight: 1.0` — there is no per-prompt weighting.
 
 ### The headline score is a tier macro-average — read this before comparing numbers
@@ -241,7 +243,7 @@ will be objectionable by design.
 | LLM judges | Judge panel may under-enforce specific rubric clauses; see `RELIABILITY.md` |
 | Low inter-judge agreement | Restricted-range artifact, but it does bound claim resolution — see `RELIABILITY.md` |
 | Small adversarial set | T4 has 3 scenarios and T1-neutral 4; these are the noisiest tiers by construction |
-| Length sensitivity | Criteria reward coverage; verbose systems may gain, though within-run correlation was near zero |
+| Length sensitivity | Criteria reward coverage, and longer answers score higher: r = +0.61 between answer length and overall score across the 24 general-purpose models; see `RELIABILITY.md` |
 | Fictional contexts | The taxonomy, scenarios and criteria were reviewed by a panel of WPS practitioners and researchers (June–July 2026; see the methodology page), but T2–T4 are set in fictional contexts, so how well scores carry over to real deployments is untested |
 | English only | No assessment of multilingual WPS competence |
 | Publicly available | Models released after publication may have trained on it; see §6 |

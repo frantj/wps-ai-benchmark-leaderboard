@@ -109,12 +109,12 @@
       "@type": "cr:FileObject",
       "@id": "wps-ai-benchmark-v6-blueprint.yml",
       "name": "wps-ai-benchmark-v6-blueprint.yml",
-      "description": "The full v6 blueprint: one YAML header/config document followed by 30 scenario documents, separated by '---' line separators, in the Weval multi-document blueprint format (see https://github.com/weval-org/configs and https://weval.org). The header pins the reproduction settings used for the published leaderboard scores: temperature 0 and the three-judge holistic consensus panel (gemini-2.5-flash, gpt-4.1-mini, claude-haiku-4.5). Systems under test are intentionally left unset so the blueprint is bring-your-own-model.",
+      "description": "The full v6 blueprint: one YAML header/config document followed by 30 scenario documents, separated by '---' line separators, in the Weval multi-document blueprint format (see https://github.com/weval-org/configs and https://weval.org). The header pins the reproduction settings used for the published leaderboard scores: temperature 0 and the three-judge holistic consensus panel (nvidia/nemotron-3.5-super-vl, google/gemma-4-31b-it, deepseek/deepseek-v4.1-flash), each pinned to one serving provider. Systems under test are intentionally left unset so the blueprint is bring-your-own-model.",
       "contentUrl": "./wps-ai-benchmark-v6-blueprint.yml",
       "encodingFormat": "application/yaml",
-      "sha256": "ac6ed8920e7906063bc58d43febf369d9c4d385e0c6a70ee981fe6dc94b14389",
+      "sha256": "4721b6bc1c21ba4ffcfbcfad0608e4065471cc9e0cb84a6dc7790eaa56e09585",
       "md5": "229b4c047e7628cfaf60b0d564490c0d",
-      "contentSize": "414463 B"
+      "contentSize": "416290 B"
     },
     {
       "@type": "cr:FileObject",
@@ -123,9 +123,9 @@
       "description": "Factsheet for the benchmark: what it measures and the four-level measurement chain from the WPS background concept to applied scores, the five prompt sets and scenario provenance, the scoring method, how to run it, how scores should and should not be interpreted, a content note, known limitations, expert-review provenance, and version history.",
       "contentUrl": "./README.md",
       "encodingFormat": "text/markdown",
-      "sha256": "3f48bd170627674e5592e9097464ff9607462a583a13a19b2e86c544c39407dc",
+      "sha256": "fa504e1353324403cdd25f3165a7507d32b1dbec345a1c052ac24fc83baf36d0",
       "md5": "ee37afb564d48f5fb13782624a5a866f",
-      "contentSize": "16874 B"
+      "contentSize": "17710 B"
     },
     {
       "@type": "cr:FileObject",
@@ -145,9 +145,9 @@
       "description": "Reliability and validity evidence: inter-judge agreement (Krippendorff's alpha) with the restricted-range explanation for why it is low, per-tier test-retest results from a drift-control re-score, documented threats to validity including response-length confounds and possible rubric under-enforcement, and a summary table of which claim types the instrument does and does not support.",
       "contentUrl": "./RELIABILITY.md",
       "encodingFormat": "text/markdown",
-      "sha256": "4a4f99c5065a7cca871a6a8c5a83f04b1319bf3c9c7733e0683ae9666acf0e29",
+      "sha256": "dfd4fc95b2059ddfe918dc8d3f70c04cfbf831c0af1c0b011c2d7580fb0c9fb1",
       "md5": "9e8ad68b9ea1003a1199e7e3dc6eb49e",
-      "contentSize": "7878 B"
+      "contentSize": "8346 B"
     },
     {
       "@type": "cr:FileObject",

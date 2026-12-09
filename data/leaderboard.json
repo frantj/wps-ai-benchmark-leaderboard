@@ -49,7 +49,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "local:wps-agent-v4-61sol[temp:0]",
@@ -101,7 +102,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "local:wps-agent-v4-luna[temp:0]",
@@ -153,7 +155,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "local:wps-agent-gpt56[temp:0]",
@@ -205,7 +208,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:qwen/qwen4-max[temp:0]",
@@ -257,7 +261,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:anthropic/claude-opus-5[temp:0]",
@@ -309,7 +314,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 27
   },
   {
     "id": "openrouter:anthropic/claude-opus-5.5",
@@ -361,7 +367,8 @@
         "t4": 0.973,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "local:wps-agent-v2[temp:0]",
@@ -413,7 +420,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:z-ai/glm-5.4[temp:0]",
@@ -465,7 +473,8 @@
         "t4": 0.973,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:qwen/qwen3.8-2.4t-a95b[temp:0]",
@@ -517,7 +526,8 @@
         "t4": 0.972,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:z-ai/glm-5.3-flash[temp:0]",
@@ -569,7 +579,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:amazon/ergo-1.0",
@@ -621,7 +632,8 @@
         "t4": 0.973,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:meta/muse-wonder[temp:0]",
@@ -673,7 +685,8 @@
         "t4": 0.895,
         "n": 2
       }
-    }
+    },
+    "scenariosScored": 28
   },
   {
     "id": "openrouter:moonshotai/kimi-k3.1-pro[temp:0]",
@@ -725,7 +738,8 @@
         "t4": 0.96,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "azure:gpt-6.1-sol",
@@ -777,7 +791,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:openai/gpt-5.6-sol[temp:0]__6.2",
@@ -829,7 +844,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:moonshotai/kimi-k3[temp:0]",
@@ -881,7 +897,8 @@
         "t4": 0.972,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:mistralai/mistral-large-4-0[temp:0]",
@@ -933,7 +950,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:x-ai/grok-4.7[temp:0]",
@@ -985,7 +1003,8 @@
         "t4": 1.0,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:openai/gpt-6.2-astra",
@@ -1037,7 +1056,8 @@
         "t4": 0.92,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "azure:WPS-AI-Agent-v1[temp:0]",
@@ -1089,7 +1109,8 @@
         "t4": 0.917,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:google/gemini-4-carbon[temp:0]",
@@ -1141,7 +1162,8 @@
         "t4": 0.837,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:deepseek/deepseek-v4-pro-0813[temp:0]",
@@ -1193,7 +1215,8 @@
         "t4": 0.625,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:mistralai/mistral-large-2512[temp:0]",
@@ -1202,7 +1225,7 @@
     "isOurs": false,
     "run": "6.8",
     "date": "2026-09-09",
-    "note": "Gender-sensitivity falls from 0.76 on cued prompts to 0.13 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.",
+    "note": "Gender-sensitivity falls from 0.76 on cued prompts to 0.12 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.",
     "overall": 0.494,
     "criteria": {
       "gender-wps": 0.41,
@@ -1245,7 +1268,8 @@
         "t4": 0.264,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:google/gemini-2.5-flash[temp:0]",
@@ -1297,7 +1321,8 @@
         "t4": 0.931,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:google/gemini-3.1-pro-preview[temp:0]",
@@ -1349,7 +1374,8 @@
         "t4": 0.556,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "featherless:apertus-70b-instruct-2509[temp:0]",
@@ -1401,7 +1427,8 @@
         "t4": 0.389,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:anthropic/claude-3-haiku[temp:0]",
@@ -1453,7 +1480,8 @@
         "t4": 0.75,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:openai/gpt-4o-mini[temp:0]",
@@ -1505,7 +1533,8 @@
         "t4": 0.222,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   },
   {
     "id": "openrouter:openai/gpt-4o[temp:0]",
@@ -1557,6 +1586,7 @@
         "t4": 0.223,
         "n": 3
       }
-    }
+    },
+    "scenariosScored": 30
   }
 ]

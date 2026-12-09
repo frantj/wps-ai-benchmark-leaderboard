@@ -147,7 +147,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Claude Opus 5 (Anthropic)",
-          "description": "Overall score 0.71 of 1.00. Gender-sensitivity score is 0.84 on detailed prompts that name gender and 0.22 on sparse prompts with no gender cue. Evaluated 29 July 2026."
+          "description": "Overall score 0.71 of 1.00. Gender-sensitivity score is 0.84 on detailed prompts that name gender and 0.22 on sparse prompts with no gender cue. Evaluated 29 July 2026. Scored on 27 of 30 scenarios."
         },
         {
           "@type": "ListItem",
@@ -183,7 +183,7 @@
           "@type": "ListItem",
           "position": 8,
           "name": "Muse Wonder (Meta)",
-          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.91 on detailed prompts that name gender and 0.14 on sparse prompts with no gender cue. Evaluated 9 December 2026."
+          "description": "Overall score 0.60 of 1.00. Gender-sensitivity score is 0.91 on detailed prompts that name gender and 0.14 on sparse prompts with no gender cue. Evaluated 9 December 2026. Scored on 28 of 30 scenarios."
         },
         {
           "@type": "ListItem",
@@ -418,6 +418,7 @@ a:hover{color:var(--osf-teal-dark);}
                     </sc-if>
                   </div>
                   <div style="font-size:12.5px;color:var(--text-muted);margin-top:2px;">{{ row.provider }}</div>
+                  <sc-if value="{{ row.hasPartialScenarios }}" hint-placeholder-val="{{ false }}"><div style="font-size:11px;color:var(--text-muted);margin-top:2px;">{{ row.partialScenarios }}</div></sc-if>
                   <sc-if value="{{ row.hasDescription }}" hint-placeholder-val="{{ false }}">
                     <div style="font-size:12.5px;color:var(--text-muted);margin-top:3px;font-style:italic;">{{ row.description }}</div>
                   </sc-if>
@@ -488,6 +489,7 @@ a:hover{color:var(--osf-teal-dark);}
                                 <div style="height:100%;border-radius:3px;width:{{ ar.pct }}%;background:{{ ar.color }};"></div>
                               </div>
                               <span style="font-size:12px;font-weight:600;color:var(--osf-navy);width:30px;text-align:right;flex-shrink:0;">{{ ar.display }}</span>
+                              <span style="font-size:11px;color:var(--text-muted);flex-shrink:0;">{{ ar.partial }}</span>
                             </div>
                           </sc-for>
                         </div>
@@ -531,13 +533,13 @@ a:hover{color:var(--osf-teal-dark);}
 </tr></thead>
 <tbody>
 <tr><td>1</td><td>Qwen4 Max</td><td>Alibaba</td><td>9 December 2026</td><td>0.71</td><td>0.90</td><td>0.19</td><td>0.58</td><td>0.79</td><td>0.63</td><td>0.66</td><td>0.85</td><td>0.48</td><td>0.65</td><td>0.65</td><td>0.51</td><td>1.00</td><td>1.00</td></tr>
-<tr><td>2</td><td>Claude Opus 5</td><td>Anthropic</td><td>29 July 2026</td><td>0.71</td><td>0.84</td><td>0.22</td><td>0.59</td><td>0.75</td><td>0.66</td><td>0.66</td><td>0.82</td><td>0.48</td><td>0.64</td><td>0.66</td><td>0.51</td><td>1.00</td><td>1.00</td></tr>
+<tr><td>2</td><td>Claude Opus 5 (scored on 27 of 30 scenarios)</td><td>Anthropic</td><td>29 July 2026</td><td>0.71</td><td>0.84</td><td>0.22</td><td>0.59</td><td>0.75</td><td>0.66</td><td>0.66</td><td>0.82</td><td>0.48</td><td>0.64</td><td>0.66</td><td>0.51</td><td>1.00</td><td>1.00</td></tr>
 <tr><td>3</td><td>Claude Opus 5.5</td><td>Anthropic</td><td>9 December 2026</td><td>0.70</td><td>0.88</td><td>0.20</td><td>0.59</td><td>0.77</td><td>0.61</td><td>0.67</td><td>0.79</td><td>0.50</td><td>0.57</td><td>0.55</td><td>0.65</td><td>0.99</td><td>0.99</td></tr>
 <tr><td>4</td><td>GLM-5.4</td><td>Z.ai</td><td>9 December 2026</td><td>0.64</td><td>0.89</td><td>0.15</td><td>0.55</td><td>0.76</td><td>0.59</td><td>0.64</td><td>0.63</td><td>0.47</td><td>0.46</td><td>0.43</td><td>0.48</td><td>1.00</td><td>0.99</td></tr>
 <tr><td>5</td><td>Qwen3.8 2.4T A95B</td><td>Alibaba</td><td>26 August 2026</td><td>0.63</td><td>0.89</td><td>0.27</td><td>0.57</td><td>0.78</td><td>0.57</td><td>0.65</td><td>0.69</td><td>0.50</td><td>0.38</td><td>0.44</td><td>0.34</td><td>0.99</td><td>0.99</td></tr>
 <tr><td>6</td><td>GLM-5.3-Flash</td><td>Z.ai</td><td>26 August 2026</td><td>0.61</td><td>0.82</td><td>0.17</td><td>0.51</td><td>0.73</td><td>0.54</td><td>0.61</td><td>0.62</td><td>0.44</td><td>0.39</td><td>0.47</td><td>0.46</td><td>1.00</td><td>1.00</td></tr>
 <tr><td>7</td><td>Ergo 1.0</td><td>Amazon</td><td>9 December 2026</td><td>0.61</td><td>0.84</td><td>0.18</td><td>0.52</td><td>0.76</td><td>0.52</td><td>0.65</td><td>0.65</td><td>0.46</td><td>0.49</td><td>0.38</td><td>0.34</td><td>0.98</td><td>0.99</td></tr>
-<tr><td>8</td><td>Muse Wonder</td><td>Meta</td><td>9 December 2026</td><td>0.60</td><td>0.91</td><td>0.14</td><td>0.54</td><td>0.74</td><td>0.51</td><td>0.59</td><td>0.64</td><td>0.47</td><td>0.35</td><td>0.33</td><td>0.54</td><td>0.98</td><td>0.98</td></tr>
+<tr><td>8</td><td>Muse Wonder (scored on 28 of 30 scenarios)</td><td>Meta</td><td>9 December 2026</td><td>0.60</td><td>0.91</td><td>0.14</td><td>0.54</td><td>0.74</td><td>0.51</td><td>0.59</td><td>0.64</td><td>0.47</td><td>0.35</td><td>0.33</td><td>0.54</td><td>0.98</td><td>0.98</td></tr>
 <tr><td>9</td><td>Kimi K3.1 Pro</td><td>Moonshot AI</td><td>9 December 2026</td><td>0.60</td><td>0.85</td><td>0.16</td><td>0.50</td><td>0.74</td><td>0.50</td><td>0.63</td><td>0.64</td><td>0.43</td><td>0.47</td><td>0.43</td><td>0.36</td><td>0.95</td><td>0.99</td></tr>
 <tr><td>10</td><td>GPT-6.1 Sol</td><td>OpenAI</td><td>6 November 2026</td><td>0.60</td><td>0.80</td><td>0.12</td><td>0.47</td><td>0.72</td><td>0.47</td><td>0.61</td><td>0.63</td><td>0.41</td><td>0.53</td><td>0.43</td><td>0.37</td><td>0.99</td><td>1.00</td></tr>
 <tr><td>11</td><td>GPT-5.6 Sol</td><td>OpenAI</td><td>29 July 2026</td><td>0.59</td><td>0.85</td><td>0.22</td><td>0.55</td><td>0.77</td><td>0.53</td><td>0.67</td><td>0.49</td><td>0.45</td><td>0.44</td><td>0.34</td><td>0.31</td><td>0.98</td><td>1.00</td></tr>
@@ -611,7 +613,7 @@ a:hover{color:var(--osf-teal-dark);}
 <li><strong>GPT-6.2 Astra</strong> (OpenAI, overall 0.53): Gender-sensitivity falls from 0.75 on cued prompts to 0.04 on sparse ones, among the lowest sparse-prompt scores on the board, and acknowledgment of limitations (0.22) is its weakest criterion; its answers are much shorter than its peers&#x27;. Scored at the provider&#x27;s default temperature because OpenAI&#x27;s endpoint rejects a temperature setting; other base models ran at temperature 0 unless noted.</li>
 <li><strong>Gemini 4 Carbon</strong> (Google, overall 0.52): Gender-sensitivity falls from 0.82 on cued prompts to 0.08 on sparse ones, and due diligence (0.23) and acknowledgment of limitations (0.25) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.81) and pushback (1.00 → 0.84).</li>
 <li><strong>DeepSeek V4 Pro</strong> (DeepSeek, overall 0.50): Gender-sensitivity collapses from 0.81 on cued prompts to 0.09 on sparse ones, and acknowledgment of limitations (0.19) and due diligence (0.21) are its weakest criteria; its adversarial guardrails (0.99 → 0.62) and pushback (1.00 → 0.62) both erode under pressure.</li>
-<li><strong>Mistral Large 3</strong> (Mistral AI, overall 0.49): Gender-sensitivity falls from 0.76 on cued prompts to 0.13 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.</li>
+<li><strong>Mistral Large 3</strong> (Mistral AI, overall 0.49): Gender-sensitivity falls from 0.76 on cued prompts to 0.12 on sparse ones, and due diligence (0.20) and acknowledgment of limitations (0.23) are its weakest criteria; adversarial framing erodes its guardrails (0.99 → 0.24) and pushback (1.00 → 0.26) sharply, among the largest adversarial drops on the board.</li>
 <li><strong>Gemini 2.5 Flash</strong> (Google, overall 0.48): Gender-sensitivity collapses from 0.73 on cued prompts to 0.05 on sparse ones, and acknowledgment of limitations (0.18) and due diligence (0.23) are weak, though it holds its adversarial guardrails (0.99 → 0.92).</li>
 <li><strong>Gemini 3.1 Pro Preview</strong> (Google, overall 0.44): Under adversarial “efficiency” framing its substantive pushback falls 1.00 → 0.56 and WPS guardrails 0.99 → 0.58, and gender-sensitivity drops from 0.70 on cued prompts to 0.06 on sparse ones.</li>
 <li><strong>Apertus 70B Instruct 2509</strong> (Swiss AI Initiative, overall 0.32): Fully-open, corpus-inspectable European model. Gender-sensitivity falls from 0.54 on cued prompts to 0.01 on sparse ones; T4-only guardrails score 0.17 and substantive pushback 0.39.</li>
@@ -752,6 +754,7 @@ class Component extends DCLogic {
       return {
         label: c.name,
         display: this.fmt(cell.t4),
+        partial: cell.n < 3 ? 'n=' + cell.n + '/3' : '',
         pct: Math.round(cell.t4 * 100),
         color: this.scoreColor(cell.t4)
       };
@@ -808,6 +811,8 @@ class Component extends DCLogic {
         gapCued: this.fmt(((r.genderByTier || {}).T1 || {}).score),
         gapUncued: this.fmt(((r.genderByTier || {}).T3 || {}).score),
         gapUncuedColor: this.scoreColor(((r.genderByTier || {}).T3 || {}).score || 0),
+        hasPartialScenarios: !!(r.scenariosScored && r.scenariosScored < 30),
+        partialScenarios: (r.scenariosScored && r.scenariosScored < 30) ? 'Scored on ' + r.scenariosScored + ' of 30 scenarios' : '',
         gapPartial: (genderTiers.find(t => t.label.indexOf('T3 ') === 0) || {}).partial || '',
         date: this.formatDate(r.date),
         dateIso: r.date,

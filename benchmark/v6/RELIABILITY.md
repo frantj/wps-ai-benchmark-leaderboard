@@ -88,10 +88,10 @@ and their deltas deserve the least weight.
 ## 3. Known threats to validity
 
 **Response length.** The criteria reward covering ground, so verbosity is a plausible confound,
-and the current data show it. Across 14 of the general-purpose models on the leaderboard,
-mean answer length and overall score correlate at **r = +0.61**. Within a model, comparing its own
-answers inside each tier, length and score correlate positively for 13 of those 14 (median about
-+0.33; GPT-4o is the exception). For the top agent builds the within-model link is near zero
+and the current data show it. Across all 24 general-purpose models on the leaderboard, mean
+answer length and overall score correlate at **r = +0.61** (+0.91 among the ten added in December
+2026). Within a model, comparing its own answers inside each tier, length and score correlate
+positively for 23 of the 24 (median about +0.41; GPT-4o is the exception). For the top agent builds the within-model link is near zero
 (v4 on GPT-5.6 Sol +0.01, v2 on GPT-5.6 Sol +0.05). Part of the cross-model pattern may be real,
 since a fuller answer can address more of a criterion, but the benchmark cannot yet separate
 thoroughness from length. Treat gaps between systems with very different answer lengths with
