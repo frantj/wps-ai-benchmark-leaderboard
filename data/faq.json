@@ -8,6 +8,11 @@
     "a": "The fall in a model's gender-sensitivity score between prompts that spell out the gender dimensions and the sparse, practitioner-realistic requests that mention nothing about gender. Every general-purpose model tested shows it. It shows how much of a system's WPS performance depends on being told to look for it."
   },
   {
+    "id": "prompt-template",
+    "q": "Can a prompt close the WPS Competence Gap?",
+    "a": "Most of it, in our tests. A short instruction telling the model to apply a Women, Peace and Security lens, placed before each request, raised the average gender-sensitivity score of Claude Opus 5.5, GPT-6.2 Astra and Gemini 4 Carbon from 0.47 to 0.86 across all prompts, and from 0.11 to 0.86 on sparse prompts with no gender cue, with no added data or tools (tested 10 December 2026, scored by the same three judges as the leaderboard). There are two limits. Prompting alone does not fix everything the benchmark scores: factual integrity rose least of the nine standard criteria, from 0.47 to 0.63, because an instruction supplies the lens but does not check facts or sources. And the instruction has to be there every time, because a model does not supply the lens unprompted, which is why a purpose-built system writes it in for the user and verifies what it cites. This run is not part of the published leaderboard data, and AI output still needs review by a human WPS advisor. The template's full text is on The Benchmark page, below these questions."
+  },
+  {
     "q": "How are AI systems scored?",
     "a": "Each response is scored from 0.00 to 1.00 on eleven criteria by three independent AI judges, and scores are macro-averaged with equal weight per prompt tier. Scores are model-graded, not human-graded, and differences under roughly 0.10–0.15 should be read as directional, not definitive."
   },

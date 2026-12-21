@@ -37,6 +37,8 @@ body{margin:0;background:var(--white);} a{color:var(--osf-navy);} a:hover{color:
 <meta name="twitter:image" content="https://wpsleaderboard.ai/assets/og-card-v2.png">
 <meta name="twitter:image:alt" content="Women, Peace and Security AI Leaderboard — How AI systems handle Women, Peace and Security">
 <!-- SEO:END -->
+<link rel="stylesheet" href="/site-nav.css">
+<script src="/site-nav.js" defer></script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
@@ -53,11 +55,44 @@ body{margin:0;background:var(--white);} a{color:var(--osf-navy);} a:hover{color:
     <a href="/" style="font-family:var(--font-serif);font-size:21px;font-weight:600;color:var(--osf-navy);text-decoration:none;letter-spacing:-0.01em;">WPS AI Leaderboard</a>
     <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(12px,2.5vw,28px);">
       <a href="/" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Leaderboard</a>
-      <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">The Benchmark</a>
-      <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
-      <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Our Agent</a>
+      <span class="nav-item">
+        <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">The Benchmark</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="The Benchmark sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/benchmark#the-gap">The gap</a>
+          <a href="/benchmark#prompt-tiers">Prompt tiers</a>
+          <a href="/benchmark#faq">Common questions</a>
+          <a href="/benchmark#prompt-template">WPS prompt template</a>
+          <a href="/benchmark#download">Download</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Methodology sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/methodology#scoring">Scoring</a>
+          <a href="/methodology#judging-protocol">Judging protocol</a>
+          <a href="/methodology#judge-agreement">Judge agreement</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Our Agent</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Our Agent sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/our-agent#how-it-works">How it works</a>
+          <a href="/our-agent#results">Benchmark results</a>
+          <a href="/our-agent#version-history">Version history</a>
+        </span>
+      </span>
       <a href="/media" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Media</a>
-      <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">About</a>
+      <span class="nav-item">
+        <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">About</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="About sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/about#whos-behind-it">Who's behind it</a>
+          <a href="/about#partners">Partners</a>
+        </span>
+      </span>
       <a href="/contact" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Contact</a>
     </nav>
   </header>

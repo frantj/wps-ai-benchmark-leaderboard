@@ -52,7 +52,7 @@
         "@id": "https://wpsleaderboard.ai/#organization"
       },
       "inLanguage": "en",
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "BreadcrumbList",
@@ -89,6 +89,8 @@
 </script>
 <!-- STATIC:jsonld:END -->
 <!-- SEO:END -->
+<link rel="stylesheet" href="./site-nav.css">
+<script src="./site-nav.js" defer></script>
 </head>
 <body>
 <x-dc>
@@ -117,11 +119,44 @@
     <a href="/" style="font-family:var(--font-serif);font-size:21px;font-weight:600;color:var(--osf-navy);text-decoration:none;letter-spacing:-0.01em;">WPS AI Leaderboard</a>
     <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(12px,2.5vw,28px);">
       <a href="/" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Leaderboard</a>
-      <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">The Benchmark</a>
-      <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
-      <a href="/our-agent" style="font-size:14.5px;color:var(--osf-navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--osf-teal);padding-bottom:20px;">Our Agent</a>
+      <span class="nav-item">
+        <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">The Benchmark</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="The Benchmark sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/benchmark#the-gap">The gap</a>
+          <a href="/benchmark#prompt-tiers">Prompt tiers</a>
+          <a href="/benchmark#faq">Common questions</a>
+          <a href="/benchmark#prompt-template">WPS prompt template</a>
+          <a href="/benchmark#download">Download</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Methodology sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/methodology#scoring">Scoring</a>
+          <a href="/methodology#judging-protocol">Judging protocol</a>
+          <a href="/methodology#judge-agreement">Judge agreement</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/our-agent" style="font-size:14.5px;color:var(--osf-navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--osf-teal);padding-bottom:20px;">Our Agent</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Our Agent sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/our-agent#how-it-works">How it works</a>
+          <a href="/our-agent#results">Benchmark results</a>
+          <a href="/our-agent#version-history">Version history</a>
+        </span>
+      </span>
       <a href="/media" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Media</a>
-      <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">About</a>
+      <span class="nav-item">
+        <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">About</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="About sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/about#whos-behind-it">Who's behind it</a>
+          <a href="/about#partners">Partners</a>
+        </span>
+      </span>
       <a href="/contact" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Contact</a>
     </nav>
   </header>
@@ -139,10 +174,10 @@
 
   <section style="padding:48px clamp(16px,4vw,40px) 8px;">
     <div style="max-width:760px;margin:0 auto 0 max(0px, calc(50% - 550px));">
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:0 0 14px;">What it's built to fix</h2>
+      <h2 id="what-it-fixes" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:0 0 14px;">What it's built to fix</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">General-purpose AI models tend to fail the same way on WPS content: they perform well when a prompt spells out the gender dimensions, and lose most of that performance on the terse, realistic requests practitioners actually send. Where they do respond, they often state claims with more confidence than the evidence supports, and rarely flag what they don't know. The WPS AI Agent is designed directly against those two failure modes — weak WPS reasoning without explicit cues, and unverified, overconfident claims.</p>
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 18px;">How it works, conceptually</h2>
+      <h2 id="how-it-works" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 18px;">How it works, conceptually</h2>
       <div style="display:flex;flex-direction:column;gap:0;">
         <sc-for list="{{ stages }}" as="s" hint-placeholder-count="5">
           <div style="display:flex;gap:18px;padding:18px 0;border-top:1px solid var(--border-subtle);">
@@ -172,7 +207,7 @@
         <p style="font-size:15px;line-height:1.7;color:var(--text-secondary);margin:0;">Checking is the piece that most directly answers the "unverified claims" failure mode. Code checks that every figure and citation in the answer traces to the passage it came from, and a separate checking model, GPT-5.6 Terra, reads the answer against those passages. The Sources list is built by code from the citations the answer uses. Since v2 introduced verification, factual integrity and acknowledgment of uncertainty have gone from the agent's weakest scores to among its strongest, ahead of every general-purpose model tested. The agent does not use internet search.</p>
       </div>
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">Where it stands today</h2>
+      <h2 id="where-it-stands" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">Where it stands today</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">Version 4 of the agent scores above every model on the leaderboard. With GPT-5.6 Sol as the writer, it scores <strong>0.93</strong>, leads every general-purpose model tested on <strong>all nine standard criteria</strong>, and scores 0.83 or higher on every criterion; on the two adversarial criteria it and most systems score at or near the ceiling. The margins are widest on the two failure modes this agent was built against. On factual integrity it scores <strong>0.96 against 0.65</strong> for Claude Opus 5.5, the strongest general-purpose model on this measure; on gender-sensitivity and WPS integration, <strong>0.93 against 0.59</strong> for Claude Opus 5. The live demo build, with GPT-6 Luna as the writer, scores <strong>0.91</strong> and answers in under a minute; it also leads every general-purpose model on all nine standard criteria. On 19 November 2026 the demo moved to an updated document collection: each plan's years and phase are now taken from its own text, every language edition of a plan is kept, and documents that are not adopted plans were moved out. Re-scored on that collection, it scored <strong>0.910</strong>, against 0.911 for its earlier answers judged in the same sitting, so the update did not change its score. The re-scored build also included a small fix to how sources are listed. On 21 November 2026 the demo's research collection gained 66 reports that Our Secure Future's <em>Women, Peace and Security Research Digest</em> had linked to, mostly published in 2024 and 2025. That update has not been re-scored: it adds research without changing the plans the demo searches, and the larger 19 November update did not change the score.<br><br>Against v2 on GPT-5.6 Sol, v4's one clear gain is trust building (+0.22); its other criteria move by less than the judges' noise. Trust building is still v4's lowest score, at 0.83, and policy alignment, at 0.84, is next. The full breakdown for both builds is under <a href="#results" style="font-weight:600;">Benchmark results</a> below.</p>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">This is a demonstration of what purpose-built scaffolding can add to WPS analysis. Results should always be read alongside a human WPS advisor, not in place of one.</p>
 
@@ -331,7 +366,7 @@
 </sc-if>
 <!-- STATIC:agent-results:END -->
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">What the agent adds, model by model</h2>
+      <h2 id="model-by-model" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">What the agent adds, model by model</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">GPT-5.6 Sol is the one model tested all three ways: on its own, running every stage of v2, and as v4's writer. That makes it the clearest view of what the agent adds.</p>
 
       <div style="overflow-x:auto;margin:18px 0;">
