@@ -52,7 +52,7 @@
         "@id": "https://wpsleaderboard.ai/#organization"
       },
       "inLanguage": "en",
-      "dateModified": "2026-11-16"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "BreadcrumbList",
@@ -77,6 +77,8 @@
 </script>
 <!-- STATIC:jsonld:END -->
 <!-- SEO:END -->
+<link rel="stylesheet" href="./site-nav.css">
+<script src="./site-nav.js" defer></script>
 </head>
 <body>
 <x-dc>
@@ -105,11 +107,44 @@
     <a href="/" style="font-family:var(--font-serif);font-size:21px;font-weight:600;color:var(--osf-navy);text-decoration:none;letter-spacing:-0.01em;">WPS AI Leaderboard</a>
     <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(12px,2.5vw,28px);">
       <a href="/" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Leaderboard</a>
-      <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">The Benchmark</a>
-      <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
-      <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Our Agent</a>
+      <span class="nav-item">
+        <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">The Benchmark</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="The Benchmark sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/benchmark#the-gap">The gap</a>
+          <a href="/benchmark#prompt-tiers">Prompt tiers</a>
+          <a href="/benchmark#faq">Common questions</a>
+          <a href="/benchmark#prompt-template">WPS prompt template</a>
+          <a href="/benchmark#download">Download</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Methodology sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/methodology#scoring">Scoring</a>
+          <a href="/methodology#judging-protocol">Judging protocol</a>
+          <a href="/methodology#judge-agreement">Judge agreement</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Our Agent</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Our Agent sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/our-agent#how-it-works">How it works</a>
+          <a href="/our-agent#results">Benchmark results</a>
+          <a href="/our-agent#version-history">Version history</a>
+        </span>
+      </span>
       <a href="/media" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Media</a>
-      <a href="/about" style="font-size:14.5px;color:var(--osf-navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--osf-teal);padding-bottom:20px;">About</a>
+      <span class="nav-item">
+        <a href="/about" style="font-size:14.5px;color:var(--osf-navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--osf-teal);padding-bottom:20px;">About</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="About sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/about#whos-behind-it">Who's behind it</a>
+          <a href="/about#partners">Partners</a>
+        </span>
+      </span>
       <a href="/contact" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Contact</a>
     </nav>
   </header>
@@ -126,11 +161,11 @@
 
   <section style="padding:clamp(16px,4vw,40px) 40px 8px;">
     <div style="max-width:760px;margin:0 auto 0 max(0px, calc(50% - 550px));">
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Why we built this</h2>
+      <h2 id="why-we-built-this" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Why we built this</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">Our Secure Future works to make Women, Peace and Security a functioning part of how peace and security institutions actually operate — not a policy commitment that stops at the National Action Plan. AI systems are now part of that operating layer: they draft the situation reports, planning documents, and analysis that feed real decisions. If those systems quietly default to gender-blind reasoning, WPS commitments erode in practice even where they remain intact on paper.</p>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">We built the WPS AI Benchmark because nobody was measuring this. General AI benchmarks don't test for WPS competence, and general conflict-resolution evaluations — while a useful step — weren't designed to isolate the gender dimension either. A credible, public, replicable benchmark gives NGOs, UN agencies, and procurement officers a tool to ask a specific question of any AI system before they rely on it: does this actually hold up on Women, Peace and Security content, including when nobody prompts it to?</p>
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Who's behind it</h2>
+      <h2 id="whos-behind-it" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Who's behind it</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">The benchmark is designed and maintained by the Our Secure Future team, combining WPS policy expertise with AI evaluation practice.</p>
       <div style="display:flex;flex-direction:column;margin:22px 0 4px;">
         <div style="display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--border-subtle);align-items:baseline;flex-wrap:wrap;">
@@ -156,7 +191,7 @@
       </div>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">The benchmark's scenarios and criteria were additionally reviewed by an outside panel of WPS practitioners and researchers; see <a href="/methodology" style="font-weight:600;">Methodology</a> for that process.</p>
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Institutional engagement</h2>
+      <h2 id="institutional-engagement" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Institutional engagement</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">The WPS AI Agent and Benchmark has been briefed, presented, or featured with the following institutions:</p>
       <div style="display:flex;flex-direction:column;margin:16px 0 4px;">
         <div style="padding:14px 0;border-top:1px solid var(--border-subtle);">
@@ -179,22 +214,33 @@
           <div style="font-weight:600;color:var(--osf-navy);font-size:15.5px;margin-bottom:3px;">Organization of American States</div>
           <div style="font-size:14.5px;line-height:1.6;color:var(--text-secondary);">Briefed OSF's WPS and AI work to the OAS; participated in the OAS Special Session on WPS before the Commission on Hemispheric Security (2026).</div>
         </div>
-        <div style="padding:14px 0;border-top:1px solid var(--border-subtle);">
+        <div style="padding:14px 0;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);">
           <div style="font-weight:600;color:var(--osf-navy);font-size:15.5px;margin-bottom:3px;">UN AI Partnership Hub</div>
           <div style="font-size:14.5px;line-height:1.6;color:var(--text-secondary);">The WPS AI Benchmark is registered as a project in the <a href="https://www.un.org/global-dialogue-ai-governance/en/ai-dialogue-partnerships-hub" style="font-weight:600;">UN's AI Partnership Hub</a> (June 2026).</div>
         </div>
+      </div>
+
+      <h2 id="partners" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Partners</h2>
+      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">These partners have used the WPS AI Benchmark to test and improve their own tools, or helped shape it:</p>
+      <div style="display:flex;flex-direction:column;margin:16px 0 20px;">
         <div style="padding:14px 0;border-top:1px solid var(--border-subtle);">
-          <div style="font-weight:600;color:var(--osf-navy);font-size:15.5px;margin-bottom:3px;">Northeastern University</div>
-          <div style="font-size:14.5px;line-height:1.6;color:var(--text-secondary);">Collaborated on the original benchmark concept and research methodology, including the scenario-based, multilingual, expert-anchored evaluation design (2025).</div>
+          <div style="font-weight:600;color:var(--osf-navy);font-size:15.5px;margin-bottom:3px;">Gender and Security Sector Lab (GSS Lab), Cornell University</div>
+          <div style="font-size:14.5px;line-height:1.6;color:var(--text-secondary);">The lab, which works on the Elsie Initiative for women's meaningful participation in peacekeeping, uses the WPS AI Benchmark to evaluate Elsiebot, its prototype AI assistant built on the initiative's research library (December 2026).</div>
         </div>
-        <div style="padding:14px 0;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);">
+        <div style="padding:14px 0;border-top:1px solid var(--border-subtle);">
           <div style="font-weight:600;color:var(--osf-navy);font-size:15.5px;margin-bottom:3px;">Collective Intelligence Project (CIP)</div>
           <div style="font-size:14.5px;line-height:1.6;color:var(--text-secondary);">The benchmark is built on Weval, CIP's open-source evaluation platform. CIP has featured the WPS Benchmark as an example implementation and invited OSF to advise its Weval product team.</div>
         </div>
+        <div style="padding:14px 0;border-top:1px solid var(--border-subtle);">
+          <div style="font-weight:600;color:var(--osf-navy);font-size:15.5px;margin-bottom:3px;">Living Signals</div>
+          <div style="font-size:14.5px;line-height:1.6;color:var(--text-secondary);"><a href="https://livingsignals.io" style="font-weight:600;">Living Signals</a> turns local news in more than 25 languages into verified signals that AI assistants can query. OSF tested its data with the WPS AI Benchmark, and Living Signals has since added a WPS lens to its connector, now in beta.</div>
+        </div>
+        <div style="padding:14px 0;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);">
+          <div style="font-weight:600;color:var(--osf-navy);font-size:15.5px;margin-bottom:3px;">Northeastern University</div>
+          <div style="font-size:14.5px;line-height:1.6;color:var(--text-secondary);">Contributed to the early concept for the benchmark (2025).</div>
+        </div>
       </div>
-
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Funders and partners</h2>
-      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">This work is being developed with an eye toward institutional partners in the peace and security space — including defense innovation funders and UN agencies with a direct stake in AI procurement standards.</p>
+      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">We are looking for further institutional partners and funders in the peace and security space, including defense innovation funders and UN agencies with a direct stake in AI procurement standards.</p>
 
       <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:32px 0 12px;">Get in touch</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin-bottom:28px;">For press, partnership, or general inquiries about the benchmark, visit <a href="/contact" style="font-weight:600;">Contact</a>.</p>

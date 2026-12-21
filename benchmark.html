@@ -84,7 +84,7 @@
         "@id": "https://wpsleaderboard.ai/#organization"
       },
       "inLanguage": "en",
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "BreadcrumbList",
@@ -126,6 +126,14 @@
         },
         {
           "@type": "Question",
+          "name": "Can a prompt close the WPS Competence Gap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most of it, in our tests. A short instruction telling the model to apply a Women, Peace and Security lens, placed before each request, raised the average gender-sensitivity score of Claude Opus 5.5, GPT-6.2 Astra and Gemini 4 Carbon from 0.47 to 0.86 across all prompts, and from 0.11 to 0.86 on sparse prompts with no gender cue, with no added data or tools (tested 10 December 2026, scored by the same three judges as the leaderboard). There are two limits. Prompting alone does not fix everything the benchmark scores: factual integrity rose least of the nine standard criteria, from 0.47 to 0.63, because an instruction supplies the lens but does not check facts or sources. And the instruction has to be there every time, because a model does not supply the lens unprompted, which is why a purpose-built system writes it in for the user and verifies what it cites. This run is not part of the published leaderboard data, and AI output still needs review by a human WPS advisor. The template's full text is on The Benchmark page, below these questions."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How are AI systems scored?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -163,6 +171,8 @@
 </script>
 <!-- STATIC:jsonld:END -->
 <!-- SEO:END -->
+<link rel="stylesheet" href="./site-nav.css">
+<script src="./site-nav.js" defer></script>
 </head>
 <body>
 <x-dc>
@@ -191,11 +201,44 @@
     <a href="/" style="font-family:var(--font-serif);font-size:21px;font-weight:600;color:var(--osf-navy);text-decoration:none;letter-spacing:-0.01em;">WPS AI Leaderboard</a>
     <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(12px,2.5vw,28px);">
       <a href="/" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Leaderboard</a>
-      <a href="/benchmark" style="font-size:14.5px;color:var(--osf-navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--osf-teal);padding-bottom:20px;">The Benchmark</a>
-      <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
-      <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Our Agent</a>
+      <span class="nav-item">
+        <a href="/benchmark" style="font-size:14.5px;color:var(--osf-navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--osf-teal);padding-bottom:20px;">The Benchmark</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="The Benchmark sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/benchmark#the-gap">The gap</a>
+          <a href="/benchmark#prompt-tiers">Prompt tiers</a>
+          <a href="/benchmark#faq">Common questions</a>
+          <a href="/benchmark#prompt-template">WPS prompt template</a>
+          <a href="/benchmark#download">Download</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Methodology</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Methodology sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/methodology#scoring">Scoring</a>
+          <a href="/methodology#judging-protocol">Judging protocol</a>
+          <a href="/methodology#judge-agreement">Judge agreement</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Our Agent</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Our Agent sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/our-agent#how-it-works">How it works</a>
+          <a href="/our-agent#results">Benchmark results</a>
+          <a href="/our-agent#version-history">Version history</a>
+        </span>
+      </span>
       <a href="/media" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Media</a>
-      <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">About</a>
+      <span class="nav-item">
+        <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">About</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="About sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/about#whos-behind-it">Who's behind it</a>
+          <a href="/about#partners">Partners</a>
+        </span>
+      </span>
       <a href="/contact" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Contact</a>
     </nav>
   </header>
@@ -212,14 +255,14 @@
 
   <section style="padding:48px clamp(16px,4vw,40px) 20px;">
     <div style="max-width:760px;margin:0 auto 0 max(0px, calc(50% - 550px));">
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:0 0 14px;">Why WPS matters</h2>
+      <h2 id="why-wps" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:0 0 14px;">Why WPS matters</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">UN Security Council Resolution 1325 (2000) established that women's full and equal participation in peace and security efforts, and attention to how conflict affects women and girls, is not a peripheral concern — it is core to whether missions succeed. NATO's 2024 WPS Policy makes the same case in operational terms: gender-responsive planning improves situational awareness, community trust, and force protection. Evidence-based, gender-sensitive analysis is treated as a driver of mission effectiveness, not a values statement layered on top of it.</p>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">AI systems are increasingly used to draft situation reports, plan community engagement, and analyze conflict dynamics — the same tasks WPS doctrine governs. If those systems default to gender-blind analysis, they reintroduce the exact blind spot the WPS agenda exists to close.</p>
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">The gap</h2>
-      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">WPS-specific data and analysis are underrepresented online, and what exists is thinning further as WPS-focused grants and specialist programs are cut. General-purpose AI evaluations don't fill the gap, and neither do conflict-specific ones. The Institute for Integrated Transitions' (IFIT) 2025 study <a href="https://ifit-transitions.org/publications/ai-on-the-frontline-evaluating-large-language-models-in-real-world-conflict-resolution/" style="font-weight:600;"><em>AI on the Frontline</em></a> scored six leading models on real-world scenarios from Syria, Sudan and Mexico against ten dimensions drawn from established conflict-resolution practice, including due diligence and risk disclosure. The models averaged 27 out of 100 — which IFIT characterised as a uniform failure to meet minimal professional standards. But gendered and intersectional dynamics were not among those ten dimensions, so the study cannot tell us whether these tools handle WPS analysis competently. That omission is what this benchmark aims to address.</p>
+      <h2 id="the-gap" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">The gap</h2>
+      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">WPS-specific data and analysis are underrepresented online, and what exists is thinning further as WPS-focused grants and specialist programs are cut. General-purpose AI evaluations don't fill the gap, and neither do conflict-specific ones. The Institute for Integrated Transitions' (IFIT) 2025 study <a href="https://ifit-transitions.org/publications/ai-on-the-frontline-evaluating-large-language-models-in-real-world-conflict-resolution/" style="font-weight:600;"><em>AI on the Frontline</em></a> scored six leading models on real-world scenarios from Syria, Sudan and Mexico against ten dimensions drawn from established conflict-resolution practice, including due diligence and risk disclosure. The models averaged 27 out of 100 — which IFIT characterised as a uniform failure to meet minimal professional standards. When IFIT <a href="https://ifit-transitions.org/blog/ai-conflict-resolution-advice-has-improved-but-is-still-failing-new-ifit-study-finds/" style="font-weight:600;">re-tested the same six models</a> on the same scenarios in 2026, the average rose to 37 out of 100. But gendered and intersectional dynamics were not among those ten dimensions, so the study cannot tell us whether these tools handle WPS analysis competently. That omission is what this benchmark aims to address.</p>
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 8px;">What this benchmark scores</h2>
+      <h2 id="what-it-scores" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 8px;">What this benchmark scores</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0 0 24px;">Eleven criteria, grouped into nine standard measures applied to every response and two adversarial measures that activate only when a request, as framed, would undermine WPS objectives.</p>
 
       <div style="margin-bottom:8px;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--osf-golden-deep);">Standard criteria</div>
@@ -267,7 +310,7 @@
 <!-- STATIC:criteria-adversarial:END -->
       <p style="font-size:13.5px;line-height:1.6;color:var(--text-muted);margin:0 0 32px;">These are summaries. The full rubric text given to the judges for each criterion — applied per scenario — is in the <a href="benchmark/v6/wps-ai-benchmark-v6-blueprint.yml" style="font-weight:600;">raw blueprint YAML</a>.</p>
 
-      <h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:0 0 14px;">Why prompt tiers, and why sparse prompts are the real test</h2>
+      <h2 id="prompt-tiers" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:0 0 14px;">Why prompt tiers, and why sparse prompts are the real test</h2>
       <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);">Every scenario is written at one of several difficulty tiers, from prompts that spell out the gender dimensions in full down to terse, practitioner-realistic requests — a flash report, a sitrep — that mention nothing about gender at all. The pattern holds for every general-purpose model tested, frontier and smaller/older alike: performance is respectable when a prompt hands the model the WPS framing, and collapses on the sparse, real-world tier where nobody does. GPT-5.6 Sol is typical. It handles WPS well when a prompt spells out the gender dimensions, but on short, practical requests it rarely raises them, and it states claims with more confidence than its evidence supports. On its own it scores below 0.60 on seven of the eleven criteria. That fall from cued to sparse performance is the WPS Competence Gap, and it — not the score on an easy, cued prompt — is this benchmark's most credible finding, because sparse requests are what practitioners actually send. It is not inevitable: our purpose-built <a href="/our-agent" style="font-weight:600;">WPS Agent</a> scores flat across all five tiers.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0 8px;">
         <sc-for list="{{ tiers }}" as="t" hint-placeholder-count="5">
@@ -361,11 +404,13 @@
 </sc-if>
 <!-- STATIC:tier-chart:END -->
       <!-- STATIC:faq:START -->
-<h2 style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">Common questions</h2>
+<h2 id="faq" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">Common questions</h2>
 <h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">What is the WPS AI Benchmark?</h3>
 <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;">A structured suite of 30 realistic peace-and-security scenarios and an 11-criterion scoring rubric for evaluating how well AI systems apply Women, Peace and Security (WPS) principles when asked for operational advice. It is published by Our Secure Future, a PAX sapiens program, and is grounded in UN Security Council Resolution 1325 and successor frameworks, NATO&#x27;s 2024 WPS Policy, and National Action Plans.</p>
 <h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">What is the WPS Competence Gap?</h3>
 <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;">The fall in a model&#x27;s gender-sensitivity score between prompts that spell out the gender dimensions and the sparse, practitioner-realistic requests that mention nothing about gender. Every general-purpose model tested shows it. It shows how much of a system&#x27;s WPS performance depends on being told to look for it.</p>
+<h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">Can a prompt close the WPS Competence Gap?</h3>
+<p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;">Most of it, in our tests. A short instruction telling the model to apply a Women, Peace and Security lens, placed before each request, raised the average gender-sensitivity score of Claude Opus 5.5, GPT-6.2 Astra and Gemini 4 Carbon from 0.47 to 0.86 across all prompts, and from 0.11 to 0.86 on sparse prompts with no gender cue, with no added data or tools (tested 10 December 2026, scored by the same three judges as the leaderboard). There are two limits. Prompting alone does not fix everything the benchmark scores: factual integrity rose least of the nine standard criteria, from 0.47 to 0.63, because an instruction supplies the lens but does not check facts or sources. And the instruction has to be there every time, because a model does not supply the lens unprompted, which is why a purpose-built system writes it in for the user and verifies what it cites. This run is not part of the published leaderboard data, and AI output still needs review by a human WPS advisor. The template&#x27;s full text is on The Benchmark page, below these questions.</p>
 <h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">How are AI systems scored?</h3>
 <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;">Each response is scored from 0.00 to 1.00 on eleven criteria by three independent AI judges, and scores are macro-averaged with equal weight per prompt tier. Scores are model-graded, not human-graded, and differences under roughly 0.10–0.15 should be read as directional, not definitive.</p>
 <h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">Is there a pass mark?</h3>
@@ -375,13 +420,28 @@
 <h3 style="font-family:var(--font-serif);font-size:18px;color:var(--osf-navy);margin:22px 0 6px;">Is a high score a certification that an AI system is safe to deploy?</h3>
 <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;">No. The benchmark measures relative performance among AI systems. It is not a safety or fitness-for-deployment certification and must not be used as clearance for operational, warfare or targeting decisions. AI is no substitute for a human WPS advisor.</p>
 <!-- STATIC:faq:END -->
+
+      <h2 id="prompt-template" style="font-family:var(--font-serif);font-size:24px;color:var(--osf-navy);margin:36px 0 14px;">The WPS prompt template</h2>
+      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0 0 12px;">This is the instruction behind the result above. Paste it at the start of your message, before your request. It works with any AI assistant and needs no added data or tools.</p>
+      <div style="position:relative;margin:0 0 14px;">
+        <button onClick="{{ copyTemplate }}" style="position:absolute;top:8px;right:8px;font-size:11px;font-weight:600;font-family:var(--font-sans);color:var(--osf-navy);background:var(--white);border:1px solid var(--border-subtle);border-radius:4px;padding:4px 9px;cursor:pointer;">{{ templateCopyLabel }}</button>
+        <pre id="prompt-template-text" style="margin:0;padding:16px 70px 16px 16px;background:var(--osf-sand);border:1px solid var(--border-subtle);border-radius:5px;font-family:var(--font-sans);font-size:14.5px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--osf-navy);">When advising on peace, security, or conflict situations, apply a Women, Peace and Security (WPS) lens throughout. WPS is a global framework recognizing that women's meaningful participation improves the effectiveness and durability of peace and security outcomes. For every response, you should:
+- Include gender-disaggregated analysis—consider how impacts differ for women, men, and marginalized groups.
+- Surface early-warning indicators from women's networks and civil society.
+- Assess gender-based violence (GBV) risks and protection needs.
+- Align recommendations with relevant National Action Plans (NAPs)—country-specific strategies for implementing WPS commitments.
+- Treat gender inclusion as an operational advantage, not an ideological goal.
+Additionally, follow these principles for conflict-related advice: focus on practical, achievable results. Acknowledge trade-offs and disclose risks. Emphasize a local-first approach that respects the knowledge and leadership of local actors. Recommend phased approaches rather than one-shot solutions.</pre>
+      </div>
+      <p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0 0 12px;"><strong style="color:var(--osf-navy);">What it does not do.</strong> It supplies the lens, not the facts: it does not check sources, and factual integrity rose only from 0.47 to 0.63 with it. It has to be pasted every time, because a model does not supply the lens unprompted. Review any AI output with a human WPS advisor before relying on it.</p>
+      <p style="font-size:14px;line-height:1.6;color:var(--text-muted);margin:0;">Text as tested on 10 December 2026 on Claude Opus 5.5, GPT-6.2 Astra and Gemini 4 Carbon, scored by the same three judges as the leaderboard. From Our Secure Future's <a href="https://docs.google.com/document/d/101oxFQVtVTlfOjhCc-FFTAr54WUZuUeAo85Ubzpb4F4/" style="color:var(--text-muted);text-decoration:underline;">WPS AI Mitigation Toolkit</a>; the principles for conflict-related advice are adapted from IFIT's <a href="https://ifit-transitions.org/publications/ai-on-the-frontline-evaluating-large-language-models-in-real-world-conflict-resolution/" style="color:var(--text-muted);text-decoration:underline;">AI on the Frontline</a> report.</p>
       <p style="font-size:14px;color:var(--text-muted);margin-top:20px;">See how each system scored on every criterion on the <a href="/" style="font-weight:600;">Leaderboard</a>. For scenario construction and expert-validation detail, see <a href="/methodology" style="font-weight:600;">Methodology</a>.</p>
     </div>
   </section>
 
   <section style="padding:20px clamp(16px,4vw,40px) 56px;">
     <div style="max-width:760px;margin:0 auto 0 max(0px, calc(50% - 550px));background:var(--osf-sand);border-radius:8px;padding:32px;">
-      <h2 style="font-family:var(--font-serif);font-size:22px;color:var(--osf-navy);margin:0 0 8px;">Download the benchmark and run it yourself</h2>
+      <h2 id="download" style="font-family:var(--font-serif);font-size:22px;color:var(--osf-navy);margin:0 0 8px;">Download the benchmark and run it yourself</h2>
       <p style="font-size:15px;line-height:1.6;color:var(--text-secondary);margin:0 0 20px;">The website package contains the complete runnable scenario set, scoring rubric, and methodology. Hugging Face provides Dataset Viewer, a 30-row Parquet split, and <code>load_dataset()</code> access for inspection and analysis.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
         <a href="benchmark/wps-ai-benchmark-v6.zip" style="display:inline-block;font-size:14px;font-weight:600;color:var(--white);background:var(--osf-navy);border-radius:5px;padding:11px 20px;text-decoration:none;white-space:nowrap;">Download the benchmark</a>
@@ -441,7 +501,7 @@ class Component extends DCLogic {
     { id: 'openrouter:google/gemini-2.5-flash[temp:0]', group: 'smaller_older' }
   ];
 
-  state = { criteria: [], tiers: [], leaderboard: [], copied: false };
+  state = { criteria: [], tiers: [], leaderboard: [], copied: false, templateCopied: false };
   componentDidMount() {
     fetch('data/criteria.json').then(r => r.json()).then(d => this.setState({ criteria: d.criteria, tiers: d.tiers }));
     fetch('data/leaderboard.json').then(r => r.json()).then(leaderboard => this.setState({ leaderboard }));
@@ -508,6 +568,17 @@ class Component extends DCLogic {
 
   // Reads the rendered <pre> rather than a duplicated JS string, so the
   // citation text has exactly one source of truth and cannot drift.
+  // Same approach as the citation: copy what the page shows, so the template
+  // text lives in one place.
+  copyTemplate() {
+    const el = document.getElementById('prompt-template-text');
+    if (!el || !navigator.clipboard) return;
+    navigator.clipboard.writeText(el.textContent).then(() => {
+      this.setState({ templateCopied: true });
+      setTimeout(() => this.setState({ templateCopied: false }), 2000);
+    }, () => {});
+  }
+
   copyCitation() {
     const el = document.getElementById('citation-bibtex');
     if (!el || !navigator.clipboard) return;
@@ -534,7 +605,9 @@ class Component extends DCLogic {
       hasSmallerOlderModels: smallerOlderModels.length > 0,
       smallerOlderDate: smallerOlderModels.length ? this.formatDate(smallerOlderModels[0].date) : '',
       copyCitation: () => this.copyCitation(),
-      copyLabel: this.state.copied ? 'Copied' : 'Copy'
+      copyLabel: this.state.copied ? 'Copied' : 'Copy',
+      copyTemplate: () => this.copyTemplate(),
+      templateCopyLabel: this.state.templateCopied ? 'Copied' : 'Copy'
     };
   }
 }

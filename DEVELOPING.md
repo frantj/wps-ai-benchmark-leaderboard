@@ -151,6 +151,23 @@ cue goes beside it: the overall score averages the two and hides the fall.
 React is served from `vendor/` (same files and hashes the runtime pins for
 unpkg) and loaded before `support.js`, which then skips the CDN.
 
+## The main navigation and its section menus
+
+The header navigation is written out by hand in each of the eight pages
+(`index`, `benchmark`, `methodology`, `our-agent`, `media`, `about`, `contact`,
+`404`); nothing generates it. A change to a menu has to be made in all eight,
+and `404.html` uses absolute `/` paths where the others use `./`.
+
+Four of the links carry a small menu of section links. `site-nav.css` styles
+them and `site-nav.js` opens them (hover on desktop, the arrow button on touch)
+and scrolls to the section named in the URL once the page has drawn. Each menu
+entry points at an `id` on an `<h2>`: renaming or removing one of those ids
+breaks the link without any error. On Methodology the ids are also listed in
+the page's own script, which opens the right tab for them.
+
+The prompt template on The Benchmark page is the text that was tested, word for
+word. Change it only if the test is re-run on the new text.
+
 ## Regenerating `data/leaderboard.json`
 
 Do not hand-edit the score fields. They are derived from the run outputs by a

@@ -1,0 +1,18 @@
+/* Section menus under the main nav links. They open on hover or keyboard
+   focus, and on touch screens by tapping the small arrow beside the link
+   (site-nav.js). The markup is repeated in the header of every page; keep
+   the copies the same. */
+.nav-item{position:relative;display:inline-flex;align-items:flex-start;}
+.nav-caret{background:none;border:0;margin:0 -6px 0 0;padding:1px 6px 20px 4px;font:inherit;font-size:11px;line-height:1.9;
+  color:var(--text-muted);cursor:pointer;}
+.nav-caret:hover,.nav-item.open .nav-caret{color:var(--osf-navy);}
+.nav-menu{display:none;position:absolute;top:100%;left:-14px;z-index:20;min-width:200px;max-width:calc(100vw - 16px);
+  box-sizing:border-box;padding:6px 0;background:var(--white);border:1px solid var(--border-subtle);
+  border-top:2px solid var(--osf-teal);border-radius:0 0 6px 6px;box-shadow:0 8px 20px rgba(0,0,0,0.08);}
+.nav-menu a{display:block;padding:9px 14px;font-size:14px;line-height:1.35;color:var(--text-secondary);
+  text-decoration:none;white-space:nowrap;}
+.nav-menu a:hover,.nav-menu a:focus{color:var(--osf-navy);background:var(--osf-sand);}
+.nav-item.open .nav-menu{display:block;}
+/* Not on touch screens: there a tap leaves focus on the arrow, and the menu
+   could not be closed by tapping it again. */
+@media (hover:hover){.nav-item:hover .nav-menu,.nav-item:focus-within .nav-menu{display:block;}}

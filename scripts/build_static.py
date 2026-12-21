@@ -351,7 +351,7 @@ def benchmark_blocks(text, rows, criteria, tiers, faq):
     chart_rows = [by_id[i] for i, _ in chart if i in by_id]
     chart_html = tier_table(chart_rows, tiers, "Gender-sensitivity / WPS integration score by prompt tier, selected models")
 
-    qa = ['<h2 style="%s">Common questions</h2>' % H2]
+    qa = ['<h2 id="faq" style="%s">Common questions</h2>' % H2]
     for item in faq:
         qa.append('<h3 style="%s">%s</h3>' % (H3, esc(item["q"])))
         qa.append('<p style="font-size:16px;line-height:1.75;color:var(--text-secondary);margin:0;">%s</p>' % esc(item["a"]))

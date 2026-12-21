@@ -83,7 +83,7 @@
         "@id": "https://wpsleaderboard.ai/#organization"
       },
       "inLanguage": "en",
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "Dataset",
@@ -310,6 +310,8 @@
 </script>
 <!-- STATIC:jsonld:END -->
 <!-- SEO:END -->
+<link rel="stylesheet" href="./site-nav.css">
+<script src="./site-nav.js" defer></script>
 </head>
 <body>
 <x-dc>
@@ -345,11 +347,44 @@ a:hover{color:var(--osf-teal-dark);}
     <a href="/" style="font-family:var(--font-serif);font-size:21px;font-weight:600;color:var(--osf-navy);text-decoration:none;letter-spacing:-0.01em;">WPS AI Leaderboard</a>
     <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(12px,2.5vw,28px);">
       <a href="/" style="font-size:14.5px;color:var(--osf-navy);font-weight:600;text-decoration:none;border-bottom:2px solid var(--osf-teal);padding-bottom:20px;">Leaderboard</a>
-      <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">The Benchmark</a>
-      <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">Methodology</a>
-      <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">Our Agent</a>
+      <span class="nav-item">
+        <a href="/benchmark" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">The Benchmark</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="The Benchmark sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/benchmark#the-gap">The gap</a>
+          <a href="/benchmark#prompt-tiers">Prompt tiers</a>
+          <a href="/benchmark#faq">Common questions</a>
+          <a href="/benchmark#prompt-template">WPS prompt template</a>
+          <a href="/benchmark#download">Download</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/methodology" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">Methodology</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Methodology sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/methodology#scoring">Scoring</a>
+          <a href="/methodology#judging-protocol">Judging protocol</a>
+          <a href="/methodology#judge-agreement">Judge agreement</a>
+        </span>
+      </span>
+      <span class="nav-item">
+        <a href="/our-agent" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">Our Agent</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="Our Agent sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/our-agent#how-it-works">How it works</a>
+          <a href="/our-agent#results">Benchmark results</a>
+          <a href="/our-agent#version-history">Version history</a>
+        </span>
+      </span>
       <a href="/media" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;">Media</a>
-      <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">About</a>
+      <span class="nav-item">
+        <a href="/about" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">About</a>
+        <button type="button" class="nav-caret" aria-expanded="false" aria-label="About sections">&#9662;</button>
+        <span class="nav-menu">
+          <a href="/about#whos-behind-it">Who's behind it</a>
+          <a href="/about#partners">Partners</a>
+        </span>
+      </span>
       <a href="/contact" style="font-size:14.5px;color:var(--text-secondary);text-decoration:none;padding-bottom:20px;" style-hover="color:var(--osf-navy);">Contact</a>
     </nav>
   </header>
@@ -386,6 +421,7 @@ a:hover{color:var(--osf-teal-dark);}
       </div>
       <div style="font-size:13px;line-height:1.6;color:var(--text-muted);margin:10px 0 0;max-width:760px;">Scores 0.00–1.00. Bar colours are a reading aid, not pass marks. “Gender cued → sparse” is each model's gender-sensitivity score on detailed prompts that spell out the gender dimensions, and on short, incomplete requests with no gender cue. Scores are published under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license" style="color:var(--text-muted);text-decoration:underline;">CC BY 4.0</a>.</div>
       <p style="font-size:14px;line-height:1.6;color:var(--text-secondary);margin:12px 0 0;max-width:760px;">Our own WPS Agent is scored on the identical scenarios, criteria and judge panel, and its results are on the <a href="/our-agent" style="font-weight:600;">Our Agent</a> page.</p>
+      <p style="font-size:14px;line-height:1.6;color:var(--text-secondary);margin:12px 0 0;max-width:760px;"><strong style="color:var(--osf-navy);">A short instruction closes most of the gap.</strong> Telling a model to apply a WPS lens raised the average gender-sensitivity score of the newest models from Anthropic, OpenAI and Google from 0.11 to 0.86 on sparse prompts, with no added data or tools. Prompting alone does much less for factual integrity, which rose from 0.47 to 0.63. The <a href="/benchmark#prompt-template" style="font-weight:600;">template and its limits</a> are on The Benchmark page.</p>
 
       <sc-if value="{{ loaded }}" hint-placeholder-val="{{ false }}">
         <div style="overflow-x:auto;border:1px solid var(--border-subtle);border-radius:6px;margin-top:16px;">
